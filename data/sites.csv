@@ -1,115 +1,275 @@
 site_id,name_en,name_local,lat,lon,location_precision,site_type,period,country,region,designation,designation_ref,wikidata,notes
+ads-las-cuevas,Las Cuevas,,16.7,-89.0,generalised,cave,,Belize,Cayo,,,,Maya cave site; location generalised to protect it
+ads-port-miou-c-wreck,Port-Miou C wreck,,43.2,5.5,generalised,wreck,,France,Provence-Alpes-Côte d'Azur,,,,Underwater Roman wreck; location generalised to protect it
+hes-pic002,Aberlemno Churchyard Cross Slab,,56.689313,-2.781345,site,carved stone,,United Kingdom,"Angus, Scotland",HES Property in Care,PIC002,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/aberlemno-sculptured-stones
+hes-pic003,Aberlemno Sculptured Stones,,56.692377,-2.781047,site,carved stone,,United Kingdom,"Angus, Scotland",HES Property in Care,PIC003,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/aberlemno-sculptured-stones
+hes-pic018,Clackmannan Tower,,56.107669,-3.759227,site,castle,,United Kingdom,"Clackmannanshire, Scotland",HES Property in Care,PIC018,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/clackmannan-tower
+hes-pic039,St Orland's Stone,,56.638134,-2.978459,site,carved stone,,United Kingdom,"Angus, Scotland",HES Property in Care,PIC039,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/st-orlands-stone
+hes-pic048,Achnabreck Cup and Ring Mark Rocks,,56.06089,-5.44568,site,rock art,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC048,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-achnabreck-rock-art
+hes-pic055,Bonawe Iron Furnace,,56.437191,-5.227414,site,industrial,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC055,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/bonawe-historic-iron-furnace
+hes-pic056,Cairnbaan Cup and Ring Mark Rocks,,56.063251,-5.471508,site,rock art,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC056,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-cairnbaan-rock-art
+hes-pic058,Carnasserie Castle,,56.151219,-5.480793,site,castle,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC058,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/carnasserie-castle
+hes-pic062,Dunadd Hill Fort,,56.085815,-5.478425,site,fort,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC062,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-dunadd-fort
+hes-pic064,Dunchraigaig Cairn,,56.114667,-5.487059,site,chambered cairn,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC064,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-dunchraigaig-cairn
+hes-pic066,Dupplin Cross,,56.312617,-3.58741,site,carved stone,,United Kingdom,"Perth and Kinross, Scotland",HES Property in Care,PIC066,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/st-serfs-church-and-dupplin-cross
+hes-pic081,Kildalton Cross,,55.684167,-6.045498,site,carved stone,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC081,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kildalton-cross
+hes-pic124,Skelmorlie Aisle,,55.794757,-4.868567,site,church,,United Kingdom,"North Ayrshire, Scotland",HES Property in Care,PIC124,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/skelmorlie-aisle
+hes-pic142,Dunglass Collegiate Church,,55.939662,-2.375227,site,church,,United Kingdom,"East Lothian, Scotland",HES Property in Care,PIC142,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/dunglass-collegiate-church
+hes-pic147,Greenknowe Tower,,55.677603,-2.574593,site,castle,,United Kingdom,"Scottish Borders, Scotland",HES Property in Care,PIC147,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/greenknowe-tower
+hes-pic150,Jedburgh Abbey,,55.47628,-2.554912,site,abbey,,United Kingdom,"Scottish Borders, Scotland",HES Property in Care,PIC150,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/jedburgh-abbey
+hes-pic151,Kelso Abbey,,55.597149,-2.432225,site,abbey,,United Kingdom,"Scottish Borders, Scotland",HES Property in Care,PIC151,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kelso-abbey
+hes-pic155,"Linlithgow Palace, Peel and Park",,55.980438,-3.600226,site,castle,,United Kingdom,"West Lothian, Scotland",HES Property in Care,PIC155,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/linlithgow-palace
+hes-pic161,Smailholm Tower,,55.604251,-2.576375,site,castle,,United Kingdom,"Scottish Borders, Scotland",HES Property in Care,PIC161,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/smailholm-tower
+hes-pic164,Tantallon Castle,,56.055824,-2.652144,site,castle,,United Kingdom,"East Lothian, Scotland",HES Property in Care,PIC164,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/tantallon-castle
+hes-pic182,Caerlaverock Castle,,54.975164,-3.523455,site,castle,,United Kingdom,"Dumfries and Galloway, Scotland",HES Property in Care,PIC182,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/caerlaverock-castle
+hes-pic213,Ruthwell Cross,,55.000381,-3.40757,site,carved stone,,United Kingdom,"Dumfries and Galloway, Scotland",HES Property in Care,PIC213,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/ruthwell-cross
+hes-pic214,St Ninian's Cave,,54.694008,-4.44922,site,cave,,United Kingdom,"Dumfries and Galloway, Scotland",HES Property in Care,PIC214,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/st-ninians-cave
+hes-pic222,Edinburgh Castle,,55.948589,-3.200047,site,castle,,United Kingdom,"City of Edinburgh, Scotland",HES Property in Care,PIC222,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/edinburgh-castle
+hes-pic245,Fort Charlotte,,60.155433,-1.144974,site,fort,,United Kingdom,"Shetland Islands, Scotland",HES Property in Care,PIC245,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/fort-charlotte
+hes-pic256,Maiden Stone,,57.312051,-2.493391,site,carved stone,,United Kingdom,"Aberdeenshire, Scotland",HES Property in Care,PIC256,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/maiden-stone
+hes-pic257,Mousa Broch,,59.99525,-1.182049,site,broch,,United Kingdom,"Shetland Islands, Scotland",HES Property in Care,PIC257,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/mousa-broch
+hes-pic268,Sueno's Stone,,57.615672,-3.597731,site,carved stone,,United Kingdom,"Moray, Scotland",HES Property in Care,PIC268,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/suenos-stone
+hes-pic276,Blackhammer Chambered Cairn,,59.131266,-3.025244,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC276,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/blackhammer-chambered-cairn
+hes-pic277,Broch of Gurness,,59.123836,-3.081395,site,broch,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC277,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/broch-of-gurness
+hes-pic287,Cuween Hill Chambered Cairn,,58.99735,-3.108163,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC287,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/cuween-hill-chambered-cairn
+hes-pic288,Dun Carloway,,58.269628,-6.793989,site,broch,,United Kingdom,"Na h-Eileanan an Iar, Scotland",HES Property in Care,PIC288,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/dun-carloway
+hes-pic290,Dwarfie Stane,,58.884472,-3.314323,site,chambered tomb,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC290,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/dwarfie-stane
+hes-pic296,Grain Earth House,,58.988032,-2.973901,site,souterrain,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC296,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/grain-earth-house
+hes-pic300,Holm of Papa Westray Chambered Cairn,,59.350041,-2.864802,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC300,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/holm-of-papa-westray-chambered-cairn
+hes-pic302,Knowe of Unstan Chambered Cairn,,58.986594,-3.249391,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC302,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/unstan-chambered-cairn
+hes-pic303,Knowe of Yarso Chambered Cairn,,59.134153,-3.041779,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC303,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/knowe-of-yarso-chambered-cairn
+hes-pic305,Maeshowe Chambered Cairn,,58.996581,-3.188174,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC305,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/maeshowe-chambered-cairn
+hes-pic306,Hackness Battery and Martello Tower,,58.804944,-3.147766,site,fort,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC306,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/hackness-martello-tower-and-battery
+hes-pic308,Mid Howe Chambered Cairn,,59.156568,-3.099135,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC308,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/midhowe-chambered-cairn
+hes-pic311,Quoyness Chambered Cairn,,59.225575,-2.568213,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC311,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/quoyness-chambered-cairn
+hes-pic312,Rennibister Earth House,,58.996201,-3.050642,site,souterrain,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC312,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/rennibister-earth-house
+hes-pic314,Skara Brae,,59.048731,-3.341792,site,settlement,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC314,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/skara-brae
+hes-pic322,Taversoe Tuick Chambered Cairn,,59.131388,-3.004896,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC322,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/taversoee-tuick-chambered-cairn
+hes-pic325,Wideford Hill Chambered Cairn,,58.991897,-3.030114,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC325,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/wideford-hill-chambered-cairn
+hes-pic332,Fort George,,57.583986,-4.066147,site,fort,,United Kingdom,"Highland, Scotland",HES Property in Care,PIC332,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/fort-george
+hes-pic333,Kisimul Castle,,56.952086,-7.487368,site,castle,,United Kingdom,"Na h-Eileanan an Iar, Scotland",HES Property in Care,PIC333,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kisimul-castle
+wd-Q1025100,Ayutthaya Historical Park,,14.351626,100.5575086,exact,,,Thailand,,World Heritage Site,,Q1025100,from Wikidata (CC0); check
+wd-Q1034179,Chagres and Fort San Lorenzo,Fuerte de San Lorenzo,9.322587,-80.002425,exact,,,Panama,,part of UNESCO World Heritage Site,,Q1034179,from Wikidata (CC0); check
+wd-Q1034312,Cape Canaveral Space Launch Complex 14,,28.491145746,-80.546908271,exact,,,United States,,,,Q1034312,from Wikidata (CC0); check
 wd-Q10498483,San Antonio Missions,,29.3281,-98.46,exact,,,United States,,World Heritage Site,,Q10498483,from Wikidata (CC0); check
 wd-Q1131208,Exeter Cathedral,Eglwys Gadeiriol Caerwysg,50.7225,-3.529722,site,church,,United Kingdom,England,,,Q1131208,from Wikidata (CC0); check
+wd-Q1139081,Palace of Fine arts,Palacio de Bellas Artes,19.435277777,-99.141388888,exact,,,Mexico,,Artistical monument,,Q1139081,from Wikidata (CC0); check
+wd-Q115714042,Newport Medieval Ship,long canoloesol Casnewydd,51.58805,-2.99331,exact,,,United Kingdom,,protected shipwreck (Section 1),,Q115714042,from Wikidata (CC0); check
+wd-Q116738921,Dean Forest Railway Museum,,51.736386,-2.538743,exact,,,United Kingdom,,,,Q116738921,from Wikidata (CC0); check
+wd-Q116844709,High Altar of Ospedale degli Innocenti,,43.77632,11.26102,exact,,,,,,,Q116844709,from Wikidata (CC0); check
 wd-Q117542351,Mission San Francisco Solano Cemetery,,38.29372,-122.45618,exact,,,United States,,,,Q117542351,from Wikidata (CC0); check
+wd-Q1190961,Palazzo Pubblico,,43.318007,11.331942,exact,,,Italy,,Italian national heritage,,Q1190961,from Wikidata (CC0); check
+wd-Q11912207,Roman Sanctuary in Luxor Temple,,25.71554,32.65533,exact,,,Egypt,,,,Q11912207,from Wikidata (CC0); check
+wd-Q11920554,Església de Santa Maria de l'Alba,,41.6467,1.13918,exact,,,Spain,,Cultural Asset of National Interest,,Q11920554,from Wikidata (CC0); check
+wd-Q11947569,Santa Maria d'Agramunt,,41.78720278,1.09899444,exact,,,Spain,,bien de interés cultural,,Q11947569,from Wikidata (CC0); check
+wd-Q12013451,Tholos of Delphi,,38.480154,22.507896,exact,,,Greece,,archaeological site in Greece,,Q12013451,from Wikidata (CC0); check
+wd-Q12053158,Birch Aquarium,,32.865833333,-117.250555555,exact,,,United States,,,,Q12053158,from Wikidata (CC0); check
+wd-Q12208702,Hammam Nur al-Din,,33.509559,36.306401,exact,,,Syria,,,,Q12208702,from Wikidata (CC0); check
+wd-Q1230882,Charioteer of Delphi,,38.48030556,22.49980556,exact,,,Greece,,,,Q1230882,from Wikidata (CC0); check
+wd-Q126540346,Chapel of Agios Mamas,,36.885189,25.962414,exact,,,Greece,,,,Q126540346,from Wikidata (CC0); check
 wd-Q12699497,Pango Raya,,5.54,95.346,exact,,,Indonesia,,,,Q12699497,from Wikidata (CC0); check
 wd-Q1324397,El Morro National Monument,,35.0383,-108.353,exact,,,United States,,National Register of Historic Places listed place,,Q1324397,from Wikidata (CC0); check
+wd-Q1334137,Kobe Mosque,,34.696111,135.187778,exact,,,Japan,,,,Q1334137,from Wikidata (CC0); check
 wd-Q1334966,Heart of Neolithic Orkney,Calon Ynysoedd Erch Neolithig,58.9975,-3.215,exact,,,United Kingdom,,World Heritage Site,,Q1334966,from Wikidata (CC0); check
+wd-Q13546290,Cot Bada Baroh,,5.22,96.746,exact,,,Indonesia,,,,Q13546290,from Wikidata (CC0); check
+wd-Q1367140,Temple of Eshmun,,33.585555555,35.398055555,exact,,,Lebanon,,Tentative World Heritage Site,,Q1367140,from Wikidata (CC0); check
+wd-Q1373583,Registan,,39.654722222,66.975555555,exact,,,Uzbekistan,,object of tangible cultural heritage of Uzbekistan,,Q1373583,from Wikidata (CC0); check
+wd-Q14683317,Mecca Hills,,33.6286,-116.017,exact,,,United States,,,,Q14683317,from Wikidata (CC0); check
+wd-Q14706470,Hunt House,,42.9061,-76.8444,exact,,,United States,,National Register of Historic Places listed place,,Q14706470,from Wikidata (CC0); check
+wd-Q1513848,Tambo Colorado,,-13.705278,-75.829167,exact,,,Peru,,cultural heritage of Peru,,Q1513848,from Wikidata (CC0); check
 wd-Q15214127,Discovery Hut,,-77.8458,166.642,exact,,,,,Historic Site or Monument (Antarctica),,Q15214127,from Wikidata (CC0); check
+wd-Q1529512,Glasgow Necropolis,,55.862521,-4.231115,exact,,,United Kingdom,,category A listed building,,Q1529512,from Wikidata (CC0); check
+wd-Q1534869,Saint-Pierre-le-Jeune Protestant Church,,48.585555555,7.746388888,exact,,,France,,monument historique inscrit,,Q1534869,from Wikidata (CC0); check
 wd-Q1549866,Salvation Mountain,,33.254138888,-115.472611111,exact,,,United States,,,,Q1549866,from Wikidata (CC0); check
+wd-Q15734543,Copt Howe,,54.44327778,-3.05919444,exact,,,United Kingdom,,,,Q15734543,from Wikidata (CC0); check
+wd-Q1581178,Star of India,,32.720417,-117.173528,exact,,,United States,,National Historic Landmark,,Q1581178,from Wikidata (CC0); check
+wd-Q1584818,Kolossi Castle,,34.665,32.93416667,exact,,,Cyprus,,,,Q1584818,from Wikidata (CC0); check
 wd-Q15979424,"St Mary's Church, Nantwich",Eglwys y Santes Fair,53.0671,-2.5206,site,church,,United Kingdom,England,,,Q15979424,from Wikidata (CC0); check
+wd-Q16254979,Blue Wing Inn,,38.2934,-122.456,exact,,,United States,,California Historical Landmark,,Q16254979,from Wikidata (CC0); check
+wd-Q164743,Church of St. Sophia,Црква „Св. Софија“,41.111944444,20.793888888,exact,,,North Macedonia,,part of UNESCO World Heritage Site,,Q164743,from Wikidata (CC0); check
+wd-Q16538198,Castello Svevo of Rocca Imperiale,,40.109514,16.577151,exact,,,Italy,,Italian national heritage,,Q16538198,from Wikidata (CC0); check
+wd-Q16901241,Tarbet Isle,,56.2117,-4.69623,exact,,,United Kingdom,,,,Q16901241,from Wikidata (CC0); check
 wd-Q1701162,John Muir National Historic Site,John Muir National Historic Site,37.9913,-122.133,exact,,,United States,,National Historic Landmark,,Q1701162,from Wikidata (CC0); check
 wd-Q1705125,Palazzo Pubblico,,43.936786111,12.446436111,exact,,,San Marino,,,,Q1705125,from Wikidata (CC0); check
+wd-Q17183619,Mojave Forks Dam,,34.343333333,-117.234166666,exact,,,United States,,,,Q17183619,from Wikidata (CC0); check
 wd-Q17526083,"St Mary's Church, Ottery St Mary",,50.7527,-3.2792,site,church,,United Kingdom,England,,,Q17526083,from Wikidata (CC0); check
+wd-Q17527242,The Starcross Pumping House,,50.6265,-3.44709,exact,,,United Kingdom,,Grade I listed building,,Q17527242,from Wikidata (CC0); check
+wd-Q17539229,Black Bear Inn,,51.9969,-2.1557,exact,,,United Kingdom,,Grade II* listed building,,Q17539229,from Wikidata (CC0); check
+wd-Q1754624,USS Utah,,21.368741,-157.962337,exact,,,United States,,National Historic Landmark,,Q1754624,from Wikidata (CC0); check
+wd-Q17645686,Lydney Harbour,,51.7099,-2.50887,exact,,,United Kingdom,,scheduled monument,,Q17645686,from Wikidata (CC0); check
+wd-Q17646251,Swine Castle Hill,,53.7932,-0.29294,exact,,,United Kingdom,,scheduled monument,,Q17646251,from Wikidata (CC0); check
+wd-Q17649372,Warton Crag small multivallate hillfort,,54.1493,-2.77908,exact,,,United Kingdom,,scheduled monument,,Q17649372,from Wikidata (CC0); check
+wd-Q17652439,archaeological Site of Delphi,,38.482015,22.500215,exact,,,Greece,,World Heritage Site,,Q17652439,from Wikidata (CC0); check
+wd-Q17678301,An early Christian memorial stone 380m south east of Worthyvale Manor,,50.6401,-4.67551,exact,,,United Kingdom,,scheduled monument,,Q17678301,from Wikidata (CC0); check
+wd-Q17678504,St Margaret's Church and churchyard,,54.35583,-0.536625,exact,,,United Kingdom,,scheduled monument,,Q17678504,from Wikidata (CC0); check
 wd-Q18007649,Santa Maria de Vilagrassa,,41.6483,1.10556,exact,,,Spain,,Cultural Asset of National Interest,,Q18007649,from Wikidata (CC0); check
+wd-Q18052230,Dayah Muara,,5.323,95.956,exact,,,Indonesia,,,,Q18052230,from Wikidata (CC0); check
 wd-Q18071571,Gampong Pande,,5.575,95.312,exact,,,Indonesia,,,,Q18071571,from Wikidata (CC0); check
+wd-Q181427,Palenque,Palenque,17.484166666,-92.046388888,exact,,,Mexico,,World Heritage Site,,Q181427,from Wikidata (CC0); check
+wd-Q1850757,Castlerigg stone circle,,54.6028,-3.09843,exact,,,United Kingdom,,scheduled monument,,Q1850757,from Wikidata (CC0); check
+wd-Q1869414,Long Meg and Her Daughters,Long Meg,54.7284,-2.66935,exact,,,United Kingdom,,scheduled monument,,Q1869414,from Wikidata (CC0); check
 wd-Q192522,Çatalhöyük,,37.6675,32.828333333,exact,,,Turkey,,World Heritage Site,,Q192522,from Wikidata (CC0); check
 wd-Q195431,Church of the Holy Redeemer of Ani,,40.5071,43.5768,exact,,,Turkey,,,,Q195431,from Wikidata (CC0); check
+wd-Q195660,Santa Maria Antiqua,,41.891,12.485583333,exact,,,Italy,,Italian national heritage,,Q195660,from Wikidata (CC0); check
+wd-Q19726392,Omphalos of Delphi,,38.4816887,22.5013012,exact,,,Greece,,,,Q19726392,from Wikidata (CC0); check
 wd-Q20013670,Shackleton's Hut,,-77.55,166.166666666,exact,,,,,Historic Site or Monument (Antarctica),,Q20013670,from Wikidata (CC0); check
+wd-Q2035513,Great Mosque of Kilwa,,-8.9591,39.4982,exact,,,Tanzania,,,,Q2035513,from Wikidata (CC0); check
+wd-Q20403473,Qasr al-Farid,,26.77397,37.96122,exact,,,Saudi Arabia,,,,Q20403473,from Wikidata (CC0); check
+wd-Q206365,Villa Medici,,43.805717,11.289117,exact,,,Italy,,part of UNESCO World Heritage Site,,Q206365,from Wikidata (CC0); check
 wd-Q2084457,National Museum of the History of Ukraine,Перший державний музей,50.45833333,30.51611111,exact,,,Ukraine,,architectural monument of local significance of Ukraine,,Q2084457,from Wikidata (CC0); check
 wd-Q2104990,Portara of Naxos,,37.110298,25.37226,exact,,,Greece,,archaeological site in Greece,,Q2104990,from Wikidata (CC0); check
+wd-Q21208527,Nymphaeum of Egeria,,41.85913889,12.52430556,exact,,,Italy,,,,Q21208527,from Wikidata (CC0); check
+wd-Q2134416,Normandy American Cemetery,Normandy American Cemetery and Memorial,49.36,-0.8575,exact,,,France,,,,Q2134416,from Wikidata (CC0); check
 wd-Q2204013,La Seu Vella,,41.617777777,0.626666666,exact,,,Spain,,bien de interés cultural,,Q2204013,from Wikidata (CC0); check
 wd-Q2215301,Meuse-Argonne American Cemetery,,49.334167,5.093333,exact,,,France,,World Heritage Site,,Q2215301,from Wikidata (CC0); check
+wd-Q2216737,Flanders Field American Cemetery,Flanders Field American Cemetery and Memorial,50.873611,3.453889,exact,,,Belgium,,beschermd monument,,Q2216737,from Wikidata (CC0); check
+wd-Q2253987,"El Caracol, Chichen Itza",,20.6792,-88.5707,exact,,,Mexico,,,,Q2253987,from Wikidata (CC0); check
+wd-Q22668472,Gymnasium at Delphi,,38.481614,22.505981,exact,,,Greece,,archaeological site in Greece,,Q22668472,from Wikidata (CC0); check
+wd-Q2299200,Star Carr,,54.2143,-0.423661,exact,,,United Kingdom,,scheduled monument,,Q2299200,from Wikidata (CC0); check
 wd-Q2323982,"St Laurence's Church, Bradford-on-Avon",,51.347,-2.25382,exact,,,United Kingdom,,Grade I listed building,,Q2323982,from Wikidata (CC0); check
+wd-Q23301448,Dews Farm Sand Pits,,51.584,-0.4736,exact,,,United Kingdom,,,,Q23301448,from Wikidata (CC0); check
 wd-Q2352054,Wazir Khan Mosque,,31.583055555,74.323333333,exact,,,Pakistan,,Tentative World Heritage Site,,Q2352054,from Wikidata (CC0); check
+wd-Q2361436,Sub Marine Explorer,,8.28158333,-78.84588889,exact,,,,,,,Q2361436,from Wikidata (CC0); check
+wd-Q2393728,Mission San Francisco de la Espada,,29.31791059,-98.45028505,exact,,,United States,,National Register of Historic Places contributing property,,Q2393728,from Wikidata (CC0); check
+wd-Q2505824,Paphos Castle,,34.7536747,32.4069594,exact,,,Cyprus,,,,Q2505824,from Wikidata (CC0); check
+wd-Q25423080,Santa Anna de Montcortès,,41.706361111,1.23035,exact,,,Spain,,Cultural Asset of Local Interest,,Q25423080,from Wikidata (CC0); check
+wd-Q2548504,USS Pampanito,,37.81,-122.416389,exact,,,United States,,National Historic Landmark,,Q2548504,from Wikidata (CC0); check
 wd-Q2559480,Chester Cathedral,Eglwys Gadeiriol Caer,53.191944,-2.890556,site,church,,United Kingdom,England,,,Q2559480,from Wikidata (CC0); check
 wd-Q262500,Gloucester Cathedral,Eglwys Gadeiriol Caerloyw,51.8673,-2.24654,site,church,,United Kingdom,England,,,Q262500,from Wikidata (CC0); check
+wd-Q26286249,Coleshill Hall Farmhouse,,52.49183515,-1.72040281,exact,,,United Kingdom,,Grade II listed building,,Q26286249,from Wikidata (CC0); check
+wd-Q26292370,Greatworth Hall,,52.08025535,-1.180886815,exact,,,United Kingdom,,Grade II listed building,,Q26292370,from Wikidata (CC0); check
+wd-Q26294509,Former Stable Building To North West Of Prospect House,,54.97165918,-2.100210847,exact,,,United Kingdom,,Grade II listed building,,Q26294509,from Wikidata (CC0); check
+wd-Q26407030,14 and 15 Melton Street,,51.527463,-0.135003,exact,,,United Kingdom,,Grade II listed building,,Q26407030,from Wikidata (CC0); check
+wd-Q26497689,"8 And 9, Broad Plain",,51.454119,-2.582933,exact,,,United Kingdom,,Grade II listed building,,Q26497689,from Wikidata (CC0); check
+wd-Q26499571,Wendover Dean Farm Cottage And Wisteria Cottage,,51.733407,-0.724066,exact,,,United Kingdom,,Grade II listed building,,Q26499571,from Wikidata (CC0); check
+wd-Q2650982,Marble House,Marble House,41.461956,-71.305617,exact,,,United States,,National Historic Landmark,,Q2650982,from Wikidata (CC0); check
+wd-Q2689743,Mission San Carlos Borromeo de Carmelo,,36.542777777,-121.919166666,exact,,,United States,,National Historic Landmark,,Q2689743,from Wikidata (CC0); check
+wd-Q2705376,Loggia del Bigallo,,43.77274722,11.25525556,exact,,,Italy,,Italian national heritage,,Q2705376,from Wikidata (CC0); check
+wd-Q27084501,Statue of Robert Stephenson,,51.527865,-0.132594,exact,,,United Kingdom,,Grade II listed building,,Q27084501,from Wikidata (CC0); check
+wd-Q27087610,Pair Of Stone Piers With Lamp Standards To West End Of Mornington Street Railway Bridge,,51.534327,-0.143837,exact,,,United Kingdom,,Grade II listed building,,Q27087610,from Wikidata (CC0); check
 wd-Q271928,Palazzo Vecchio,Palazzo Vecchio,43.769444444,11.256111111,exact,,,Italy,,Italian national heritage,,Q271928,from Wikidata (CC0); check
+wd-Q2731553,Houghton Hall,,52.8269,0.6576,exact,,,United Kingdom,,Grade I listed building,,Q2731553,from Wikidata (CC0); check
 wd-Q277540,Chan Chan,,-8.110555555,-79.075,exact,,,Peru,,World Heritage Site,,Q277540,from Wikidata (CC0); check
 wd-Q27998481,Villa Arianna,,40.6998164,14.4917605,exact,,,Italy,,Italian national heritage,,Q27998481,from Wikidata (CC0); check
 wd-Q2811238,Cesar E. Chavez National Monument,,35.2273,-118.561,exact,,,United States,,National Historic Landmark,,Q2811238,from Wikidata (CC0); check
+wd-Q2834259,Sixty Dome Mosque,ষাট গম্বুজ মসজিদ,22.6745,89.74182,exact,,,Bangladesh,,,,Q2834259,from Wikidata (CC0); check
+wd-Q28868562,Shiva Mandir Johi,,26.689527777,67.611083333,exact,,,Pakistan,,,,Q28868562,from Wikidata (CC0); check
+wd-Q2972490,Oise-Aisne American Cemetery,,49.202222222,3.548333333,exact,,,France,,,,Q2972490,from Wikidata (CC0); check
+wd-Q2972491,Suresnes American Cemetery,,48.871811111,2.218013888,exact,,,France,,listed in the general inventory of cultural heritage,,Q2972491,from Wikidata (CC0); check
+wd-Q30773293,Asinou - Panagia Phorbiotissa,,35.0463,32.9725,exact,,,Cyprus,,part of UNESCO World Heritage Site,,Q30773293,from Wikidata (CC0); check
+wd-Q31097783,Dumbarton Rock,Creag Chluaidh,55.93671,-4.56325,exact,,,United Kingdom,,,,Q31097783,from Wikidata (CC0); check
+wd-Q3112812,"Government Museum and Art Gallery, Chandigarh",,30.748875,76.787425,exact,,,India,,,,Q3112812,from Wikidata (CC0); check
+wd-Q311581,Ramesseum,,25.727777777,32.610555555,exact,,,Egypt,,part of UNESCO World Heritage Site,,Q311581,from Wikidata (CC0); check
 wd-Q319841,Luxor Temple,معبد الاقصر,25.7,32.639166666,exact,,,Egypt,,part of UNESCO World Heritage Site,,Q319841,from Wikidata (CC0); check
+wd-Q326183,Jefferson Memorial,Cofeb Jefferson,38.881388888,-77.036666666,exact,,,United States,,National Register of Historic Places listed place,,Q326183,from Wikidata (CC0); check
 wd-Q3403027,Norton Priory Museum and Gardens,,53.3423,-2.6799,site,church,,United Kingdom,England,,,Q3403027,from Wikidata (CC0); check
 wd-Q3405514,Tewkesbury Abbey,Abaty Tewkesbury,51.9903,-2.1604,site,church,,United Kingdom,England,,,Q3405514,from Wikidata (CC0); check
+wd-Q35727361,Birch Hill,,33.308611111,-116.845277777,exact,,,United States,,,,Q35727361,from Wikidata (CC0); check
 wd-Q38051147,William Johnson House,,31.560059,-91.405795,exact,,,United States,,National Register of Historic Places contributing property,,Q38051147,from Wikidata (CC0); check
+wd-Q3846720,Lukang Longshan Temple,Lo̍k-káng Liông-san-sī,24.0504,120.435,exact,,,Taiwan,,country-level monument,,Q3846720,from Wikidata (CC0); check
 wd-Q390169,Lincoln Cathedral,Eglwys Gadeiriol Lincoln,53.234444,-0.536111,site,church,,United Kingdom,England,,,Q390169,from Wikidata (CC0); check
+wd-Q39050563,C. A. Belden House,,37.79211,-122.4258,exact,,,United States,,National Register of Historic Places listed place,,Q39050563,from Wikidata (CC0); check
+wd-Q3950050,Santuario di Santa Maria Regina di Anglona,,40.24444444,16.55722222,exact,,,Italy,,,,Q3950050,from Wikidata (CC0); check
 wd-Q3995346,Torre dei Baldovinetti,,43.76901389,11.25378611,exact,,,Italy,,,,Q3995346,from Wikidata (CC0); check
+wd-Q40983248,Villa Poniatowski,,41.918318,12.475584,exact,,,Italy,,Italian national heritage,,Q40983248,from Wikidata (CC0); check
 wd-Q4122391,Bueng Sidom,,5.514,95.409,exact,,,Indonesia,,,,Q4122391,from Wikidata (CC0); check
 wd-Q4163238,Dmytro Yavornytsky National Historical Museum of Dnipro,,48.45583333,35.06388889,exact,,,Ukraine,,State Register of Immovable Monuments of Ukraine,,Q4163238,from Wikidata (CC0); check
 wd-Q4518038,Chumash Painted Cave State Historic Park,,34.504166666,-119.786944444,exact,,,United States,,,,Q4518038,from Wikidata (CC0); check
 wd-Q4571746,New York State Pavilion,,40.744028,-73.844417,exact,,,United States,,National Register of Historic Places listed place,,Q4571746,from Wikidata (CC0); check
+wd-Q464899,Monte Albán,,17.043888888,-96.767777777,exact,,,Mexico,,Cultural property under special protection,,Q464899,from Wikidata (CC0); check
 wd-Q4661426,Aam Khas Bagh,,30.636347,76.397156,exact,,,India,,State Protected Monument,,Q4661426,from Wikidata (CC0); check
+wd-Q470013,Chateau-Thierry American Monument,,49.04194444,3.37166667,exact,,,France,,monument historique inscrit,,Q470013,from Wikidata (CC0); check
+wd-Q4702264,"Al-Balad, Jeddah",جدة التاريخية,21.4833,39.2,exact,,,Saudi Arabia,,World Heritage Site,,Q4702264,from Wikidata (CC0); check
+wd-Q4738344,Alvord Lake Bridge,,37.769,-122.455,exact,,,United States,,Historic Civil Engineering Landmark,,Q4738344,from Wikidata (CC0); check
+wd-Q491993,Banbhore,,24.752229,67.521983,exact,,,Pakistan,,Tentative World Heritage Site,,Q491993,from Wikidata (CC0); check
 wd-Q49521356,Manzanar National Historic Site,,36.725555555,-118.154722222,exact,,,United States,,,,Q49521356,from Wikidata (CC0); check
 wd-Q49557675,Santa Cruz Mission State Historic Park,,36.9775,-122.027777777,exact,,,United States,,,,Q49557675,from Wikidata (CC0); check
+wd-Q49692748,Loma Ridge,,33.750833333,-117.720555555,exact,,,United States,,,,Q49692748,from Wikidata (CC0); check
 wd-Q499285,Geghard,Գեղարդ,40.140468,44.818594,exact,,,Armenia,,cultural heritage monument in Armenia,,Q499285,from Wikidata (CC0); check
+wd-Q5020893,California Quadrangle,,32.731529,-117.152356,exact,,,United States,,National Register of Historic Places listed place,,Q5020893,from Wikidata (CC0); check
+wd-Q5051264,Catalina Island Marine Institute,,33.3738,-118.3563,exact,,,United States,,,,Q5051264,from Wikidata (CC0); check
+wd-Q5056630,Cedar Creek Grist Mill,,45.9383,-122.582,exact,,,United States,,National Register of Historic Places listed place,,Q5056630,from Wikidata (CC0); check
+wd-Q506022,USS Arizona,,21.364775,-157.950112,exact,,,United States,,National Historic Landmark,,Q506022,from Wikidata (CC0); check
+wd-Q5095939,Chicano Park,,32.70015556,-117.14301111,exact,,,United States,,National Historic Landmark,,Q5095939,from Wikidata (CC0); check
+wd-Q513300,Beauvais Cathedral,Eglwys Gadeiriol Beauvais,49.4325,2.081388888,exact,,,France,,classified historical monument,,Q513300,from Wikidata (CC0); check
+wd-Q514366,Abbazia di Pomposa,,44.83188,12.17567,exact,,,Italy,,Italian national heritage,,Q514366,from Wikidata (CC0); check
 wd-Q519614,Wells Cathedral,Eglwys Gadeiriol Wells,51.2104,-2.6437,site,church,,United Kingdom,England,,,Q519614,from Wikidata (CC0); check
+wd-Q5197090,Cuyamaca Peak,,32.9467,-116.606,exact,,,United States,,,,Q5197090,from Wikidata (CC0); check
+wd-Q52822412,Torre Chianca,,40.271667,17.870556,exact,,,Italy,,,,Q52822412,from Wikidata (CC0); check
+wd-Q5362516,Elizabeth Cady Stanton House,,42.912628,-76.788378,exact,,,United States,,National Historic Landmark,,Q5362516,from Wikidata (CC0); check
+wd-Q5448228,Fikardou,Φικάρδου,34.95919199,33.17134805,exact,,,Cyprus,,Tentative World Heritage Site,,Q5448228,from Wikidata (CC0); check
+wd-Q5468854,Forest Falls,,34.0883,-116.92,exact,,,United States,,,,Q5468854,from Wikidata (CC0); check
 wd-Q55437888,Gereza Fort,,-8.957789,39.499395,exact,,,Tanzania,,Heritage of Portuguese Influence,,Q55437888,from Wikidata (CC0); check
 wd-Q56230042,Sultan Malikussaleh Cemetery,,5.132361111,97.203527777,exact,,,Indonesia,,,,Q56230042,from Wikidata (CC0); check
+wd-Q564339,Central Freeway,,37.77,-122.421,exact,,,United States,,,,Q564339,from Wikidata (CC0); check
 wd-Q5748136,Huaca Cao Viejo,,-7.915232,-79.30346,exact,,,Peru,,cultural heritage of Peru,,Q5748136,from Wikidata (CC0); check
 wd-Q579004,Ely Cathedral,Eglwys Gadeiriol Ely,52.398611,0.263889,site,church,,United Kingdom,England,,,Q579004,from Wikidata (CC0); check
 wd-Q5859,Chichen Itza,Chichén Itzá,20.683055555,-88.568611111,exact,,,Mexico,,World Heritage Site,,Q5859,from Wikidata (CC0); check
+wd-Q5897139,Honouliuli Internment Camp,,21.3917,-158.06,exact,,,United States,,National Register of Historic Places listed place,,Q5897139,from Wikidata (CC0); check
+wd-Q5908877,Iesso,,41.78767222,1.28990833,exact,,,Spain,,bien de interés cultural,,Q5908877,from Wikidata (CC0); check
 wd-Q5933,Westminster Abbey,Abaty Westminster,51.4994,-0.127367,site,church,,United Kingdom,England,,,Q5933,from Wikidata (CC0); check
+wd-Q593411,Jaulian,,33.76552,72.87498,exact,,,Pakistan,,part of UNESCO World Heritage Site,,Q593411,from Wikidata (CC0); check
+wd-Q5944942,Tule Lake National Monument,Tule Lake National Monument,41.889444,-121.374722,exact,,,United States,,National Historic Landmark,,Q5944942,from Wikidata (CC0); check
+wd-Q601605,Banteay Kdei,,13.42981,103.89825,exact,,,Cambodia,,,,Q601605,from Wikidata (CC0); check
+wd-Q6021546,Santa Maria de Vallsanta,,41.566926,1.162019,exact,,,Spain,,Cultural Asset of Local Interest,,Q6021546,from Wikidata (CC0); check
+wd-Q604029,Scripps Institution of Oceanography,Sefydliad Scripps mewn Eigioneg,32.865437,-117.253626,exact,,,United States,,,,Q604029,from Wikidata (CC0); check
 wd-Q610961,Mexico City Metropolitan Cathedral,,19.434166666,-99.133055555,exact,,,Mexico,,,,Q610961,from Wikidata (CC0); check
+wd-Q6117358,Jackson Rooming House,,27.952222,-82.451944,exact,,,United States,,National Register of Historic Places listed place,,Q6117358,from Wikidata (CC0); check
+wd-Q6249696,John Muir's Birthplace,,56.0029,-2.51693,exact,,,United Kingdom,,category B listed building,,Q6249696,from Wikidata (CC0); check
+wd-Q632127,Nur al-Din Bimaristan,,33.510198,36.303463,exact,,,Syria,,,,Q632127,from Wikidata (CC0); check
+wd-Q6401745,Khirbat en-Nahas,,30.68055556,35.43611111,exact,,,Jordan,,,,Q6401745,from Wikidata (CC0); check
 wd-Q6402931,Khulna Zilla School,,22.8134,89.5741,exact,,,Bangladesh,,,,Q6402931,from Wikidata (CC0); check
+wd-Q6423625,Knox United Church,,52.1306,-106.655,exact,,,Canada,,municipal heritage property,,Q6423625,from Wikidata (CC0); check
 wd-Q647265,St. Mihiel American Cemetery,,48.9569,5.8524,exact,,,France,,World Heritage Site,,Q647265,from Wikidata (CC0); check
+wd-Q64850369,"Roman Theatre, Amphitheatre, the Amphitheatre House",,38.91762,-6.33664,exact,,,Spain,,part of UNESCO World Heritage Site,,Q64850369,from Wikidata (CC0); check
+wd-Q650097,Sutro Tower,,37.7552,-122.4528,exact,,,United States,,,,Q650097,from Wikidata (CC0); check
+wd-Q65553729,Balcony House,Balcony House,37.1616627,-108.4645318,exact,,,United States,,,,Q65553729,from Wikidata (CC0); check
 wd-Q65553746,Spruce Tree House,Spruce Tree House,37.1844401,-108.4873106,exact,,,United States,,,,Q65553746,from Wikidata (CC0); check
+wd-Q65553790,Square Tower House,Square Tower House,37.1661068,-108.4914772,exact,,,United States,,,,Q65553790,from Wikidata (CC0); check
+wd-Q65658501,Fire Temple,Fire Temple,37.165364,-108.479005,exact,,,United States,,,,Q65658501,from Wikidata (CC0); check
 wd-Q661092,Russell Cave National Monument,Russell Cave National Monument,34.97662,-85.81425,exact,,,United States,,National Register of Historic Places listed place,,Q661092,from Wikidata (CC0); check
 wd-Q66133261,Ihavandhoo Friday Mosque,,6.954849736,72.927068597,exact,,,Maldives,,,,Q66133261,from Wikidata (CC0); check
 wd-Q662367,Shukhov Tower,Шуховская башня,55.717222222,37.611388888,exact,,,Russia,,federal cultural heritage site in Russia,,Q662367,from Wikidata (CC0); check
+wd-Q6629903,San Antonio Missions National Historical Park,,29.39073467,-98.49002503,exact,,,United States,,National Register of Historic Places listed place,,Q6629903,from Wikidata (CC0); check
+wd-Q67027046,GBPS Khudabad Masjid Paro,,26.6473,67.738,exact,,,Pakistan,,,,Q67027046,from Wikidata (CC0); check
 wd-Q6826209,Mexico City National Cemetery,,19.44288056,-99.16568889,exact,,,Mexico,,,,Q6826209,from Wikidata (CC0); check
+wd-Q6878725,Mission San Juan Bautista,,36.8451,-121.536,exact,,,United States,,California Historical Landmark,,Q6878725,from Wikidata (CC0); check
+wd-Q6878751,Mission San Luis Rey de Francia,,33.232352,-117.319761,exact,,,United States,,National Historic Landmark,,Q6878751,from Wikidata (CC0); check
 wd-Q6968560,Natchez National Historical Park,,31.543333,-91.383056,exact,,,United States,,National Register of Historic Places listed place,,Q6968560,from Wikidata (CC0); check
+wd-Q7014750,New York Surrogate's Court,,40.7136,-74.0047,exact,,,United States,,,,Q7014750,from Wikidata (CC0); check
+wd-Q7038296,Nine Dome Mosque,,22.6585,89.75536111,exact,,,Bangladesh,,,,Q7038296,from Wikidata (CC0); check
+wd-Q7128608,Palomar Mountain,,33.363483333,-116.836394444,exact,,,United States,,,,Q7128608,from Wikidata (CC0); check
+wd-Q71990909,Royal Tomb at Palmyra,,34.553478,38.250183,exact,,,Syria,,,,Q71990909,from Wikidata (CC0); check
 wd-Q728116,Folger Shakespeare Library,,38.889361,-77.003172,exact,,,United States,,National Register of Historic Places listed place,,Q728116,from Wikidata (CC0); check
+wd-Q732511,Florence Baptistery,Battistero di San Giovanni,43.773055555,11.255,exact,,,Italy,,part of UNESCO World Heritage Site,,Q732511,from Wikidata (CC0); check
+wd-Q732554,Chavin de Huantar,,-9.592775,-77.178452777,exact,,,Peru,,World Heritage Site,,Q732554,from Wikidata (CC0); check
+wd-Q7481171,Tomb of Tự Đức,,16.4325,107.566,exact,,,Vietnam,,part of UNESCO World Heritage Site,,Q7481171,from Wikidata (CC0); check
+wd-Q750011,Somme American Cemetery,,49.98505,3.2133,exact,,,France,,,,Q750011,from Wikidata (CC0); check
+wd-Q75135486,Bab al-Barqiyya,,30.043333333,31.265,exact,,,Egypt,,,,Q75135486,from Wikidata (CC0); check
+wd-Q752555,Temple of Antoninus and Faustina,Tempio di Antonino e Faustina,41.892138888,12.486688888,exact,,,Italy,,,,Q752555,from Wikidata (CC0); check
 wd-Q7595468,St Stephen's Chapel,,51.4994,-0.1252,site,church,,United Kingdom,England,,,Q7595468,from Wikidata (CC0); check
 wd-Q768692,Norwich Cathedral,Eglwys Gadeiriol Norwich,52.631944,1.301111,site,church,,United Kingdom,England,,,Q768692,from Wikidata (CC0); check
+wd-Q774021,Templo Mayor,,19.435,-99.131389,exact,,,Mexico,,,,Q774021,from Wikidata (CC0); check
+wd-Q781243,Sphinx of Naxos,,38.480299298,22.49981999,exact,,,,,,,Q781243,from Wikidata (CC0); check
+wd-Q7890688,Angel Island Immigration Station,,37.8697,-122.426,exact,,,United States,,National Historic Landmark,,Q7890688,from Wikidata (CC0); check
+wd-Q797481,Temple of Bel,,34.547,38.274,exact,,,Syria,,,,Q797481,from Wikidata (CC0); check
 wd-Q8029846,Wolf House,,38.3506,-122.543,exact,,,United States,,National Register of Historic Places contributing property,,Q8029846,from Wikidata (CC0); check
+wd-Q8031053,Women's Rights National Historical Park,,42.9108,-76.8014,exact,,,United States,,National Register of Historic Places listed place,,Q8031053,from Wikidata (CC0); check
+wd-Q810102,Basilica di San Marino,,43.937222222,12.446944444,exact,,,San Marino,,part of UNESCO World Heritage Site,,Q810102,from Wikidata (CC0); check
+wd-Q816437,Skara Brae,Skara Brae,59.0487138,-3.3417499,exact,,,United Kingdom,,scheduled monument,,Q816437,from Wikidata (CC0); check
+wd-Q82074170,"Church of the Virgin Mary, Madaba",,31.716022,35.795361,exact,,,Jordan,,,,Q82074170,from Wikidata (CC0); check
+wd-Q82074174,"St. George's Church, Madaba",,31.717773,35.794125,exact,,,Jordan,,,,Q82074174,from Wikidata (CC0); check
+wd-Q82425,Brandenburg Gate,Brandenburger Tor,52.516272222,13.377722222,exact,,,Germany,,architectural heritage monument,,Q82425,from Wikidata (CC0); check
+wd-Q839746,Loggia dei Lanzi,,43.76920278,11.25565833,exact,,,Italy,,Italian national heritage,,Q839746,from Wikidata (CC0); check
+wd-Q849846,piazza della Signoria,,43.769722222,11.255555555,exact,,,Italy,,,,Q849846,from Wikidata (CC0); check
 wd-Q85814506,Washington Island Stavkirke,,45.3771255,-86.9241168,exact,,,United States,,,,Q85814506,from Wikidata (CC0); check
+wd-Q859199,Okotoks Erratic,,50.7059,-114.076,exact,,,Canada,,provincial historic resource,,Q859199,from Wikidata (CC0); check
+wd-Q9093712,Els Vilars,,41.568218695,0.954634487,exact,,,Spain,,bien de interés cultural,,Q9093712,from Wikidata (CC0); check
+wd-Q910296,Bressay Stone,,60.16166667,-1.06305556,exact,,,United Kingdom,,part of a Scheduled Monument,,Q910296,from Wikidata (CC0); check
+wd-Q911047,Palazzo Medici Riccardi,,43.775288,11.255986,exact,,,Italy,,Italian national heritage,,Q911047,from Wikidata (CC0); check
+wd-Q932622,Medinet Habu,,25.72,32.600833,exact,,,Egypt,,,,Q932622,from Wikidata (CC0); check
+wd-Q936296,Fontana delle Tartarughe,,41.893805555,12.4775,exact,,,Italy,,,,Q936296,from Wikidata (CC0); check
 wd-Q944336,Independence Rock,,42.493611,-107.129444,exact,,,United States,,National Historic Landmark,,Q944336,from Wikidata (CC0); check
-ads-las-cuevas,Las Cuevas,,16.7,-89.0,generalised,cave,,Belize,Cayo,,,,Maya cave site; location generalised to protect it
-ads-port-miou-c-wreck,Port-Miou C wreck,,43.2,5.5,generalised,wreck,,France,Provence-Alpes-Côte d'Azur,,,,Underwater Roman wreck; location generalised to protect it
-hes-pic048,Achnabreck Cup and Ring Mark Rocks,,56.06089,-5.44568,site,rock art,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC048,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-achnabreck-rock-art
-hes-pic276,Blackhammer Chambered Cairn,,59.131266,-3.025244,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC276,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/blackhammer-chambered-cairn
-hes-pic277,Broch of Gurness,,59.123836,-3.081395,site,broch,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC277,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/broch-of-gurness
-hes-pic182,Caerlaverock Castle,,54.975164,-3.523455,site,castle,,United Kingdom,"Dumfries and Galloway, Scotland",HES Property in Care,PIC182,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/caerlaverock-castle
-hes-pic056,Cairnbaan Cup and Ring Mark Rocks,,56.063251,-5.471508,site,rock art,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC056,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-cairnbaan-rock-art
-hes-pic058,Carnasserie Castle,,56.151219,-5.480793,site,castle,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC058,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/carnasserie-castle
-hes-pic055,Bonawe Iron Furnace,,56.437191,-5.227414,site,industrial,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC055,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/bonawe-historic-iron-furnace
-hes-pic002,Aberlemno Churchyard Cross Slab,,56.689313,-2.781345,site,carved stone,,United Kingdom,"Angus, Scotland",HES Property in Care,PIC002,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/aberlemno-sculptured-stones
-hes-pic018,Clackmannan Tower,,56.107669,-3.759227,site,castle,,United Kingdom,"Clackmannanshire, Scotland",HES Property in Care,PIC018,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/clackmannan-tower
-hes-pic287,Cuween Hill Chambered Cairn,,58.99735,-3.108163,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC287,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/cuween-hill-chambered-cairn
-hes-pic288,Dun Carloway,,58.269628,-6.793989,site,broch,,United Kingdom,"Na h-Eileanan an Iar, Scotland",HES Property in Care,PIC288,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/dun-carloway
-hes-pic064,Dunchraigaig Cairn,,56.114667,-5.487059,site,chambered cairn,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC064,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-dunchraigaig-cairn
-hes-pic142,Dunglass Collegiate Church,,55.939662,-2.375227,site,church,,United Kingdom,"East Lothian, Scotland",HES Property in Care,PIC142,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/dunglass-collegiate-church
-hes-pic066,Dupplin Cross,,56.312617,-3.58741,site,carved stone,,United Kingdom,"Perth and Kinross, Scotland",HES Property in Care,PIC066,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/st-serfs-church-and-dupplin-cross
-hes-pic290,Dwarfie Stane,,58.884472,-3.314323,site,chambered tomb,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC290,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/dwarfie-stane
-hes-pic222,Edinburgh Castle,,55.948589,-3.200047,site,castle,,United Kingdom,"City of Edinburgh, Scotland",HES Property in Care,PIC222,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/edinburgh-castle
-hes-pic245,Fort Charlotte,,60.155433,-1.144974,site,fort,,United Kingdom,"Shetland Islands, Scotland",HES Property in Care,PIC245,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/fort-charlotte
-hes-pic296,Grain Earth House,,58.988032,-2.973901,site,souterrain,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC296,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/grain-earth-house
-hes-pic147,Greenknowe Tower,,55.677603,-2.574593,site,castle,,United Kingdom,"Scottish Borders, Scotland",HES Property in Care,PIC147,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/greenknowe-tower
-hes-pic306,Hackness Battery and Martello Tower,,58.804944,-3.147766,site,fort,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC306,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/hackness-martello-tower-and-battery
-hes-pic300,Holm of Papa Westray Chambered Cairn,,59.350041,-2.864802,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC300,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/holm-of-papa-westray-chambered-cairn
-hes-pic150,Jedburgh Abbey,,55.47628,-2.554912,site,abbey,,United Kingdom,"Scottish Borders, Scotland",HES Property in Care,PIC150,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/jedburgh-abbey
-hes-pic151,Kelso Abbey,,55.597149,-2.432225,site,abbey,,United Kingdom,"Scottish Borders, Scotland",HES Property in Care,PIC151,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kelso-abbey
-hes-pic081,Kildalton Cross,,55.684167,-6.045498,site,carved stone,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC081,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kildalton-cross
-hes-pic333,Kisimul Castle,,56.952086,-7.487368,site,castle,,United Kingdom,"Na h-Eileanan an Iar, Scotland",HES Property in Care,PIC333,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kisimul-castle
-hes-pic303,Knowe of Yarso Chambered Cairn,,59.134153,-3.041779,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC303,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/knowe-of-yarso-chambered-cairn
-hes-pic155,"Linlithgow Palace, Peel and Park",,55.980438,-3.600226,site,castle,,United Kingdom,"West Lothian, Scotland",HES Property in Care,PIC155,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/linlithgow-palace
-hes-pic305,Maeshowe Chambered Cairn,,58.996581,-3.188174,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC305,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/maeshowe-chambered-cairn
-hes-pic256,Maiden Stone,,57.312051,-2.493391,site,carved stone,,United Kingdom,"Aberdeenshire, Scotland",HES Property in Care,PIC256,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/maiden-stone
-hes-pic308,Mid Howe Chambered Cairn,,59.156568,-3.099135,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC308,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/midhowe-chambered-cairn
-hes-pic257,Mousa Broch,,59.99525,-1.182049,site,broch,,United Kingdom,"Shetland Islands, Scotland",HES Property in Care,PIC257,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/mousa-broch
-hes-pic062,Dunadd Hill Fort,,56.085815,-5.478425,site,fort,,United Kingdom,"Argyll and Bute, Scotland",HES Property in Care,PIC062,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-dunadd-fort
-hes-pic311,Quoyness Chambered Cairn,,59.225575,-2.568213,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC311,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/quoyness-chambered-cairn
-hes-pic332,Fort George,,57.583986,-4.066147,site,fort,,United Kingdom,"Highland, Scotland",HES Property in Care,PIC332,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/fort-george
-hes-pic312,Rennibister Earth House,,58.996201,-3.050642,site,souterrain,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC312,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/rennibister-earth-house
-hes-pic003,Aberlemno Sculptured Stones,,56.692377,-2.781047,site,carved stone,,United Kingdom,"Angus, Scotland",HES Property in Care,PIC003,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/aberlemno-sculptured-stones
-hes-pic213,Ruthwell Cross,,55.000381,-3.40757,site,carved stone,,United Kingdom,"Dumfries and Galloway, Scotland",HES Property in Care,PIC213,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/ruthwell-cross
-hes-pic314,Skara Brae,,59.048731,-3.341792,site,settlement,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC314,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/skara-brae
-hes-pic124,Skelmorlie Aisle,,55.794757,-4.868567,site,church,,United Kingdom,"North Ayrshire, Scotland",HES Property in Care,PIC124,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/skelmorlie-aisle
-hes-pic161,Smailholm Tower,,55.604251,-2.576375,site,castle,,United Kingdom,"Scottish Borders, Scotland",HES Property in Care,PIC161,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/smailholm-tower
-hes-pic214,St Ninian's Cave,,54.694008,-4.44922,site,cave,,United Kingdom,"Dumfries and Galloway, Scotland",HES Property in Care,PIC214,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/st-ninians-cave
-hes-pic039,St Orland's Stone,,56.638134,-2.978459,site,carved stone,,United Kingdom,"Angus, Scotland",HES Property in Care,PIC039,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/st-orlands-stone
-hes-pic268,Sueno's Stone,,57.615672,-3.597731,site,carved stone,,United Kingdom,"Moray, Scotland",HES Property in Care,PIC268,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/suenos-stone
-hes-pic164,Tantallon Castle,,56.055824,-2.652144,site,castle,,United Kingdom,"East Lothian, Scotland",HES Property in Care,PIC164,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/tantallon-castle
-hes-pic322,Taversoe Tuick Chambered Cairn,,59.131388,-3.004896,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC322,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/taversoee-tuick-chambered-cairn
-hes-pic302,Knowe of Unstan Chambered Cairn,,58.986594,-3.249391,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC302,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/unstan-chambered-cairn
-hes-pic325,Wideford Hill Chambered Cairn,,58.991897,-3.030114,site,chambered cairn,,United Kingdom,"Orkney Islands, Scotland",HES Property in Care,PIC325,,Location from HES Properties in Care (OGL v3.0); visitor page https://www.historicenvironment.scot/visit-a-place/places/wideford-hill-chambered-cairn
+wd-Q95979838,Piazza del Duomo,piazza del Duomo,43.722664,10.395996,exact,,,Italy,,,,Q95979838,from Wikidata (CC0); check
+wd-Q962291,Geisel Library,,32.88116,-117.237651,exact,,,United States,,,,Q962291,from Wikidata (CC0); check
+wd-Q973919,Terra Nova Expedition,,-77.636042,166.416974,exact,,,,,,,Q973919,from Wikidata (CC0); check
