@@ -12,5 +12,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python build.py
+      - name: Wikidata matching rule
+        run: python tests/test_wikidata_rule.py
       - name: Map file is up to date
         run: git diff --exit-code site/data/scans.geojson || (echo "Run python build.py and commit site/data/scans.geojson" && exit 1)
