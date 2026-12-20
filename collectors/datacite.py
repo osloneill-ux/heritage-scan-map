@@ -24,7 +24,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import DATA, Blocked, get_json, guess_data_type, licence_id, write_csv  # noqa: E402
+from common import DATA, Blocked, get_json, guess_data_type, licence_id, read_csv, write_csv  # noqa: E402
 
 API = "https://api.datacite.org/dois"
 OH3D_PREFIXES = ["10.26301", "10.34946"]
@@ -149,16 +149,71 @@ def to_row(rec, provider_id, review_status):
     }
 
 
-def openheritage3d():
+# Fields we add or edit ourselves; a refresh keeps them rather than overwriting.
+KEEP = ("site_id", "description", "date_added", "last_checked", "link_status", "notes")
+
+
+def openheritage3d(summary_path=None):
+    path = os.path.join(DATA, "imports", "openheritage3d.csv")
+    old = {r["scan_id"]: r for r in read_csv(path)}
     rows = []
     for prefix in OH3D_PREFIXES:
         recs = fetch_all({"prefix": prefix, "state": "findable"})
         print(f"{prefix}: {len(recs)} records")
         rows += [to_row(r, "openheritage3d", "imported") for r in recs]
+    if len(rows) < 0.8 * len(old):
+        sys.exit(f"Only {len(rows)} records returned against {len(old)} before. "
+                 "Not overwriting; check DataCite before trying again.")
+    licence_changes, edits = [], []
+    for r in rows:
+        prev = old.get(r["scan_id"])
+        if not prev:
+            continue
+        for f in KEEP:
+            if prev.get(f):
+                r[f] = prev[f]
+        if prev.get("licence_text") == r["licence_text"]:
+            r["licence_accessed_date"] = prev.get("licence_accessed_date") or r["licence_accessed_date"]
+        else:
+            licence_changes.append((r, prev))
+        changed = [f for f in FIELDS if f not in KEEP + ("licence_accessed_date", "licence_text") and prev.get(f, "") != r[f]]
+        if changed:
+            edits.append((r, changed))
     rows.sort(key=lambda r: r["scan_id"])
-    write_csv(os.path.join(DATA, "imports", "openheritage3d.csv"), rows, FIELDS)
+    write_csv(path, rows, FIELDS)
     missing = sum(1 for r in rows if not r["lat"])
     print(f"{missing} records have no location and will be left off the map.")
+
+    new_ids = {r["scan_id"] for r in rows}
+    added = [r for r in rows if r["scan_id"] not in old]
+    removed = [r for k, r in old.items() if k not in new_ids]
+    if summary_path:
+        write_summary(summary_path, rows, added, removed, licence_changes, edits)
+
+
+def write_summary(path, rows, added, removed, licence_changes, edits):
+    """A plain-language summary for the pull request."""
+    def item(r):
+        return f"- [{r['title']}]({r['source_url']}) ({r.get('place') or 'no location'}, {r['licence_id']})"
+    out = [f"Monthly refresh of Open Heritage 3D records from DataCite: {len(rows)} records in total.", ""]
+    for heading, items, fmt in (
+        ("New datasets", added, item),
+        ("No longer listed", removed, item),
+        ("Licence changed", licence_changes,
+         lambda p: f"- [{p[0]['title']}]({p[0]['source_url']}): {p[1].get('licence_text') or 'none'} → {p[0]['licence_text'] or 'none'}"),
+        ("Other details changed", edits,
+         lambda p: f"- [{p[0]['title']}]({p[0]['source_url']}): {', '.join(p[1])}"),
+    ):
+        out.append(f"### {heading} ({len(items)})")
+        out += [fmt(x) for x in items[:100]] or ["None."]
+        if len(items) > 100:
+            out.append(f"- ... and {len(items) - 100} more")
+        out.append("")
+    out += ["Licence changes matter most: check them before merging. "
+            "Records that are no longer listed will drop off the map when this is merged.", ""]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(out))
+    print(f"Wrote summary to {path}")
 
 
 def in_box(row, box):
@@ -203,11 +258,12 @@ def search(box=None, per_query=1000):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("mode", choices=["openheritage3d", "search"])
+    ap.add_argument("--summary", help="openheritage3d: write a change summary (Markdown) to this file")
     ap.add_argument("--box", help="search: only records inside W,S,E,N (decimal degrees)")
     args = ap.parse_args()
     try:
         box = tuple(float(x) for x in args.box.split(",")) if args.box else None
-        openheritage3d() if args.mode == "openheritage3d" else search(box=box)
+        openheritage3d(args.summary) if args.mode == "openheritage3d" else search(box=box)
     except Blocked as e:
         sys.exit(str(e))
 
