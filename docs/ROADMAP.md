@@ -1,7 +1,7 @@
 # Roadmap
 
-1. **Now:** data structure, Open Heritage 3D import (617 mapped scans), 63 hand-reviewed Archaeology Data Service scan collections, Wikidata site matching, DataCite and Sketchfab candidate lists with shortlists, a monthly refresh pull request, placeholder map.
-2. **Interface:** replace `site/index.html` with the proper design (to follow). Keep the data file and attribution.
+1. **Now:** data structure, Open Heritage 3D import (617 mapped scans), 63 hand-reviewed Archaeology Data Service scan collections, Wikidata site matching, DataCite and Sketchfab candidate lists with shortlists, a monthly refresh pull request, the map interface.
+2. **Interface:** Terracotta Sunlit Studio design in `site/` (search, type filters, map layers, scan panel, Sketchfab viewer, credits). Next: share links per site and a page per site.
 3. **Review:** work through the candidates, starting with UK and Welsh entries, and add sites from Wikidata, Cadw and RCAHMW.
 4. **More sources:** Europeana 3D (needs a free API key), more ADS collections, Smithsonian, hand-picked SuperSplat and Kompakkt scenes.
 5. **Bilingual:** English and Welsh interface; site names in local languages from Wikidata.
