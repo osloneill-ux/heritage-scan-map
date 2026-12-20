@@ -1,0 +1,51 @@
+# Monthly refresh of the Open Heritage 3D records from DataCite.
+# If anything has changed it opens (or updates) a pull request for review. It never merges
+# or changes main by itself. You can also run it by hand: Actions > Refresh Open Heritage 3D > Run workflow.
+#
+# Needs a repository variable HSM_CONTACT (Settings > Secrets and variables > Actions > Variables):
+# the contact email sent to DataCite in the User-Agent, as their guidelines ask.
+name: Refresh Open Heritage 3D
+on:
+  schedule:
+    - cron: "17 6 1 * *"   # 06:17 UTC on the 1st of every month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-openheritage3d
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect from DataCite
+        env:
+          HSM_CONTACT: ${{ vars.HSM_CONTACT }}
+        run: python collectors/datacite.py openheritage3d --summary "$RUNNER_TEMP/summary.md"
+      # Pull requests opened by this workflow do not trigger other workflows,
+      # so the data check runs here instead.
+      - name: Check the data and rebuild the map file
+        run: python build.py
+      - name: Open or update the pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: refresh/openheritage3d
+          delete-branch: true
+          add-paths: |
+            data/imports/openheritage3d.csv
+            site/data/scans.geojson
+          commit-message: |
+            Monthly Open Heritage 3D refresh
+
+            Co-authored-by: Perplexity <noreply@perplexity.ai>
+          title: "Monthly Open Heritage 3D refresh"
+          body-path: ${{ runner.temp }}/summary.md
+          labels: data refresh
