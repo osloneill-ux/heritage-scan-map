@@ -6,3 +6,4 @@ __pycache__/
 # Sketchfab candidates are kept in the private repository (see docs/SOURCES.md)
 data/candidates/sketchfab.csv
 data/link-report.csv
+data/candidates/shortlist_sketchfab.csv

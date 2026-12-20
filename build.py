@@ -110,7 +110,9 @@ def main():
         if r.get("review_status") not in ON_MAP:
             continue
         site = sites.get(r.get("site_id") or "", {})
-        lat, lon = num(site.get("lat")) or num(r.get("lat")), num(site.get("lon")) or num(r.get("lon"))
+        # The scan's own coordinates are usually more precise than the site's; fall back to the site.
+        lat = num(r.get("lat")) if num(r.get("lat")) is not None else num(site.get("lat"))
+        lon = num(r.get("lon")) if num(r.get("lon")) is not None else num(site.get("lon"))
         precision = site.get("location_precision") or "exact"
         if lat is None or lon is None or precision == "hidden":
             skipped += 1

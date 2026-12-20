@@ -36,26 +36,32 @@ def user_agent():
     return f"HeritageScanMap/0.1 (+https://github.com/osloneill-ux/heritage-scan-map; {contact})"
 
 
-def get_json(url, params=None, headers=None):
-    """GET a JSON document politely."""
+def get_json(url, params=None, headers=None, retries=3):
+    """GET a JSON document politely. Retries temporary server errors; never retries a refusal."""
     global _last_request
     if params:
         url = url + ("&" if "?" in url else "?") + urllib.parse.urlencode(params, safe="[],:*")
-    wait = PAUSE_SECONDS - (time.time() - _last_request)
-    if wait > 0:
-        time.sleep(wait)
     h = {"User-Agent": user_agent(), "Accept": "application/json"}
     h.update(headers or {})
-    req = urllib.request.Request(url, headers=h)
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+    for attempt in range(retries + 1):
+        wait = PAUSE_SECONDS - (time.time() - _last_request)
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60) as r:
+                _last_request = time.time()
+                return json.load(r)
+        except urllib.error.HTTPError as e:
             _last_request = time.time()
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        _last_request = time.time()
-        if e.code in (401, 403, 429):
-            raise Blocked(f"{e.code} from {url}. Stopping. Check the source's terms before trying again.")
-        raise
+            if e.code in (401, 403, 429):
+                raise Blocked(f"{e.code} from {url[:120]}. Stopping. Check the source's terms before trying again.")
+            if e.code < 500 or attempt == retries:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            _last_request = time.time()
+            if attempt == retries:
+                raise
+        time.sleep(10 * (attempt + 1))  # temporary problem at the source: back off and try again
 
 
 def write_csv(path, rows, fields):

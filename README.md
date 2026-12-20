@@ -9,6 +9,7 @@ Status: early prototype. The interface in `site/index.html` is a placeholder unt
 ## What is in it
 
 - 617 mapped scans from [Open Heritage 3D](https://openheritage3d.org/), collected from their DOI records at [DataCite](https://datacite.org/) (metadata released under CC0).
+- 13 hand-reviewed laser scans of English cathedrals and abbeys from the [Archaeology Data Service](https://archaeologydataservice.ac.uk/) ('Tracing the Past' project), each with its own licence.
 - Candidate lists for review from a wider DataCite search (Zenodo, the Archaeology Data Service and other repositories) and from Sketchfab's official API.
 
 See [docs/SOURCES.md](docs/SOURCES.md) for every source, its terms and its status.
@@ -21,6 +22,8 @@ No packages to install; Python 3.10 or later is enough.
     python collectors/datacite.py openheritage3d    # refresh the Open Heritage 3D import
     python collectors/datacite.py search            # DataCite candidates, worldwide (--box W,S,E,N for an area)
     python collectors/sketchfab.py                  # Sketchfab candidates (--set wales for the Welsh searches)
+    python collectors/wikidata_sites.py             # match scans to named heritage sites (--apply to add strong matches)
+    python collectors/shortlist.py                  # pull the strongest candidates out of the review lists
     python build.py                                 # check the data, write site/data/scans.geojson
     cd site && python -m http.server 8000           # open http://localhost:8000
 
