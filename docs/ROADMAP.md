@@ -1,6 +1,6 @@
 # Roadmap
 
-1. **Now:** data structure, Open Heritage 3D import (617 mapped scans), 13 hand-reviewed Archaeology Data Service laser scans, Wikidata site matching, DataCite and Sketchfab candidate lists with shortlists, a monthly refresh pull request, placeholder map.
+1. **Now:** data structure, Open Heritage 3D import (617 mapped scans), 46 hand-reviewed Archaeology Data Service scan collections, Wikidata site matching, DataCite and Sketchfab candidate lists with shortlists, a monthly refresh pull request, placeholder map.
 2. **Interface:** replace `site/index.html` with the proper design (to follow). Keep the data file and attribution.
 3. **Review:** work through the candidates, starting with UK and Welsh entries, and add sites from Wikidata, Cadw and RCAHMW.
 4. **More sources:** Europeana 3D (needs a free API key), more ADS collections, Smithsonian, hand-picked SuperSplat and Kompakkt scenes.

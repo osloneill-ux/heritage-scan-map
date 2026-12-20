@@ -9,7 +9,7 @@ Status: early prototype. The interface in `site/index.html` is a placeholder unt
 ## What is in it
 
 - 617 mapped scans from [Open Heritage 3D](https://openheritage3d.org/), collected from their DOI records at [DataCite](https://datacite.org/) (metadata released under CC0).
-- 13 hand-reviewed laser scans of English cathedrals and abbeys from the [Archaeology Data Service](https://archaeologydataservice.ac.uk/) ('Tracing the Past' project), each with its own licence.
+- 46 hand-reviewed scan collections from the [Archaeology Data Service](https://archaeologydataservice.ac.uk/): laser scans of English cathedrals and abbeys ('Tracing the Past'), and laser and photogrammetry surveys of listed buildings, monuments and objects, each with its own licence.
 - Candidate lists for review from a wider DataCite search (Zenodo, the Archaeology Data Service and other repositories) and from Sketchfab's official API.
 
 See [docs/SOURCES.md](docs/SOURCES.md) for every source, its terms and its status.
