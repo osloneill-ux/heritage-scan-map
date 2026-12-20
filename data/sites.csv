@@ -1,14 +1,66 @@
 site_id,name_en,name_local,lat,lon,location_precision,site_type,period,country,region,designation,designation_ref,wikidata,notes
-wd-Q3403027,Norton Priory Museum and Gardens,,53.3423,-2.6799,site,church,,United Kingdom,England,,,Q3403027,from Wikidata (CC0); check
+wd-Q10498483,San Antonio Missions,,29.3281,-98.46,exact,,,United States,,World Heritage Site,,Q10498483,from Wikidata (CC0); check
+wd-Q1131208,Exeter Cathedral,Eglwys Gadeiriol Caerwysg,50.7225,-3.529722,site,church,,United Kingdom,England,,,Q1131208,from Wikidata (CC0); check
+wd-Q117542351,Mission San Francisco Solano Cemetery,,38.29372,-122.45618,exact,,,United States,,,,Q117542351,from Wikidata (CC0); check
+wd-Q12699497,Pango Raya,,5.54,95.346,exact,,,Indonesia,,,,Q12699497,from Wikidata (CC0); check
+wd-Q1324397,El Morro National Monument,,35.0383,-108.353,exact,,,United States,,National Register of Historic Places listed place,,Q1324397,from Wikidata (CC0); check
+wd-Q1334966,Heart of Neolithic Orkney,Calon Ynysoedd Erch Neolithig,58.9975,-3.215,exact,,,United Kingdom,,World Heritage Site,,Q1334966,from Wikidata (CC0); check
+wd-Q15214127,Discovery Hut,,-77.8458,166.642,exact,,,,,Historic Site or Monument (Antarctica),,Q15214127,from Wikidata (CC0); check
+wd-Q1549866,Salvation Mountain,,33.254138888,-115.472611111,exact,,,United States,,,,Q1549866,from Wikidata (CC0); check
 wd-Q15979424,"St Mary's Church, Nantwich",Eglwys y Santes Fair,53.0671,-2.5206,site,church,,United Kingdom,England,,,Q15979424,from Wikidata (CC0); check
+wd-Q1701162,John Muir National Historic Site,John Muir National Historic Site,37.9913,-122.133,exact,,,United States,,National Historic Landmark,,Q1701162,from Wikidata (CC0); check
+wd-Q1705125,Palazzo Pubblico,,43.936786111,12.446436111,exact,,,San Marino,,,,Q1705125,from Wikidata (CC0); check
+wd-Q17526083,"St Mary's Church, Ottery St Mary",,50.7527,-3.2792,site,church,,United Kingdom,England,,,Q17526083,from Wikidata (CC0); check
+wd-Q18007649,Santa Maria de Vilagrassa,,41.6483,1.10556,exact,,,Spain,,Cultural Asset of National Interest,,Q18007649,from Wikidata (CC0); check
+wd-Q18071571,Gampong Pande,,5.575,95.312,exact,,,Indonesia,,,,Q18071571,from Wikidata (CC0); check
+wd-Q192522,Çatalhöyük,,37.6675,32.828333333,exact,,,Turkey,,World Heritage Site,,Q192522,from Wikidata (CC0); check
+wd-Q195431,Church of the Holy Redeemer of Ani,,40.5071,43.5768,exact,,,Turkey,,,,Q195431,from Wikidata (CC0); check
+wd-Q20013670,Shackleton's Hut,,-77.55,166.166666666,exact,,,,,Historic Site or Monument (Antarctica),,Q20013670,from Wikidata (CC0); check
+wd-Q2084457,National Museum of the History of Ukraine,Перший державний музей,50.45833333,30.51611111,exact,,,Ukraine,,architectural monument of local significance of Ukraine,,Q2084457,from Wikidata (CC0); check
+wd-Q2104990,Portara of Naxos,,37.110298,25.37226,exact,,,Greece,,archaeological site in Greece,,Q2104990,from Wikidata (CC0); check
+wd-Q2204013,La Seu Vella,,41.617777777,0.626666666,exact,,,Spain,,bien de interés cultural,,Q2204013,from Wikidata (CC0); check
+wd-Q2215301,Meuse-Argonne American Cemetery,,49.334167,5.093333,exact,,,France,,World Heritage Site,,Q2215301,from Wikidata (CC0); check
+wd-Q2323982,"St Laurence's Church, Bradford-on-Avon",,51.347,-2.25382,exact,,,United Kingdom,,Grade I listed building,,Q2323982,from Wikidata (CC0); check
+wd-Q2352054,Wazir Khan Mosque,,31.583055555,74.323333333,exact,,,Pakistan,,Tentative World Heritage Site,,Q2352054,from Wikidata (CC0); check
+wd-Q2559480,Chester Cathedral,Eglwys Gadeiriol Caer,53.191944,-2.890556,site,church,,United Kingdom,England,,,Q2559480,from Wikidata (CC0); check
+wd-Q262500,Gloucester Cathedral,Eglwys Gadeiriol Caerloyw,51.8673,-2.24654,site,church,,United Kingdom,England,,,Q262500,from Wikidata (CC0); check
+wd-Q271928,Palazzo Vecchio,Palazzo Vecchio,43.769444444,11.256111111,exact,,,Italy,,Italian national heritage,,Q271928,from Wikidata (CC0); check
+wd-Q277540,Chan Chan,,-8.110555555,-79.075,exact,,,Peru,,World Heritage Site,,Q277540,from Wikidata (CC0); check
+wd-Q27998481,Villa Arianna,,40.6998164,14.4917605,exact,,,Italy,,Italian national heritage,,Q27998481,from Wikidata (CC0); check
+wd-Q2811238,Cesar E. Chavez National Monument,,35.2273,-118.561,exact,,,United States,,National Historic Landmark,,Q2811238,from Wikidata (CC0); check
+wd-Q319841,Luxor Temple,معبد الاقصر,25.7,32.639166666,exact,,,Egypt,,part of UNESCO World Heritage Site,,Q319841,from Wikidata (CC0); check
+wd-Q3403027,Norton Priory Museum and Gardens,,53.3423,-2.6799,site,church,,United Kingdom,England,,,Q3403027,from Wikidata (CC0); check
+wd-Q3405514,Tewkesbury Abbey,Abaty Tewkesbury,51.9903,-2.1604,site,church,,United Kingdom,England,,,Q3405514,from Wikidata (CC0); check
+wd-Q38051147,William Johnson House,,31.560059,-91.405795,exact,,,United States,,National Register of Historic Places contributing property,,Q38051147,from Wikidata (CC0); check
+wd-Q390169,Lincoln Cathedral,Eglwys Gadeiriol Lincoln,53.234444,-0.536111,site,church,,United Kingdom,England,,,Q390169,from Wikidata (CC0); check
+wd-Q3995346,Torre dei Baldovinetti,,43.76901389,11.25378611,exact,,,Italy,,,,Q3995346,from Wikidata (CC0); check
+wd-Q4122391,Bueng Sidom,,5.514,95.409,exact,,,Indonesia,,,,Q4122391,from Wikidata (CC0); check
+wd-Q4163238,Dmytro Yavornytsky National Historical Museum of Dnipro,,48.45583333,35.06388889,exact,,,Ukraine,,State Register of Immovable Monuments of Ukraine,,Q4163238,from Wikidata (CC0); check
+wd-Q4518038,Chumash Painted Cave State Historic Park,,34.504166666,-119.786944444,exact,,,United States,,,,Q4518038,from Wikidata (CC0); check
+wd-Q4571746,New York State Pavilion,,40.744028,-73.844417,exact,,,United States,,National Register of Historic Places listed place,,Q4571746,from Wikidata (CC0); check
+wd-Q4661426,Aam Khas Bagh,,30.636347,76.397156,exact,,,India,,State Protected Monument,,Q4661426,from Wikidata (CC0); check
+wd-Q49521356,Manzanar National Historic Site,,36.725555555,-118.154722222,exact,,,United States,,,,Q49521356,from Wikidata (CC0); check
+wd-Q49557675,Santa Cruz Mission State Historic Park,,36.9775,-122.027777777,exact,,,United States,,,,Q49557675,from Wikidata (CC0); check
+wd-Q499285,Geghard,Գեղարդ,40.140468,44.818594,exact,,,Armenia,,cultural heritage monument in Armenia,,Q499285,from Wikidata (CC0); check
+wd-Q519614,Wells Cathedral,Eglwys Gadeiriol Wells,51.2104,-2.6437,site,church,,United Kingdom,England,,,Q519614,from Wikidata (CC0); check
+wd-Q55437888,Gereza Fort,,-8.957789,39.499395,exact,,,Tanzania,,Heritage of Portuguese Influence,,Q55437888,from Wikidata (CC0); check
+wd-Q56230042,Sultan Malikussaleh Cemetery,,5.132361111,97.203527777,exact,,,Indonesia,,,,Q56230042,from Wikidata (CC0); check
+wd-Q5748136,Huaca Cao Viejo,,-7.915232,-79.30346,exact,,,Peru,,cultural heritage of Peru,,Q5748136,from Wikidata (CC0); check
+wd-Q579004,Ely Cathedral,Eglwys Gadeiriol Ely,52.398611,0.263889,site,church,,United Kingdom,England,,,Q579004,from Wikidata (CC0); check
+wd-Q5859,Chichen Itza,Chichén Itzá,20.683055555,-88.568611111,exact,,,Mexico,,World Heritage Site,,Q5859,from Wikidata (CC0); check
+wd-Q5933,Westminster Abbey,Abaty Westminster,51.4994,-0.127367,site,church,,United Kingdom,England,,,Q5933,from Wikidata (CC0); check
+wd-Q610961,Mexico City Metropolitan Cathedral,,19.434166666,-99.133055555,exact,,,Mexico,,,,Q610961,from Wikidata (CC0); check
+wd-Q6402931,Khulna Zilla School,,22.8134,89.5741,exact,,,Bangladesh,,,,Q6402931,from Wikidata (CC0); check
+wd-Q647265,St. Mihiel American Cemetery,,48.9569,5.8524,exact,,,France,,World Heritage Site,,Q647265,from Wikidata (CC0); check
+wd-Q65553746,Spruce Tree House,Spruce Tree House,37.1844401,-108.4873106,exact,,,United States,,,,Q65553746,from Wikidata (CC0); check
+wd-Q661092,Russell Cave National Monument,Russell Cave National Monument,34.97662,-85.81425,exact,,,United States,,National Register of Historic Places listed place,,Q661092,from Wikidata (CC0); check
+wd-Q66133261,Ihavandhoo Friday Mosque,,6.954849736,72.927068597,exact,,,Maldives,,,,Q66133261,from Wikidata (CC0); check
+wd-Q662367,Shukhov Tower,Шуховская башня,55.717222222,37.611388888,exact,,,Russia,,federal cultural heritage site in Russia,,Q662367,from Wikidata (CC0); check
+wd-Q6826209,Mexico City National Cemetery,,19.44288056,-99.16568889,exact,,,Mexico,,,,Q6826209,from Wikidata (CC0); check
+wd-Q6968560,Natchez National Historical Park,,31.543333,-91.383056,exact,,,United States,,National Register of Historic Places listed place,,Q6968560,from Wikidata (CC0); check
+wd-Q728116,Folger Shakespeare Library,,38.889361,-77.003172,exact,,,United States,,National Register of Historic Places listed place,,Q728116,from Wikidata (CC0); check
 wd-Q7595468,St Stephen's Chapel,,51.4994,-0.1252,site,church,,United Kingdom,England,,,Q7595468,from Wikidata (CC0); check
 wd-Q768692,Norwich Cathedral,Eglwys Gadeiriol Norwich,52.631944,1.301111,site,church,,United Kingdom,England,,,Q768692,from Wikidata (CC0); check
-wd-Q390169,Lincoln Cathedral,Eglwys Gadeiriol Lincoln,53.234444,-0.536111,site,church,,United Kingdom,England,,,Q390169,from Wikidata (CC0); check
-wd-Q17526083,"St Mary's Church, Ottery St Mary",,50.7527,-3.2792,site,church,,United Kingdom,England,,,Q17526083,from Wikidata (CC0); check
-wd-Q3405514,Tewkesbury Abbey,Abaty Tewkesbury,51.9903,-2.1604,site,church,,United Kingdom,England,,,Q3405514,from Wikidata (CC0); check
-wd-Q519614,Wells Cathedral,Eglwys Gadeiriol Wells,51.2104,-2.6437,site,church,,United Kingdom,England,,,Q519614,from Wikidata (CC0); check
-wd-Q5933,Westminster Abbey,Abaty Westminster,51.4994,-0.127367,site,church,,United Kingdom,England,,,Q5933,from Wikidata (CC0); check
-wd-Q262500,Gloucester Cathedral,Eglwys Gadeiriol Caerloyw,51.8673,-2.24654,site,church,,United Kingdom,England,,,Q262500,from Wikidata (CC0); check
-wd-Q2559480,Chester Cathedral,Eglwys Gadeiriol Caer,53.191944,-2.890556,site,church,,United Kingdom,England,,,Q2559480,from Wikidata (CC0); check
-wd-Q579004,Ely Cathedral,Eglwys Gadeiriol Ely,52.398611,0.263889,site,church,,United Kingdom,England,,,Q579004,from Wikidata (CC0); check
-wd-Q1131208,Exeter Cathedral,Eglwys Gadeiriol Caerwysg,50.7225,-3.529722,site,church,,United Kingdom,England,,,Q1131208,from Wikidata (CC0); check
+wd-Q8029846,Wolf House,,38.3506,-122.543,exact,,,United States,,National Register of Historic Places contributing property,,Q8029846,from Wikidata (CC0); check
+wd-Q85814506,Washington Island Stavkirke,,45.3771255,-86.9241168,exact,,,United States,,,,Q85814506,from Wikidata (CC0); check
+wd-Q944336,Independence Rock,,42.493611,-107.129444,exact,,,United States,,National Historic Landmark,,Q944336,from Wikidata (CC0); check

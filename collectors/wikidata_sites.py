@@ -103,6 +103,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--apply", action="store_true", help="add strong matches to sites.csv and the scans")
     ap.add_argument("--limit", type=int, help="only the first N scans (for testing)")
+    ap.add_argument("--workers", type=int, default=1, help="lookups at once (default 1; a run of 3 hit Wikidata's rate limit)")
     args = ap.parse_args()
 
     files = [os.path.join(DATA, "scans.csv")] + sorted(glob.glob(os.path.join(DATA, "imports", "*.csv")))
@@ -116,13 +117,18 @@ def main():
         for r in read_csv(path):
             if r.get("lat") and r.get("lon") and not r.get("site_id") and r["scan_id"] not in done:
                 todo.append(r)
-    if args.limit:
+    if args.limit is not None:  # --limit 0 applies earlier results without new lookups
         todo = todo[:args.limit]
     print(f"{len(todo)} scans to match ({len(done)} matched on earlier runs).")
 
+    from concurrent.futures import ThreadPoolExecutor
+
+    def lookup(scan):
+        return scan, query(scan["lat"], scan["lon"])
+
     try:
-        for i, scan in enumerate(todo, 1):
-            rows = query(scan["lat"], scan["lon"])
+      with ThreadPoolExecutor(max_workers=max(1, min(args.workers, 5))) as pool:
+        for i, (scan, rows) in enumerate(pool.map(lookup, todo), 1):
             m = best_match(scan, rows)
             out = {"scan_id": scan["scan_id"], "scan_title": scan["title"], "strength": "none"}
             if m:
@@ -154,8 +160,13 @@ def main():
 
     if not args.apply:
         return
-    by_scan = {m["scan_id"]: m for m in strong}
-    for m in strong:
+    # Only apply matches that are close and clearly a heritage place, not the town, island or river
+    # around it: a designation or World Heritage status, or at least two shared name words.
+    sure = [m for m in strong if m["distance_m"] and int(m["distance_m"]) <= 600 and
+            (m["designation"] or m["world_heritage"] or len(m["shared_words"].split()) >= 2)]
+    print(f"Applying {len(sure)} of {len(strong)} strong matches; the rest stay in site_matches.csv for review.")
+    by_scan = {m["scan_id"]: m for m in sure}
+    for m in sure:
         sid = "wd-" + m["qid"]
         if sid not in sites:
             sites[sid] = {

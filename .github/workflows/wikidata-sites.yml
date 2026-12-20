@@ -1,0 +1,54 @@
+# Match scans to named heritage sites on Wikidata, one lookup at a time (about 7 seconds each).
+# Run it by hand: Actions > Match sites on Wikidata > Run workflow. It opens (or updates) a pull
+# request for review and never changes main by itself. If Wikidata asks it to slow down, it stops
+# and saves what it has; run it again later and it carries on where it left off.
+#
+# Needs the repository variable HSM_CONTACT (sent to Wikidata in the User-Agent).
+name: Match sites on Wikidata
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: wikidata-sites
+  cancel-in-progress: false
+
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Match scans to Wikidata sites
+        env:
+          HSM_CONTACT: ${{ vars.HSM_CONTACT }}
+        run: timeout 300m python -u collectors/wikidata_sites.py --apply || true
+      - name: Check the data and rebuild the map file
+        run: python build.py
+      - name: Open or update the pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: refresh/wikidata-sites
+          delete-branch: true
+          add-paths: |
+            data/candidates/site_matches.csv
+            data/sites.csv
+            data/scans.csv
+            data/imports/*.csv
+            site/data/scans.geojson
+          commit-message: |
+            Match scans to Wikidata sites
+
+            Co-authored-by: Perplexity <noreply@perplexity.ai>
+          title: "Match scans to Wikidata sites"
+          body: |
+            Scans matched to named heritage sites on Wikidata. Only close matches that are clearly a heritage place were applied; the rest are in `data/candidates/site_matches.csv` for review. New sites are marked "check" in `data/sites.csv`.
+
+            <sub>Created with Perplexity</sub>
+          labels: data refresh
