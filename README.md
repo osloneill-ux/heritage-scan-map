@@ -4,7 +4,7 @@ A free, open map of lidar, photogrammetry and Gaussian splat scans of heritage s
 Each pin links to the scan where it is published, with the publisher's credit and licence.
 The map is an index: it does not host other people's scans.
 
-Status: early prototype. The interface in `site/index.html` is a placeholder until the proper design arrives. Nothing is live yet.
+Status: early prototype. The map in `site/` (`index.html`, `style.css`, `app.js`) uses the Terracotta Sunlit Studio design: a world map above a dock for search and filters, map layers and the chosen scan. Nothing is live yet.
 
 ## What is in it
 
