@@ -27,6 +27,7 @@ collectors/*.py → data/imports (trusted, on the map) or data/candidates (revie
 ## Next tasks
 
 1. Replace the placeholder interface with the owner's design, keeping `data/scans.geojson` and the attribution.
-2. A Zenodo collector using the `bounds` filter.
-3. A Wikidata gazetteer step that matches scans to sites and adds local-language names.
-4. GitHub Actions: monthly import refresh as a pull request.
+2. Review `data/candidates/site_matches.csv` (weak matches) and `shortlist_datacite.csv`; move good entries into `data/scans.csv` after checking the licence on the publisher's own page.
+3. A Europeana 3D collector once the owner has a free API key.
+4. More Archaeology Data Service collections (check each licence on the ADS page; DataCite's licence field can be wrong).
+Done: monthly refresh pull request, Wikidata site matching, shortlists. Zenodo needs no separate collector (its `bounds` filter is ignored; DataCite covers it).
