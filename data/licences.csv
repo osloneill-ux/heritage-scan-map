@@ -1,0 +1,22 @@
+licence_id,name,url,allows_commercial,allows_derivatives,share_alike,attribution_required,notes
+CC0-1.0,CC0 1.0 (public domain),https://creativecommons.org/publicdomain/zero/1.0/,yes,yes,no,no,Credit is good practice but not required
+CC-BY,CC BY (version not stated),https://creativecommons.org/licenses/by/4.0/,yes,yes,no,yes,Source did not give a version; check the source page
+CC-BY-3.0,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,yes,yes,no,yes,
+CC-BY-4.0,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,yes,yes,no,yes,
+CC-BY-SA,CC BY-SA (version not stated),https://creativecommons.org/licenses/by-sa/4.0/,yes,yes,yes,yes,Source did not give a version; check the source page
+CC-BY-SA-4.0,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,yes,yes,yes,yes,
+CC-BY-ND,CC BY-ND (version not stated),https://creativecommons.org/licenses/by-nd/4.0/,yes,no,no,yes,Source did not give a version; check the source page
+CC-BY-ND-4.0,CC BY-ND 4.0,https://creativecommons.org/licenses/by-nd/4.0/,yes,no,no,yes,
+CC-BY-NC,CC BY-NC (version not stated),https://creativecommons.org/licenses/by-nc/4.0/,no,yes,no,yes,Source did not give a version; check the source page
+CC-BY-NC-4.0,CC BY-NC 4.0,https://creativecommons.org/licenses/by-nc/4.0/,no,yes,no,yes,
+CC-BY-NC-SA,CC BY-NC-SA (version not stated),https://creativecommons.org/licenses/by-nc-sa/4.0/,no,yes,yes,yes,Source did not give a version; check the source page
+CC-BY-NC-SA-4.0,CC BY-NC-SA 4.0,https://creativecommons.org/licenses/by-nc-sa/4.0/,no,yes,yes,yes,
+CC-BY-NC-ND,CC BY-NC-ND (version not stated),https://creativecommons.org/licenses/by-nc-nd/4.0/,no,no,no,yes,Source did not give a version; check the source page
+CC-BY-NC-ND-3.0,CC BY-NC-ND 3.0,https://creativecommons.org/licenses/by-nc-nd/3.0/,no,no,no,yes,
+CC-BY-NC-ND-4.0,CC BY-NC-ND 4.0,https://creativecommons.org/licenses/by-nc-nd/4.0/,no,no,no,yes,
+OGL-UK-3.0,Open Government Licence v3.0,https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/,yes,yes,no,yes,Use the provider's attribution statement
+sketchfab-standard,Sketchfab Standard licence,https://sketchfab.com/licenses,check,check,no,yes,Paid or store licence; link only
+sketchfab-editorial,Sketchfab Editorial licence,https://sketchfab.com/licenses,no,check,no,yes,Editorial use only; link only
+all-rights-reserved,All rights reserved (view at source only),,no,no,no,yes,Link or the host's own embed only
+restricted,Restricted access,,no,no,no,yes,Access is controlled by the host; link only
+unknown,Licence not stated,,check,check,check,yes,Treat as all rights reserved; link only

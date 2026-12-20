@@ -1,0 +1,9 @@
+provider_id,name,homepage,type,how_collected,attribution_note
+openheritage3d,Open Heritage 3D,https://openheritage3d.org/,archive,DataCite DOI metadata (CC0),Cite creators; year; title; Distributed by Open Heritage 3D; DOI
+sketchfab,Sketchfab,https://sketchfab.com/,platform,Sketchfab Data API v3 search (metadata and links only),Credit the model author with a link to the model and its licence
+zenodo,Zenodo,https://zenodo.org/,archive,DataCite DOI metadata (CC0),Cite as shown on the record
+ads,Archaeology Data Service,https://archaeologydataservice.ac.uk/,archive,DataCite DOI metadata (CC0),Cite as shown on the record
+superspl-at,SuperSplat,https://superspl.at/,platform,Hand-picked scene pages only,Credit the scene author with a link to the scene
+smithsonian,Smithsonian 3D,https://3d.si.edu/,museum,Smithsonian 3D API,Smithsonian Open Access (CC0)
+kompakkt,Kompakkt,https://kompakkt.de/,archive,Hand-picked; check per object,Credit as shown on the object
+contributor,Direct contributor,,person,Submitted through the contribution form,As agreed with the contributor

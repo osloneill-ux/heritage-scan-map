@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heritage Scan Map</title>
+<meta name="description" content="A free, open map of lidar, photogrammetry and Gaussian splat scans of heritage sites around the world, linking to each scan at its source.">
+<!-- Placeholder interface. The real design will replace this file; keep the data loading and attribution. -->
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+  :root{--bg:#14161a;--panel:#1d2026;--text:#eceae4;--muted:#a3a7ae;--accent:#e8b04a}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+  #map{position:absolute;inset:0}
+  header{position:absolute;top:12px;left:12px;z-index:2;background:var(--panel);padding:12px 16px;border-radius:12px;max-width:340px;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+  header h1{margin:0 0 4px;font-size:18px}
+  header p{margin:0;color:var(--muted);font-size:13px}
+  .filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .filters label{font-size:13px;display:flex;gap:4px;align-items:center;background:#262a31;padding:4px 8px;border-radius:999px;cursor:pointer}
+  .maplibregl-popup-content{background:var(--panel);color:var(--text);border-radius:10px;padding:12px 14px;max-width:300px}
+  .maplibregl-popup-tip{border-top-color:var(--panel)!important;border-bottom-color:var(--panel)!important}
+  .maplibregl-popup-content h2{font-size:15px;margin:0 0 6px}
+  .maplibregl-popup-content dl{margin:0;font-size:13px;display:grid;grid-template-columns:auto 1fr;gap:2px 8px}
+  .maplibregl-popup-content dt{color:var(--muted)}
+  .maplibregl-popup-content dd{margin:0}
+  .maplibregl-popup-content a{color:var(--accent)}
+  .go{display:inline-block;margin-top:8px;font-weight:600}
+  .credit{margin-top:8px;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Heritage Scan Map</h1>
+  <p><span id="count">Loading…</span> Every pin links to the scan where it is published, under that publisher's licence.</p>
+  <div class="filters" id="filters"></div>
+</header>
+<div id="map"></div>
+<script>
+const TYPES = {
+  terrestrial_lidar: ["Terrestrial lidar", "#e8b04a"],
+  aerial_lidar: ["Aerial lidar", "#d9822b"],
+  mobile_lidar: ["Mobile lidar", "#d9822b"],
+  lidar_and_photogrammetry: ["Lidar + photogrammetry", "#f2d16b"],
+  photogrammetry: ["Photogrammetry", "#5fb3b3"],
+  aerial_photogrammetry: ["Aerial photogrammetry", "#4a90c2"],
+  "3dgs": ["Gaussian splat", "#c678dd"],
+  mesh: ["Mesh", "#98c379"],
+  unknown: ["Not stated", "#8a8f98"]
+};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
+
+const map = new maplibregl.Map({
+  container: "map",
+  style: "https://tiles.openfreemap.org/styles/dark",
+  center: [10, 25], zoom: 1.6,
+  attributionControl: {compact: false, customAttribution:
+    'Scan records: <a href="https://openheritage3d.org/" target="_blank" rel="noopener">Open Heritage 3D</a> via <a href="https://datacite.org/" target="_blank" rel="noopener">DataCite</a> (metadata CC0) and other sources. Each scan keeps its own licence.'}
+});
+map.addControl(new maplibregl.NavigationControl(), "bottom-right");
+
+fetch("data/scans.geojson").then(r => r.json()).then(data => {
+  document.getElementById("count").textContent = data.features.length.toLocaleString() + " scans.";
+  const present = new Set(data.features.map(f => f.properties.type));
+  const on = new Set(present);
+  const box = document.getElementById("filters");
+  for (const [k, [label, colour]] of Object.entries(TYPES)) {
+    if (!present.has(k)) continue;
+    const l = document.createElement("label");
+    l.innerHTML = `<input type="checkbox" checked> <span style="color:${colour}">●</span> ${esc(label)}`;
+    l.querySelector("input").onchange = e => { e.target.checked ? on.add(k) : on.delete(k); refresh(); };
+    box.appendChild(l);
+  }
+  const refresh = () => map.getSource("scans").setData({type: "FeatureCollection",
+    features: data.features.filter(f => on.has(f.properties.type))});
+
+  map.on("load", () => {
+    map.addSource("scans", {type: "geojson", data, cluster: true, clusterRadius: 40, clusterMaxZoom: 12});
+    map.addLayer({id: "clusters", type: "circle", source: "scans", filter: ["has", "point_count"],
+      paint: {"circle-color": "#e8b04a", "circle-opacity": .85,
+        "circle-radius": ["step", ["get", "point_count"], 14, 20, 18, 100, 24],
+        "circle-stroke-width": 2, "circle-stroke-color": "#14161a"}});
+    map.addLayer({id: "cluster-count", type: "symbol", source: "scans", filter: ["has", "point_count"],
+      layout: {"text-field": ["get", "point_count_abbreviated"], "text-size": 12, "text-font": ["Noto Sans Bold"]},
+      paint: {"text-color": "#14161a"}});
+    const colour = ["match", ["get", "type"]];
+    for (const [k, [, c]] of Object.entries(TYPES)) colour.push(k, c);
+    colour.push("#8a8f98");
+    map.addLayer({id: "points", type: "circle", source: "scans", filter: ["!", ["has", "point_count"]],
+      paint: {"circle-color": colour, "circle-radius": 7, "circle-stroke-width": 2, "circle-stroke-color": "#14161a"}});
+
+    map.on("click", "clusters", async e => {
+      const f = e.features[0];
+      const z = await map.getSource("scans").getClusterExpansionZoom(f.properties.cluster_id);
+      map.easeTo({center: f.geometry.coordinates, zoom: z});
+    });
+    map.on("click", "points", e => {
+      const p = e.features[0].properties;
+      const url = safeUrl(p.url), lic = safeUrl(p.licence_url);
+      new maplibregl.Popup({maxWidth: "320px"}).setLngLat(e.features[0].geometry.coordinates).setHTML(`
+        <h2>${esc(p.title)}</h2>
+        <dl>
+          ${p.place ? `<dt>Place</dt><dd>${esc(p.place)}</dd>` : ""}
+          <dt>Type</dt><dd>${esc((TYPES[p.type] || TYPES.unknown)[0])}</dd>
+          ${p.date ? `<dt>Date</dt><dd>${esc(p.date)}</dd>` : ""}
+          ${p.provider ? `<dt>Host</dt><dd>${esc(p.provider)}</dd>` : ""}
+          <dt>Licence</dt><dd>${lic ? `<a href="${esc(lic)}" target="_blank" rel="noopener">${esc(p.licence)}</a>` : esc(p.licence)}</dd>
+        </dl>
+        ${url ? `<a class="go" href="${esc(url)}" target="_blank" rel="noopener">View at source →</a>` : ""}
+        <div class="credit">${esc(p.credit)}</div>`).addTo(map);
+    });
+    for (const id of ["clusters", "points"]) {
+      map.on("mouseenter", id, () => map.getCanvas().style.cursor = "pointer");
+      map.on("mouseleave", id, () => map.getCanvas().style.cursor = "");
+    }
+  });
+});
+</script>
+</body>
+</html>

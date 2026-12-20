@@ -1,0 +1,8 @@
+heritage.db
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Sketchfab candidates are kept in the private repository (see docs/SOURCES.md)
+data/candidates/sketchfab.csv
+data/link-report.csv

@@ -1,0 +1,16 @@
+name: Check data
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python build.py
+      - name: Map file is up to date
+        run: git diff --exit-code site/data/scans.geojson || (echo "Run python build.py and commit site/data/scans.geojson" && exit 1)
