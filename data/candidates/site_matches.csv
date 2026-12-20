@@ -1,6 +1,6 @@
 scan_id,scan_title,strength,qid,name_en,name_cy,name_native,distance_m,designation,world_heritage,country,shared_words,lat,lon
 dc-10.26301-n3kf-7713,101 E 15th St. NYC - Map the Moment,strong,Q111395056,Moxy NYC East Village,,,419,,,United States,nyc,40.731552,-73.98953
-dc-10.26301-kyma-gq49,150 - 178 Valencia St. and Central Freeway - Map the Moment,strong,Q564339,Central Freeway,,,167,,,United States,central freeway,37.77,-122.421
+dc-10.26301-kyma-gq49,150 - 178 Valencia St. and Central Freeway - Map the Moment,rejected,Q564339,Central Freeway,,,167,,,United States,central freeway,37.77,-122.421
 dc-10.26301-39y0-0z26,19th century shipwreck (Baidak) at Khortytsia National Reserve,strong,Q914907,Khortytsia,,Хортиця,259,,,Ukraine,khortytsia,47.82,35.1
 dc-10.26301-hnn2-dt82,301 - 333 Valencia St. and 14th St. - Map the Moment,strong,Q4644616,826 Valencia,,,901,,,United States,valencia,37.7597,-122.422
 dc-10.26301-31hk-gj34,"394 W Broadway, NYC - Map the Moment",strong,Q105206893,NYC iSchool,,,221,,,United States,nyc,40.7246823,-74.0050859
@@ -44,7 +44,7 @@ dc-10.26301-vngf-1h12,Angkor Wat Western Causeway,strong,Q43473,Angkor Wat,Angko
 dc-10.26301-cb63-bs37,Anhenunge' Miskiyy (KFA-KSD-5),weak,Q114354173,Global Residence,,,148,,,Maldives,,4.96068,73.4623
 dc-10.26301-vv0h-dq68,Annaberg Plantation,weak,Q4767740,Annaberg Historic District,,,0,National Register of Historic Places listed place,,United States,annaberg,18.364444,-64.728889
 dc-10.26301-4d56-gj21,Antarctic Expedition Huts - Scotts Discovery,strong,Q15214127,Discovery Hut,,,8,Historic Site or Monument (Antarctica),,,discovery,-77.8458,166.642
-dc-10.26301-fexy-pm96,Antarctic Expedition Huts - Scotts Terra Nova Hut,strong,Q973919,Terra Nova Expedition,,,328,,,,expedition nova terra,-77.636042,166.416974
+dc-10.26301-fexy-pm96,Antarctic Expedition Huts - Scotts Terra Nova Hut,rejected,Q973919,Terra Nova Expedition,,,328,,,,expedition nova terra,-77.636042,166.416974
 dc-10.26301-43dt-jv84,Antarctic Expedition Huts - Shackletons Hut,strong,Q20013670,Shackleton's Hut,,,332,Historic Site or Monument (Antarctica),,,hut,-77.55,166.166666666
 dc-10.26301-kz88-9d21,Apollo 1 - Grissom White and Chaffee Memorial at Launch Complex 34,strong,Q1034347,Cape Canaveral Launch Complex 34,,,15,,,United States,launch,28.521944444,-80.561111111
 dc-10.34946-d6qc7r,Asinou Church,strong,Q30773293,Asinou - Panagia Phorbiotissa,,,86,part of UNESCO World Heritage Site,351-003,Cyprus,asinou,35.0463,32.9725
@@ -122,7 +122,7 @@ dc-10.26301-tt9n-0168,Cape Canaveral Space History - Mercury Friendship 7 at Lau
 dc-10.26301-dpmx-zs95,Castello Svevo di Rocca Imperiale,strong,Q16538198,Castello Svevo of Rocca Imperiale,,,21,Italian national heritage,,Italy,castello imperiale rocca svevo,40.109514,16.577151
 dc-10.34946-d6fw2j,Castle of Kolossi,strong,Q1584818,Kolossi Castle,,,21,,,Cyprus,castle kolossi,34.665,32.93416667
 dc-10.34946-d6s592,Castle of Lemesos,strong,Q2247315,Limassol Castle,,Κάστρο Λεμεσού,50,,,Cyprus,castle,34.672308,33.041625
-dc-10.34946-d6ts39,Catalina Island Bathymetric Scans (2024.03-catalina-rtkcam),strong,Q5051264,Catalina Island Marine Institute,,,332,,,United States,catalina island,33.3738,-118.3563
+dc-10.34946-d6ts39,Catalina Island Bathymetric Scans (2024.03-catalina-rtkcam),rejected,Q5051264,Catalina Island Marine Institute,,,332,,,United States,catalina island,33.3738,-118.3563
 dc-10.26301-y75k-5550,Cathedral of Beauvais,strong,Q513300,Beauvais Cathedral,Eglwys Gadeiriol Beauvais,Cathédrale Saint-Pierre de Beauvais,13,classified historical monument,,France,beauvais cathedral,49.4325,2.081388888
 dc-10.26301-kbgp-9c03,Cedar Creek Grist Mill,strong,Q5056630,Cedar Creek Grist Mill,,,98,National Register of Historic Places listed place,,United States,cedar creek grist mill,45.9383,-122.582
 dc-10.26301-zaqy-mc59,Ceramic Vessels at Pumapungo Museum,strong,Q41101321,Museo Pumapungo,,,201,,,Ecuador,pumapungo,-2.9060782,-78.9968199
@@ -133,7 +133,7 @@ dc-10.26301-w54r-pb82,Chav de Huantar,strong,Q732554,Chavin de Huantar,,,203,Wor
 dc-10.34946-d6v31z,"Chicano Park, San Diego, California",strong,Q5095939,Chicano Park,,,23,National Historic Landmark,,United States,chicano,32.70015556,-117.14301111
 dc-10.26301-2atk-cq42,Chichen Itza,strong,Q5859,Chichen Itza,Chichén Itzá,,47,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
 dc-10.34946-d6ns3r,Chichen Itza Tourist Zone - NCALM Aerial LiDAR,strong,Q5859,Chichen Itza,Chichén Itzá,,57,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
-dc-10.26301-rg3a-nr94,Chiesa di San Francesco o del Rosario - Rocca Imperiale,strong,Q16538198,Castello Svevo of Rocca Imperiale,,,161,Italian national heritage,,Italy,imperiale rocca,40.109514,16.577151
+dc-10.26301-rg3a-nr94,Chiesa di San Francesco o del Rosario - Rocca Imperiale,rejected,Q16538198,Castello Svevo of Rocca Imperiale,,,161,Italian national heritage,,Italy,imperiale rocca,40.109514,16.577151
 dc-10.34946-d68c7q,Chrysoroyiatissa Monastery,none,,,,,,,,,,,
 dc-10.26301-4ttv-q296,Chumash Painted Cave,strong,Q4518038,Chumash Painted Cave State Historic Park,,,77,,,United States,cave chumash painted,34.504166666,-119.786944444
 dc-10.26301-74v4-k412,Chunakhola - Mosque City of Bagerhat,strong,Q25586848,Chuna Khola Mosque,,,6,,,Bangladesh,mosque,22.678598,89.732139
@@ -169,11 +169,11 @@ dc-10.34946-d6js46,Culuccia: coastal area - 2025,none,,,,,,,,,,,
 dc-10.34946-d6z01v,Culuccia: north area - 2022,none,,,,,,,,,,,
 dc-10.34946-d6r30n,Cuyamaca (2023.03.03-cuyamaca),strong,Q5197090,Cuyamaca Peak,,,67,,,United States,cuyamaca,32.9467,-116.606
 dc-10.34946-d6m885,Cuyamaca Peak (2023.11.06-14-cuyamacapeak),strong,Q5197090,Cuyamaca Peak,,,23,,,United States,cuyamaca peak,32.9467,-116.606
-dc-10.5284-1125909,"Data from a Building Survey and Construction integrated recording at Dews Farm, Hillingdon, Greater London, 2020-2021 (HS2 Phase One)",strong,Q23301448,Dews Farm Sand Pits,,,554,,,United Kingdom,dews farm,51.584,-0.4736
-dc-10.5284-1125950,"Data from a Building Survey and Construction Integrated Recording at Durham Farm, Wendover Dean, Buckinghamshire, 2020-2021 (HS2 Phase One)",strong,Q26499571,Wendover Dean Farm Cottage And Wisteria Cottage,,,179,Grade II listed building,,United Kingdom,dean farm wendover,51.733407,-0.724066
+dc-10.5284-1125909,"Data from a Building Survey and Construction integrated recording at Dews Farm, Hillingdon, Greater London, 2020-2021 (HS2 Phase One)",rejected,Q23301448,Dews Farm Sand Pits,,,554,,,United Kingdom,dews farm,51.584,-0.4736
+dc-10.5284-1125950,"Data from a Building Survey and Construction Integrated Recording at Durham Farm, Wendover Dean, Buckinghamshire, 2020-2021 (HS2 Phase One)",rejected,Q26499571,Wendover Dean Farm Cottage And Wisteria Cottage,,,179,Grade II listed building,,United Kingdom,dean farm wendover,51.733407,-0.724066
 dc-10.5284-1125949,"Data from a Building Survey and Construction integrated recording at RAF Greatworth Park, Greatworth, Northamptonshire, 2021-2022 (HS2 Phase One)",strong,Q1983883,Greatworth,Greatworth,,404,,,United Kingdom,greatworth,52.09,-1.19
 dc-10.5284-1125946,"Data from a Building Survey and Construction Integrated Recording at Road Barn Farm, Wendover, Buckinghamshire, 2019-2021 (HS2 Phase One)",strong,Q26411832,Barn To North Of Smalldeam Farmhouse,,,650,Grade II listed building,,United Kingdom,barn,51.748235,-0.74314
-dc-10.5284-1129088,"Data from a Building Survey at Capitol Joinery Timber Yard, Coleshill, Warwickshire, 2019-2023 (HS2 Phase One)",strong,Q26286249,Coleshill Hall Farmhouse,,,65,Grade II listed building,,United Kingdom,coleshill,52.49183515,-1.72040281
+dc-10.5284-1129088,"Data from a Building Survey at Capitol Joinery Timber Yard, Coleshill, Warwickshire, 2019-2023 (HS2 Phase One)",rejected,Q26286249,Coleshill Hall Farmhouse,,,65,Grade II listed building,,United Kingdom,coleshill,52.49183515,-1.72040281
 dc-10.5284-1129150,"Data from a Building Survey at Curzon Street Wall, Birmingham, West Midlands, 2019-2023 (HS2 Phase One)",strong,Q117715173,One Eastside,,,387,,,United Kingdom,one,52.4826458,-1.8902583
 dc-10.5284-1119901,"Data from a Building Survey at Grade II Listed Statue of Robert Stephenson, Camden, 2020 (HS2 Phase One)",strong,Q27084501,Statue of Robert Stephenson,,,82,Grade II listed building,,United Kingdom,robert statue stephenson,51.527865,-0.132594
 dc-10.5284-1125947,"Data from a Building Survey at Greatworth Hall, Northamptonshire, 2020-2022 (HS2 Phase One)",strong,Q26292370,Greatworth Hall,,,417,Grade II listed building,,United Kingdom,greatworth hall,52.08025535,-1.180886815
@@ -190,7 +190,7 @@ dc-10.5284-1122726,"Data from an Archaeological Mitigation at Coleshill Moat and
 dc-10.5284-1125917,"Data from an Excavation and Construction Integrated Recording at The Lodge, Quainton, Buckinghamshire, 2020-2021 (HS2 Phase One)",strong,Q4983267,Buckinghamshire Railway Centre,,,701,,,United Kingdom,buckinghamshire,51.865,-0.929
 dc-10.5284-1134881,"Data from Building Survey Work at 14-15 Melton Street, Camden, 2017 to 2019 (HS2 Phase One)",strong,Q26407030,14 and 15 Melton Street,,,122,Grade II listed building,,United Kingdom,melton,51.527463,-0.135003
 dc-10.5284-1135760,"Data from Building Survey Work at Moor Cottages, Knox's Grave Lane, Lichfield, Staffordshire, 2020-2023 (HS2 Phase One)",weak,Q7658481,Swinfen and Packington,,,719,,,United Kingdom,,52.65,-1.78333
-dc-10.5284-1122714,"Data from Building Survey Work at The Old Barn, Birmingham Road, Coleshill, Warwickshire, 2020-2022 (HS2 Phase One)",strong,Q26286249,Coleshill Hall Farmhouse,,,61,Grade II listed building,,United Kingdom,coleshill,52.49183515,-1.72040281
+dc-10.5284-1122714,"Data from Building Survey Work at The Old Barn, Birmingham Road, Coleshill, Warwickshire, 2020-2022 (HS2 Phase One)",rejected,Q26286249,Coleshill Hall Farmhouse,,,61,Grade II listed building,,United Kingdom,coleshill,52.49183515,-1.72040281
 dc-10.26301-qx9f-av27,Deadwood,weak,Q262483,Deadwood,Deadwood,Owáyasu Otȟúŋwahe,144,,,United States,deadwood,44.376666666,-103.729166666
 dc-10.34946-d6s019,Debris Basins - Post Eaton Fire,weak,Q6924627,Mount Wilson Toll Road,,,743,,,United States,,34.1983,-118.054
 dc-10.34946-d6rp5d,Delphi Archaeological Site,strong,Q17652439,archaeological Site of Delphi,,,221,World Heritage Site,393,Greece,archaeological delphi,38.482015,22.500215
@@ -205,7 +205,7 @@ dc-10.5284-1117730,"Digital Datasets from a Flood Alleviation Scheme at Swine Ca
 dc-10.26301-wrg9-p135,Downtown Madaba,weak,Q1683958,Madaba,,مادبا,492,,,Jordan,madaba,31.716666666,35.8
 dc-10.26301-5ec5-gp52,Early Iron Age artifacts from Ukraine at the National Museum of the History of Ukraine,strong,Q2084457,National Museum of the History of Ukraine,,Перший державний музей,7,architectural monument of local significance of Ukraine,,Ukraine,history museum ukraine,50.45833333,30.51611111
 dc-10.34946-d6xk5x,Eaton Fire 2025 (segmented),weak,Q49055340,Mount Zion,,,777,,,United States,,34.214166666,-118.028055555
-dc-10.34946-d6689t,Eglise catholique Saint-Pierre-le-Jeune,strong,Q1534869,Saint-Pierre-le-Jeune Protestant Church,,,334,monument historique inscrit,,France,jeune pierre,48.585555555,7.746388888
+dc-10.34946-d6689t,Eglise catholique Saint-Pierre-le-Jeune,rejected,Q1534869,Saint-Pierre-le-Jeune Protestant Church,,,334,monument historique inscrit,,France,jeune pierre,48.585555555,7.746388888
 dc-10.26301-1xpb-f167,"Ehgan Ziyaaraiyy, Hukuru miskiyy sarahahdhu",weak,Q4180967,Rasgetheemu,,,213,,,Maldives,,5.80805556,73.00333333
 dc-10.34946-d68k51,El Caracol - Chichen Itza,strong,Q2253987,"El Caracol, Chichen Itza",,,7,,,Mexico,caracol chichen itza,20.6792,-88.5707
 dc-10.34946-d64s4g,El Gran Juego de Pelota - Chichen Itza,strong,Q5859,Chichen Itza,Chichén Itzá,,223,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
@@ -224,7 +224,7 @@ dc-10.26301-as7e-1y57,Fontana delle Piazza Santa Maria - Rome,weak,Q5197044,Pala
 dc-10.26301-k5y6-jr37,Fontana delle Tartarughe - Rome,strong,Q936296,Fontana delle Tartarughe,,,7,,,Italy,delle fontana tartarughe,41.893805555,12.4775
 dc-10.26301-grmg-5g50,Fontana di Piazza Farnese - Rome,weak,Q523026,historic centre of Rome,Hen Rufain,,458,part of UNESCO World Heritage Site,91-001,Italy,rome,41.899,12.47
 dc-10.34946-d6388h,Forest Falls (2022.11.15-forestfalls),strong,Q5468854,Forest Falls,,,7,,,United States,falls forest,34.0883,-116.92
-dc-10.5284-1012711,Forest of Dean Archaeological Survey: LiDAR Survey,strong,Q116738921,Dean Forest Railway Museum,,,237,,,United Kingdom,dean forest,51.736386,-2.538743
+dc-10.5284-1012711,Forest of Dean Archaeological Survey: LiDAR Survey,rejected,Q116738921,Dean Forest Railway Museum,,,237,,,United Kingdom,dean forest,51.736386,-2.538743
 dc-10.26301-6n10-bt34,Fort Brown,weak,Q2613729,Fort Brown,,,490,National Historic Landmark,,United States,brown fort,25.88623361,-97.49405649
 dc-10.26301-vekr-zf42,Fort Conger,weak,Q58189509,Dedricks Hut,,,57,classified federal heritage building of Canada,,Canada,,81.7449,-64.7858
 dc-10.26301-qcc3-b484,Fort Laramie National Historic Site,strong,Q67202805,Fort Laramie National Historic Site,Fort Laramie National Historic Site,Fort Laramie National Historic Site,995,National Register of Historic Places listed place,,United States,fort historic laramie,42.2030166,-104.5459112
@@ -293,7 +293,7 @@ dc-10.26301-hevx-jf76,Iy Mo,weak,Q621498,Osun-Osogbo,,Osun-Osogbo,193,World Heri
 dc-10.26301-403p-tb11,Jack London Wolf House,strong,Q8029846,Wolf House,,,502,National Register of Historic Places contributing property,,United States,house wolf,38.3506,-122.543
 dc-10.26301-prmc-an45,Jackson Rooming House - A Jim Crow Era Boarding House in the South,strong,Q6117358,Jackson Rooming House,,,10,National Register of Historic Places listed place,,United States,house jackson rooming,27.952222,-82.451944
 dc-10.34946-d6js3t,Jam Jaskar Goth,none,,,,,,,,,,,
-dc-10.26301-pb6n-zc53,Jamia Masjid Khudabad,strong,Q67027046,GBPS Khudabad Masjid Paro,,,181,,,Pakistan,khudabad masjid,26.6473,67.738
+dc-10.26301-pb6n-zc53,Jamia Masjid Khudabad,rejected,Q67027046,GBPS Khudabad Masjid Paro,,,181,,,Pakistan,khudabad masjid,26.6473,67.738
 dc-10.26301-9q3d-b036,Jaulian,strong,Q593411,Jaulian,,,69,part of UNESCO World Heritage Site,139-015,Pakistan,jaulian,33.76552,72.87498
 dc-10.26301-kzxj-hs89,John Muir Birthplace,strong,Q6249696,John Muir's Birthplace,,,3,category B listed building,,United Kingdom,birthplace john muir,56.0029,-2.51693
 dc-10.26301-0scs-yy66,John Muir National Historic Site,strong,Q1701162,John Muir National Historic Site,John Muir National Historic Site,John Muir National Historic Site,146,National Historic Landmark,,United States,historic john muir,37.9913,-122.133
@@ -310,7 +310,7 @@ dc-10.26301-1wv3-9775,Komainu/ Kobe/ Ikuta-jinja,strong,Q11574764,Ikuta‐ku,,,9
 dc-10.26301-2xa9-r925,Kompleks Makam Sultan Malikussaleh (F1),strong,Q56230042,Sultan Malikussaleh Cemetery,,,18,,,Indonesia,malikussaleh sultan,5.132361111,97.203527777
 dc-10.26301-dmnp-zr61,Kompleks Makam Sultan Malikussaleh (F2),strong,Q56230042,Sultan Malikussaleh Cemetery,,,20,,,Indonesia,malikussaleh sultan,5.132361111,97.203527777
 dc-10.26301-d9zw-y286,Kompleks Makam Tuan Maqdum (Sayed Muhammad Al-Kadir),strong,Q64827221,Makam Tgk. Dibitai,,,356,,,Indonesia,makam,5.537916666,95.291833333
-dc-10.26301-e9vp-dr86,Kompleks Meunasah Tuha Dayah Muara (F2),strong,Q18052230,Dayah Muara,,,62,,,Indonesia,dayah muara,5.323,95.956
+dc-10.26301-e9vp-dr86,Kompleks Meunasah Tuha Dayah Muara (F2),rejected,Q18052230,Dayah Muara,,,62,,,Indonesia,dayah muara,5.323,95.956
 dc-10.34946-d66c73,Kourion - House of Eustolios,strong,Q139330146,House of the Gladiators at Kourion,,,674,,,Cyprus,house kourion,34.6680917,32.8830325
 dc-10.26301-yyvg-1157,Kuagannu Cemetery - Hulhumeedhoo (SEN-HMD-1),strong,Q10998352,Hulhumeedhoo,,,737,,,Maldives,hulhumeedhoo,-0.587218,73.231238
 dc-10.26301-9cpm-7h71,Kuda Miskiiy - Gaafaru (KFA-GFR-3),strong,Q599234,Gaafaru,,,317,,,Maldives,gaafaru,4.73611111,73.49861111
@@ -354,7 +354,7 @@ dc-10.34946-d6tc7p,Madelemang Old Settlement II Site,weak,Q124114004,SD Negeri 1
 dc-10.26301-z4ay-yf48,Madrasa al-Jaqmaqiya,weak,Q3678596,Ancient City of Damascus,Dinas Hynafol Damascus,,160,World Heritage Site,20,Syria,,33.51111222,36.30639
 dc-10.26301-e5en-xf49,Mahd adh Dhahab Slag Mound 1,none,,,,,,,,,,,
 dc-10.26301-cwze-5241,Mahd adh Dhahab Slag Mound 2,none,,,,,,,,,,,
-dc-10.26301-9t2g-8z25,Makam Cot Bada Baroeh 1,strong,Q13546290,Cot Bada Baroh,,,94,,,Indonesia,bada cot,5.22,96.746
+dc-10.26301-9t2g-8z25,Makam Cot Bada Baroeh 1,rejected,Q13546290,Cot Bada Baroh,,,94,,,Indonesia,bada cot,5.22,96.746
 dc-10.26301-rbzy-c847,Makam Habib 1,weak,Q123802768,SD Negeri 4 Jeumpa,,,354,,,Indonesia,,5.1888,96.62
 dc-10.26301-znx5-bm31,Makam Nisan Granit (F1),weak,Q12476093,Beuringen,,,188,,,Indonesia,,5.137,97.203
 dc-10.26301-hxz2-j852,Makam Nisan Granit (F2),weak,Q12476093,Beuringen,,,189,,,Indonesia,,5.137,97.203
@@ -368,16 +368,16 @@ dc-10.26301-dvwv-7f88,Makam Tengku Di Bitay (Selahaddin),strong,Q64827221,Makam 
 dc-10.26301-52e0-7r07,Makam Teungku Meurah (F5),weak,Q12476421,Bireun Meunasah Teungku Digadong,,,707,,,Indonesia,teungku,5.192,96.697
 dc-10.26301-zvms-ht65,Makam Teungku Peuet Ploh Peuet,weak,Q12476093,Beuringen,,,307,,,Indonesia,,5.137,97.203
 dc-10.26301-hfj0-kq76,Makam Tgk Marhum,weak,Q123768145,MIN 16 Bireuen,,,144,,,Indonesia,,5.198608,96.575841
-dc-10.26301-w6g8-zh94,Malindi Mosque - Kilwa Kisiwani,strong,Q2035513,Great Mosque of Kilwa,,,245,,,Tanzania,kilwa mosque,-8.9591,39.4982
+dc-10.26301-w6g8-zh94,Malindi Mosque - Kilwa Kisiwani,rejected,Q2035513,Great Mosque of Kilwa,,,245,,,Tanzania,kilwa mosque,-8.9591,39.4982
 dc-10.26301-60ms-dk30,Mandalay Shipwreck - Biscayne Bay,none,,,,,,,,,,,
 dc-10.26301-36b2-mp38,Manzanar National Historic Site,strong,Q49521356,Manzanar National Historic Site,,,254,,,United States,historic manzanar,36.725555555,-118.154722222
 dc-10.26301-mhb0-3218,Marble House,strong,Q2650982,Marble House,Marble House,,16,National Historic Landmark,,United States,house marble,41.461956,-71.305617
 dc-10.26301-kvf6-cz65,Maritime archaeology artifacts from Ukarine at Khortytsia National Reserve,strong,Q914907,Khortytsia,,Хортиця,259,,,Ukraine,khortytsia,47.82,35.1
 dc-10.34946-d6pk64,Masjid At-taqwa Lerabain,weak,Q26751697,Tanjung Kiulerabaing,,,139,,,Indonesia,,-8.436388888,124.567222222
 dc-10.26301-h7ce-2590,Masjid Tgk. Di Kandang (O1),strong,Q18748201,Kandang,,,532,,,Indonesia,kandang,5.25,95.912
-dc-10.26301-0w4e-en15,Masjid Tuha Bueng Sidom (F1),strong,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
-dc-10.26301-9tk7-h175,Masjid Tuha Bueng Sidom (F1),strong,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
-dc-10.26301-gjg6-9353,Masjid Tuha Bueng Sidom (F1),strong,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
+dc-10.26301-0w4e-en15,Masjid Tuha Bueng Sidom (F1),rejected,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
+dc-10.26301-9tk7-h175,Masjid Tuha Bueng Sidom (F1),rejected,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
+dc-10.26301-gjg6-9353,Masjid Tuha Bueng Sidom (F1),rejected,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
 dc-10.26301-41q8-fd26,Masjid Tuha Bugeng (F1),strong,Q25198228,Krueng Bugeng,,,890,,,Indonesia,bugeng,5.201666666,96.556388888
 dc-10.26301-8q1w-d307,Masjid Tuha Indrapuri (F1),strong,Q4845987,Indrapuri,,,434,,,Indonesia,indrapuri,5.419,95.448
 dc-10.26301-gj39-0514,Masjid Tuha Lam Ura (F1),strong,Q12472785,Ateuk Lam Ura,,,609,,,Indonesia,lam ura,5.48,95.355
@@ -447,7 +447,7 @@ dc-10.26301-z86f-3z78,Okotoks Erratic,strong,Q859199,Okotoks Erratic,,,36,provin
 dc-10.34946-d69c71,Old Settlement of Lewohala,weak,Q12488066,Jontona,,,765,,,Indonesia,,-8.295277777,123.515833333
 dc-10.34946-d6501q,Omphalos - Delphi Museum,strong,Q19726392,Omphalos of Delphi,,,216,,,Greece,delphi omphalos,38.4816887,22.5013012
 dc-10.34946-d6dw27,"Orsanmichele, Florence",weak,Q2947745,Museum of Orsanmichele,Amgueddfa Orsanmichele,,21,Italian national heritage,,Italy,orsanmichele,43.770785,11.254772
-dc-10.34946-d65c7s,"Ospedale degli Innocenti, Florence",strong,Q116844709,High Altar of Ospedale degli Innocenti,,,20,,,,degli innocenti ospedale,43.77632,11.26102
+dc-10.34946-d65c7s,"Ospedale degli Innocenti, Florence",rejected,Q116844709,High Altar of Ospedale degli Innocenti,,,20,,,,degli innocenti ospedale,43.77632,11.26102
 dc-10.26301-vdae-mr89,Palace of Fine Arts,strong,Q1139081,Palace of Fine arts,,Palacio de Bellas Artes,22,Artistical monument,,Mexico,arts fine palace,19.435277777,-99.141388888
 dc-10.26301-jgf3-jm06,Palacio Rivero - Chan Chan Archaeological Zone,strong,Q277540,Chan Chan,,Chan Chan,366,World Heritage Site,366,Peru,chan,-8.110555555,-79.075
 dc-10.26301-4h29-7e80,Palacio Tschudi - Chan Chan,strong,Q277540,Chan Chan,,Chan Chan,70,World Heritage Site,366,Peru,chan,-8.110555555,-79.075
@@ -509,7 +509,7 @@ dc-10.26301-b3jg-7146,Samarkand Registan,strong,Q1373583,Registan,,,17,object of
 dc-10.26301-73pg-r549,San Antonio Missions - Aqueduct,strong,Q10498483,San Antonio Missions,,,513,World Heritage Site,1466,United States,antonio missions,29.3281,-98.46
 dc-10.26301-qg7a-d271,San Antonio Missions - Mission Concepcion,strong,Q6629903,San Antonio Missions National Historical Park,,,323,National Register of Historic Places listed place,,United States,antonio missions,29.39073467,-98.49002503
 dc-10.26301-gke9-zf09,San Antonio Missions - Mission Espada,strong,Q2393728,Mission San Francisco de la Espada,,,305,National Register of Historic Places contributing property,1466-001,United States,espada mission,29.31791059,-98.45028505
-dc-10.26301-v398-0657,San Antonio Missions - Mission San Jose,strong,Q2393728,Mission San Francisco de la Espada,,,468,National Register of Historic Places contributing property,1466-001,United States,mission,29.31791059,-98.45028505
+dc-10.26301-v398-0657,San Antonio Missions - Mission San Jose,rejected,Q2393728,Mission San Francisco de la Espada,,,468,National Register of Historic Places contributing property,1466-001,United States,mission,29.31791059,-98.45028505
 dc-10.26301-tmfy-yc09,San Antonio Missions - Mission San Juan,weak,Q109999648,Mission Parkway Historic-Archeological District,,,733,National Register of Historic Places listed place,,United States,mission,29.3498073,-98.46892919
 dc-10.34946-d6qs3c,San Diego LiDAR Collection - USGS,weak,Q30280240,Kaiser Permanente San Diego Medical Center,,,806,,,United States,diego,32.791531,-117.095142
 dc-10.34946-d6v59p,San Diego Safari Park ALS - 2015,strong,Q1368242,San Diego Zoo Safari Park,,,955,,,United States,diego safari,33.1,-117.0025
@@ -538,7 +538,7 @@ dc-10.26301-pvkt-zq12,Shiva Mandir Johi,strong,Q28868562,Shiva Mandir Johi,,,14,
 dc-10.26301-0skp-z245,Shukhov Tower,strong,Q662367,Shukhov Tower,,Шуховская башня,20,federal cultural heritage site in Russia,,Russia,shukhov tower,55.717222222,37.611388888
 dc-10.34946-d6t01m,Sierras B22 Phase 1A,weak,Q49449849,Snow Bird Mine,,,868,,,United States,,39.124444444,-120.739722222
 dc-10.34946-d6ds3k,Sierras B22 Phase 1B,none,,,,,,,,,,,
-dc-10.5284-1100288,"Site and Survey Data from an Historic Building Recording and Archaeological Watching Brief at the Former Fever Ward of Hexham Workhouse, Dene Avenue, Hexham, Northumberland, 2020",strong,Q26294509,Former Stable Building To North West Of Prospect House,,,489,Grade II listed building,,United Kingdom,building former,54.97165918,-2.100210847
+dc-10.5284-1100288,"Site and Survey Data from an Historic Building Recording and Archaeological Watching Brief at the Former Fever Ward of Hexham Workhouse, Dene Avenue, Hexham, Northumberland, 2020",rejected,Q26294509,Former Stable Building To North West Of Prospect House,,,489,Grade II listed building,,United Kingdom,building former,54.97165918,-2.100210847
 dc-10.5284-1126806,"Site Data from an Archaeological Building Survey at Coleshill Hall Farm, Coleshill, Warwickshire, 2021-2022 (HS2 Phase One)",strong,Q26286249,Coleshill Hall Farmhouse,,,6,Grade II listed building,,United Kingdom,coleshill hall,52.49183515,-1.72040281
 dc-10.5284-1086829,Site Data from an Archaeological Photographic and Photogrammetric Survey at St Margaret's Church and Churchyard 2021,strong,Q17678504,St Margaret's Church and churchyard,,,3,scheduled monument,,United Kingdom,church churchyard margaret,54.35583,-0.536625
 dc-10.5284-1126805,"Site Data from Historic Building and Setting Recording at Hill Farm, Streethay, Lichfield, Staffordshire, 2020 (HS2 Phase One)",strong,Q593965,Streethay,,,344,,,United Kingdom,streethay,52.691,-1.791
@@ -579,7 +579,7 @@ dc-10.26301-zjnn-wx58,Temple of Bel Tourist Photo Reconstruction,strong,Q797481,
 dc-10.34946-d6cp4m,"Temple of Bel, Palmyra, LiDAR Derivatives",strong,Q797481,Temple of Bel,,,72,,,Syria,bel temple,34.547,38.274
 dc-10.34946-d6hc7w,"Temple of Bel, Palmyra, Panoramic Network",strong,Q797481,Temple of Bel,,,38,,,Syria,bel temple,34.547,38.274
 dc-10.26301-ys65-1p53,Temple of Eshmun,strong,Q1367140,Temple of Eshmun,,,12,Tentative World Heritage Site,,Lebanon,eshmun temple,33.585555555,35.398055555
-dc-10.26301-rmgv-c264,Temple of Karnak Obelisks - Luxor,strong,Q11912207,Roman Sanctuary in Luxor Temple,,,432,,,Egypt,luxor temple,25.71554,32.65533
+dc-10.26301-rmgv-c264,Temple of Karnak Obelisks - Luxor,rejected,Q11912207,Roman Sanctuary in Luxor Temple,,,432,,,Egypt,luxor temple,25.71554,32.65533
 dc-10.26301-w47s-yq72,Templo Mayor,strong,Q774021,Templo Mayor,,Templo Mayor,68,,,Mexico,mayor templo,19.435,-99.131389
 dc-10.26301-anvt-a528,Teotihuac - Pyramid of Quetzalcoatl,strong,Q29238,Pyramid of the Sun,,Pirámide del Sol,229,,,Mexico,pyramid,19.6925,-98.8438
 dc-10.26301-w9nz-em50,Tewkesbury Abbey North Transept,weak,Q3405514,Tewkesbury Abbey,Abaty Tewkesbury,Tewkesbury Abbey,24,Grade I listed building,,United Kingdom,abbey tewkesbury,51.9903,-2.1604
@@ -599,13 +599,13 @@ dc-10.26301-sxhy-m751,The Old Friday Mosque at Fonadhoo (LAM-FND-4),strong,Q2776
 dc-10.34946-d6j59w,The Submerged Necropolis of Torre Chianca,strong,Q52822412,Torre Chianca,,,144,,,Italy,chianca torre,40.271667,17.870556
 dc-10.26301-7ymp-ta22,The Twelve Months Fountain of Valentino Park,strong,Q19830,Castello del Valentino,,,784,Italian national heritage,823bis-002,Italy,valentino,45.05379,7.684821
 dc-10.26301-txve-tm52,Theatre and Amphitheatre of Merida,strong,Q64850369,"Roman Theatre, Amphitheatre, the Amphitheatre House",,,223,part of UNESCO World Heritage Site,664-005,Spain,amphitheatre theatre,38.91762,-6.33664
-dc-10.26301-ezrw-bd42,Third Avenue United Church,strong,Q6423625,Knox United Church,,,359,municipal heritage property,,Canada,church united,52.1306,-106.655
+dc-10.26301-ezrw-bd42,Third Avenue United Church,rejected,Q6423625,Knox United Church,,,359,municipal heritage property,,Canada,church united,52.1306,-106.655
 dc-10.34946-d6n012,Tholos of Athena Pronaia - Delphi Archaeological Site,strong,Q12013451,Tholos of Delphi,,,27,archaeological site in Greece,,Greece,delphi tholos,38.480154,22.507896
 dc-10.26301-mpkc-8q07,Thomas Jefferson Memorial,strong,Q326183,Jefferson Memorial,Cofeb Jefferson,Jefferson Memorial,18,National Register of Historic Places listed place,,United States,jefferson memorial,38.881388888,-77.036666666
 dc-10.26301-708h-ss96,Tikal,weak,Q6063031,Tikal National Park,,,960,World Heritage Site,64,Guatemala,tikal,17.21666667,-89.61666667
 dc-10.26301-3h51-9f76,Topaz National Historic Landmark,weak,Q7824771,Topaz War Relocation Center,,,379,National Historic Landmark,,United States,topaz,39.4143965,-112.7727318
 dc-10.26301-5xsf-8w02,Torre dei Baldovinetti - Florence,strong,Q3995346,Torre dei Baldovinetti,,,12,,,Italy,baldovinetti dei torre,43.76901389,11.25378611
-dc-10.34946-d6gs36,"Tower Tomb of Elahbel, Palmyra",strong,Q71990909,Royal Tomb at Palmyra,,,97,,,Syria,palmyra tomb,34.553478,38.250183
+dc-10.34946-d6gs36,"Tower Tomb of Elahbel, Palmyra",rejected,Q71990909,Royal Tomb at Palmyra,,,97,,,Syria,palmyra tomb,34.553478,38.250183
 dc-10.34946-d6c59b,Tron Bon Lei Shelter 1,weak,Q26751697,Tanjung Kiulerabaing,,,435,,,Indonesia,,-8.436388888,124.567222222
 dc-10.34946-d67g7f,Tron Bon Lei Shelter 2,weak,Q26751697,Tanjung Kiulerabaing,,,472,,,Indonesia,,-8.436388888,124.567222222
 dc-10.26301-b8zn-9a17,Trypillian Culture artifacts at the National Museum of the History of Ukraine,weak,Q122296276,"Settlement of Zarubintsy culture, Kiev",,,87,archaeological monument of local importance of Ukraine,,Ukraine,culture,50.457808,30.516908
