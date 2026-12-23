@@ -1,51 +1,254 @@
 scan_id,scan_title,strength,qid,name_en,name_cy,name_native,distance_m,designation,world_heritage,country,shared_words,lat,lon
+dc-10.26301-n3kf-7713,101 E 15th St. NYC - Map the Moment,strong,Q111395056,Moxy NYC East Village,,,419,,,United States,nyc,40.731552,-73.98953
+dc-10.26301-kyma-gq49,150 - 178 Valencia St. and Central Freeway - Map the Moment,rejected,Q564339,Central Freeway,,,167,,,United States,central freeway,37.77,-122.421
 dc-10.26301-39y0-0z26,19th century shipwreck (Baidak) at Khortytsia National Reserve,strong,Q914907,Khortytsia,,Хортиця,259,,,Ukraine,khortytsia,47.82,35.1
+dc-10.26301-hnn2-dt82,301 - 333 Valencia St. and 14th St. - Map the Moment,strong,Q4644616,826 Valencia,,,901,,,United States,valencia,37.7597,-122.422
 dc-10.26301-31hk-gj34,"394 W Broadway, NYC - Map the Moment",strong,Q105206893,NYC iSchool,,,221,,,United States,nyc,40.7246823,-74.0050859
+dc-10.5284-1137057,"3D Data from the Lifting, Relocation and 3D Survey of the Worthyvale Inscribed Stone, Slaughterbridge, Camelford, Cornwall, December 2024",strong,Q17678301,An early Christian memorial stone 380m south east of Worthyvale Manor,,,36,scheduled monument,,United Kingdom,stone worthyvale,50.6401,-4.67551
 dc-10.26301-64zr-1177,455 Valencia St. and Sparrow St. - Map the Moment,strong,Q4644616,826 Valencia,,,664,,,United States,valencia,37.7597,-122.422
+dc-10.26301-9tmb-xh27,956 - 998 Valencia St and 21st st. - Map the Moment,strong,Q4644616,826 Valencia,,,269,,,United States,valencia,37.7597,-122.422
 dc-10.26301-7csx-ne47,Aam Khas Bagh,strong,Q4661426,Aam Khas Bagh,,,224,State Protected Monument,,India,aam bagh khas,30.636347,76.397156
 dc-10.26301-1x4b-8e19,Aasaaree Miskiyy Complex- Maa Miskiyy Complex- Hirigalu Miskiyy Complex- Ihavandhoo Old Mosque (HAF-,strong,Q66133261,Ihavandhoo Friday Mosque,,,20,,,Maldives,ihavandhoo mosque,6.954849736,72.927068597
+dc-10.26301-mepm-ww89,Abbey of Pomposa,strong,Q514366,Abbazia di Pomposa,,Abbazia di Pomposa,8,Italian national heritage,,Italy,pomposa,44.83188,12.17567
+dc-10.26301-z6s0-j283,Abdullah Didi Miskiyy (SEN-HMD-4),none,,,,,,,,,,,
 dc-10.26301-2dgx-dh78,Acania,weak,Q1634687,Hughes Mining Barge,,,10,,,United States,,37.791416666,-122.293194444
+dc-10.5284-1030286,ACCORD with Rock-Climbers at Dumbarton Rock,strong,Q31097783,Dumbarton Rock,Creag Chluaidh,Dumbarton Rock,77,,,United Kingdom,dumbarton rock,55.93671,-4.56325
+dc-10.5284-1042725,ACCORD with the Access Archaeology Group in the Uists,weak,Q1265189,"Dun Ban,dun,Loch Hornary,Grimsay",,,366,scheduled monument,,United Kingdom,,57.494099,-7.2267251
+dc-10.5284-1042726,ACCORD with the Ardnamurchan Community Archaeology Group,weak,Q31097993,"Ardnamurchan, Camas nan Geall",,,694,scheduled monument,,United Kingdom,ardnamurchan,56.68196,-5.99444
+dc-10.5284-1042727,ACCORD with the Bressay History Group,strong,Q910296,Bressay Stone,,,91,part of a Scheduled Monument,,United Kingdom,bressay,60.16166667,-1.06305556
+dc-10.5284-1042736,ACCORD with the Colintraive and Glendaruel Development Trust (CGDT) Archaeology and History Group,strong,Q5145735,Colintraive,Caol an t-Snàimh,,509,,,United Kingdom,colintraive,55.923611111,-5.1525
+dc-10.5284-1042728,ACCORD with the Friends of the Glasgow Necropolis,strong,Q1529512,Glasgow Necropolis,,,106,category A listed building,,United Kingdom,glasgow necropolis,55.862521,-4.231115
+dc-10.5284-1042729,"ACCORD with the How Old Are Yew? Group, Castlemilk",weak,Q17813118,"Bridge, Castlemilk House, Glasgow",,,602,category B listed building,,United Kingdom,castlemilk,55.80812444,-4.220468173
+dc-10.5284-1042730,ACCORD with the Kirkcudbright History Society,weak,Q56642968,"9 Millburn Street, Kirkcudbright",,,453,category C listed building,,United Kingdom,kirkcudbright,54.838227,-4.0458881
+dc-10.5284-1042731,ACCORD with the Rhynie Woman Group,weak,Q56621858,"20 The Square, Rhynie",,,74,category C listed building,,United Kingdom,rhynie,57.331704,-2.8334547
+dc-10.5284-1042732,ACCORD with the Tarbet Isle Dig Group,strong,Q16901241,Tarbet Isle,,,7,,,United Kingdom,isle tarbet,56.2117,-4.69623
+dc-10.34946-d6rk5c,Acropolis Facade - Ek Balam,strong,Q988570,Ek' Balam,,,144,,,Mexico,balam,20.89108611,-88.13626389
+dc-10.34946-d62k55,"Adoration of the Magi, Leonardo da Vinci, Uffizi Galleries: Diagnostic Imaging (2002)",weak,Q16335227,Uffizi Gallery,Oriel yr Uffizi,,29,Italian national heritage,,Italy,uffizi,43.76809,11.255364
+dc-10.26301-hegb-zz35,Ahu'ena Heiau,weak,Q6355288,Kamakahonu,,,18,National Historic Landmark,,United States,,19.639006,-155.997586
+dc-10.26301-jwsh-x267,Akers Mill,strong,Q122590785,The Highlands at Akers,,,845,,,United States,akers,33.8909365,-84.451874
+dc-10.26301-ws0a-3g91,Al Azem Palace,weak,Q3678596,Ancient City of Damascus,Dinas Hynafol Damascus,,117,World Heritage Site,20,Syria,,33.51111222,36.30639
+dc-10.26301-zd5x-jm42,Al Balad Sami Office,strong,Q4702264,"Al-Balad, Jeddah",,جدة التاريخية,3,World Heritage Site,1361,Saudi Arabia,balad,21.4833,39.2
+dc-10.26301-jn1f-sc60,Al Balad Screen Bottles,weak,Q138111880,Faysalmadbur,,,292,,,Saudi Arabia,,21.4812229,39.2116743
 dc-10.26301-8rsc-c102,Al Balad Tree Plaza,weak,Q138050693,Mohammed Al Fateh Mosque 1,,,430,,,Saudi Arabia,,21.4871765,39.2205851
 dc-10.26301-4n03-nb22,Albion St x 3166 16th St. - Map the Moment,weak,Q1000321,Mission San Francisco de Asís,,,322,National Register of Historic Places listed place,,United States,,37.7644,-122.427
+dc-10.26301-p84w-dm84,"Ali Thakurufaanu Ziyaarat, Thakandhoo (HAF-TKD-2)",strong,Q4179913,Thakandhoo,,,187,,,Maldives,thakandhoo,6.84556,72.9939
+dc-10.34946-d6ms4t,Aliuroba Old Settlement,none,,,,,,,,,,,
+dc-10.26301-n8mh-mm15,Alvord Lake Bridge,strong,Q4738344,Alvord Lake Bridge,,,7,Historic Civil Engineering Landmark,,United States,alvord bridge lake,37.769,-122.455
+dc-10.26301-qkhk-s475,Amphitheatre of Carthage,weak,Q52284968,Archaeological site of Carthage,,,113,World Heritage Site,37,Tunisia,carthage,36.85788,10.33084
+dc-10.26301-j4g0-ek82,Ananias Chapel,strong,Q3657612,Chapel of Saint Paul,,,603,,,Syria,chapel,33.50638889,36.31527778
+dc-10.26301-h3r7-t916,Ancient Corinth,weak,Q1363688,Ancient Corinth,,Αρχαία Κόρινθος,161,,,Greece,ancient corinth,37.905785,22.878741
 dc-10.26301-2ryx-nq44,Ancient Merv - Sultan Kala,strong,Q4273784,Sultan Sanjar's mausoleum,,Soltan Sanjar ýadygärligi,255,,,Turkmenistan,sultan,37.6643,62.1637
 dc-10.26301-6spz-ee90,Ancient Stabiae - Villa Arianna,strong,Q27998481,Villa Arianna,,,29,Italian national heritage,,Italy,arianna villa,40.6998164,14.4917605
+dc-10.26301-gx0t-ck71,Angel Island Immigration Station,strong,Q7890688,Angel Island Immigration Station,,,53,National Historic Landmark,,United States,angel immigration island station,37.8697,-122.426
+dc-10.26301-vngf-1h12,Angkor Wat Western Causeway,strong,Q43473,Angkor Wat,Angkor Wat,អង្គរវត្ត,653,,668-001,Cambodia,angkor wat,13.4125,103.866666666
+dc-10.26301-cb63-bs37,Anhenunge' Miskiyy (KFA-KSD-5),weak,Q114354173,Global Residence,,,148,,,Maldives,,4.96068,73.4623
+dc-10.26301-vv0h-dq68,Annaberg Plantation,weak,Q4767740,Annaberg Historic District,,,0,National Register of Historic Places listed place,,United States,annaberg,18.364444,-64.728889
 dc-10.26301-4d56-gj21,Antarctic Expedition Huts - Scotts Discovery,strong,Q15214127,Discovery Hut,,,8,Historic Site or Monument (Antarctica),,,discovery,-77.8458,166.642
+dc-10.26301-fexy-pm96,Antarctic Expedition Huts - Scotts Terra Nova Hut,rejected,Q973919,Terra Nova Expedition,,,328,,,,expedition nova terra,-77.636042,166.416974
 dc-10.26301-43dt-jv84,Antarctic Expedition Huts - Shackletons Hut,strong,Q20013670,Shackleton's Hut,,,332,Historic Site or Monument (Antarctica),,,hut,-77.55,166.166666666
+dc-10.26301-kz88-9d21,Apollo 1 - Grissom White and Chaffee Memorial at Launch Complex 34,strong,Q1034347,Cape Canaveral Launch Complex 34,,,15,,,United States,launch,28.521944444,-80.561111111
+dc-10.34946-d6qc7r,Asinou Church,strong,Q30773293,Asinou - Panagia Phorbiotissa,,,86,part of UNESCO World Heritage Site,351-003,Cyprus,asinou,35.0463,32.9725
+dc-10.26301-dn00-qb79,"atalhyk , East Mound, South Area 2012",weak,Q192522,Çatalhöyük,,,675,World Heritage Site,1405,Turkey,,37.6675,32.828333333
 dc-10.26301-6s2k-bz27,"atalhyk , East Mound, South Area 2013",weak,Q192522,Çatalhöyük,,,675,World Heritage Site,1405,Turkey,,37.6675,32.828333333
 dc-10.26301-2qqm-ad94,"atalhyk , East Mound, South Area 2014",weak,Q192522,Çatalhöyük,,,675,World Heritage Site,1405,Turkey,,37.6675,32.828333333
+dc-10.26301-zgha-x487,"atalhyk , East Mound, South Area 2015",weak,Q192522,Çatalhöyük,,,675,World Heritage Site,1405,Turkey,,37.6675,32.828333333
 dc-10.26301-8kfm-b489,"atalhyk , East Mound, South Area 2016",weak,Q192522,Çatalhöyük,,,675,World Heritage Site,1405,Turkey,,37.6675,32.828333333
+dc-10.26301-fsbm-tb92,"atalhyk , East Mound, South Area 2017",weak,Q192522,Çatalhöyük,,,675,World Heritage Site,1405,Turkey,,37.6675,32.828333333
+dc-10.26301-g8ja-1955,"Athiree Ziyaaraiyy, Hukuru miskiyy sarahahdhu",weak,Q4180967,Rasgetheemu,,,244,,,Maldives,,5.80805556,73.00333333
 dc-10.26301-51d1-9f32,Augusta Hangar,weak,Q18471240,San Giorgio II,,,310,,,Italy,,37.24731,15.19854
+dc-10.26301-c2ys-a430,Auto Tree,weak,Q43371273,Headquarters Administration Building,Headquarters Administration Building,,5,National Register of Historic Places listed place,,United States,,37.172372,-122.221778
+dc-10.26301-eba8-tv46,Aypate,strong,Q26822963,Aypate,,,174,,,Peru,aypate,-4.7078373,-79.5758649
+dc-10.26301-taz6-n215,Ayutthaya - Wat Phra Si Sanphet,strong,Q1025100,Ayutthaya Historical Park,,,480,World Heritage Site,576,Thailand,ayutthaya,14.351626,100.5575086
 dc-10.26301-8vev-m427,Baa Miskiyy (KFA-DFS-1 ),weak,Q112003468,Rashu Hiyaa,,,210,,,Maldives,,4.44476,73.71478
+dc-10.26301-qzje-rr80,Baa Miskiyy (KFA-TLS-1 ),weak,Q2417173,Huraagandu,,,707,,,Maldives,,4.371578,73.654808
+dc-10.26301-fht9-8612,Baa Miskiyy/Hukuru Miskiyy - Dhiffushi (KFA-DFS-1),strong,Q744287,Dhiffushi,,ދިއްފުށ,407,,,Maldives,dhiffushi,4.44111111,73.71111111
 dc-10.26301-46qj-yt38,"Baarashu Hukuru Miskiyy, Baarah (HAF-BRH-1)",strong,Q2782953,Baarah,,,486,,,Maldives,baarah,6.818888888,73.208333333
+dc-10.26301-f0cj-er93,Bab al-Barqiyya,strong,Q75135486,Bab al-Barqiyya,,,15,,,Egypt,bab barqiyya,30.043333333,31.265
+dc-10.34946-d6pc7f,"Badia, Church and Cloisters, Florence",strong,Q799026,Badia Fiorentina,,,4,,,Italy,badia,43.770433333,11.257716666
+dc-10.26301-sgf3-qp47,Bagan - Ananda Ok Kyaung,strong,Q485727,Ananda Temple,,,121,,,Myanmar,ananda,21.170903,94.867713
+dc-10.26301-gsx5-jf85,Bagan - Eim Ya Kyaung (Post Earthquake),weak,Q19739791,Upali Ordination Hall,,,191,,,Myanmar,,21.179674,94.87633
+dc-10.26301-mn3w-xc18,Bagan - Eim Ya Kyaung (Pre Earthquake),weak,Q19739791,Upali Ordination Hall,,,191,,,Myanmar,,21.179674,94.87633
+dc-10.26301-wx4e-hr62,Bagan - Khe Min Ga Zedi,weak,Q19739791,Upali Ordination Hall,,,274,,,Myanmar,,21.179674,94.87633
 dc-10.26301-05r8-we91,Bagan - Loka Hteik Pan,weak,Q29317,Bagan,,,971,World Heritage Site,1588,Myanmar,bagan,21.1725,94.86
+dc-10.34946-d6h30g,Bampalola Traditional Village Site,weak,Q13549034,Ampera,,,479,,,Indonesia,,-8.253888888,124.428611111
+dc-10.34946-d6t881,Banbhore,strong,Q491993,Banbhore,,,148,Tentative World Heritage Site,,Pakistan,banbhore,24.752229,67.521983
+dc-10.34946-d6b60z,Banquette della Spiaggia Maurizio Vitale - Culuccia,none,,,,,,,,,,,
+dc-10.26301-z0sk-hv44,Banteay Kdei Temple - Angkor,strong,Q601605,Banteay Kdei,,,46,,,Cambodia,banteay kdei,13.42981,103.89825
+dc-10.34946-d6rw2b,"Baptismal Font in Baptistery of San Giovanni, Florence",strong,Q732511,Florence Baptistery,,Battistero di San Giovanni,13,part of UNESCO World Heritage Site,,Italy,baptistery florence,43.773055555,11.255
 dc-10.26301-0x6p-vk89,Baptistery di San Giovanni in Florence - 2014,weak,Q16172,Province of Florence,,,168,,,Italy,florence,43.771388888,11.254166666
+dc-10.34946-d6cc81,Baranusa Old Settlement Site,weak,Q13549034,Ampera,,,479,,,Indonesia,,-8.253888888,124.428611111
+dc-10.34946-d67k5q,Baranusa Old Settlement Site - Grave enclosure,none,,,,,,,,,,,
+dc-10.34946-d6jp45,"Bargello, Florence",weak,Q388448,Bargello National Museum,,Museo nazionale del Bargello,18,Italian national heritage,,Italy,bargello,43.770398,11.258008
+dc-10.26301-shvk-8173,Basilica di San Marino and Church of St Peter,strong,Q810102,Basilica di San Marino,,Basilica di San Marino,30,part of UNESCO World Heritage Site,,San Marino,basilica marino,43.937222222,12.446944444
+dc-10.34946-d6959q,Basilica of San Miniato al Monte,weak,Q86520664,Biblioteca ecclesiastica di San Miniato al Monte,,,249,Italian national heritage,,Italy,miniato monte,43.760132,11.267787
+dc-10.26301-n15v-da62,Benteng Indrapatra (F1),strong,Q56486827,Indrapatra Fort,,,139,,,Indonesia,indrapatra,5.63433,95.4713
+dc-10.26301-tn6a-v741,Benteng Indrapatra (F10),strong,Q56486827,Indrapatra Fort,,,119,,,Indonesia,indrapatra,5.63433,95.4713
+dc-10.26301-w0hn-4b81,Benteng Indrapatra (F2),strong,Q56486827,Indrapatra Fort,,,41,,,Indonesia,indrapatra,5.63433,95.4713
+dc-10.26301-tapz-7c91,Benteng Inong Balee (F1),weak,Q24821811,Ujung Batee Kkapal,,,691,,,Indonesia,,5.614166666,95.531388888
+dc-10.26301-w96g-dk23,Benteng Iskandar Muda (F1),weak,Q24822336,Krueng Raya,,,363,,,Indonesia,,5.595,95.513333333
+dc-10.26301-jj5k-8p23,Benteng Kuta Lubuk (F1),weak,Q25198596,Krueng Lubo,,,89,,,Indonesia,,5.610277777,95.536666666
+dc-10.26301-ccsw-rv09,Benteng Kuta Po Daniet,weak,Q123393340,SMK Negeri 1 Mesjid Raya,,,382,,,Indonesia,,5.6393,95.4115
+dc-10.34946-d6230f,Big Sur Mud Creek Landslide Derivatives,strong,Q139681734,Mud Creek,,,828,,,United States,creek mud,35.8638533,-121.4329892
+dc-10.34946-d6859d,"Bigallo, Confraternity Hall, Florence",strong,Q2705376,Loggia del Bigallo,,,7,Italian national heritage,,Italy,bigallo,43.77274722,11.25525556
+dc-10.26301-nkv2-bn91,Bimaristan Nur al-Din,strong,Q632127,Nur al-Din Bimaristan,,,5,,,Syria,bimaristan din nur,33.510198,36.303463
+dc-10.34946-d6q883,Birch Aquarium - Interior Public Space,strong,Q12053158,Birch Aquarium,,,38,,,United States,aquarium birch,32.865833333,-117.250555555
+dc-10.34946-d68309,Birch Hill (2025.10.16-birchhill),strong,Q35727361,Birch Hill,,,154,,,United States,birch hill,33.308611111,-116.845277777
+dc-10.34946-d6q30b,Black Mountain Power Lines (2024.04.09-blackmtn-powerlines),strong,Q4921336,Black Mountain,,,866,,,United States,black mountain,33.1599,-116.808
+dc-10.26301-ezp3-ja23,Blue Wing Inn,strong,Q16254979,Blue Wing Inn,,,36,California Historical Landmark,,United States,blue inn wing,38.2934,-122.456
 dc-10.26301-3spy-ax88,Bodugedhara Miskiyy (GNI-MAD-1 ),weak,Q2060910,Fuvahmulah,,,211,,,Maldives,,-0.293211111,73.4236
+dc-10.34946-d6p01c,Borel Fire,weak,Q49450433,Southern Cross Mine,,,237,,,United States,,35.516666666,-118.521111111
+dc-10.26301-d51v-fq77,Brandenburg Gate,strong,Q82425,Brandenburg Gate,Brandenburger Tor,Brandenburger Tor,3,architectural heritage monument,,Germany,brandenburg gate,52.516272222,13.377722222
+dc-10.5284-1000248-castlerigg,Breaking Through Rock Art Recording: 3D laser scanning of megalithic rock art – Castlerigg,strong,Q1850757,Castlerigg stone circle,,,11,scheduled monument,,United Kingdom,castlerigg,54.6028,-3.09843
+dc-10.5284-1000248-copt-howe,Breaking Through Rock Art Recording: 3D laser scanning of megalithic rock art – Copt Howe,strong,Q15734543,Copt Howe,,,37,,,United Kingdom,copt howe,54.44327778,-3.05919444
+dc-10.5284-1000248-horseshoe-rock,Breaking Through Rock Art Recording: 3D laser scanning of megalithic rock art – Horseshoe Rock,weak,Q17663725,"Lordenshaw multivallate hillfort, Romano-British settlements, field system, cairnfield, cross dyke, round cairn cemetery, rock art and medieval park pale",,,456,scheduled monument,,United Kingdom,art rock,55.2872,-1.91406
+dc-10.5284-1000248-long-meg,Breaking Through Rock Art Recording: 3D laser scanning of megalithic rock art – Long Meg and Her Daughters,strong,Q1869414,Long Meg and Her Daughters,Long Meg,,126,scheduled monument,,United Kingdom,daughters her long meg,54.7284,-2.66935
+dc-10.34946-d6mk54,broken asdqw,none,,,,,,,,,,,
 dc-10.26301-54hd-nh02,Bronze Age objects from Ukraine at the National Museum of the History of Ukraine,strong,Q2084457,National Museum of the History of Ukraine,,Перший державний музей,7,architectural monument of local significance of Ukraine,,Ukraine,history museum ukraine,50.45833333,30.51611111
+dc-10.26301-f72n-2s90,Bronze Age pottery from Khortytsia National Reserve at Khortytsia National Reserve,strong,Q914907,Khortytsia,,Хортиця,259,,,Ukraine,khortytsia,47.82,35.1
 dc-10.26301-4cjy-gj54,Brookwood American Cemetery,weak,Q4975220,Brookwood American Cemetery,,,71,,,United Kingdom,american brookwood cemetery,51.3012,-0.6405
+dc-10.26301-eh9p-f790,"Broome St, NYC - Map the Moment",strong,Q105206893,NYC iSchool,,,615,,,United States,nyc,40.7246823,-74.0050859
+dc-10.34946-d6zp4w,"Brunelleschi Pulpit - Church of Santa Maria Novella, Florence",strong,Q115698870,Via dei Brunelleschi,,,413,,,Italy,brunelleschi,43.772401,11.253601
+dc-10.26301-xvd8-hn19,Budhuge (LAM-MUN-3),weak,Q2429103,Mundoo,,,99,,,Maldives,,2.0125,73.53416667
+dc-10.26301-m729-3g55,Busanyin Shrine,weak,Q112127312,"Shrine of Osun,King's Market",,,547,Declared National Monument,,Nigeria,shrine,7.755677961,4.552280482
+dc-10.34946-d68p4p,"Byzantine Wreck , Bacino Grande",weak,Q33344764,Spiaggia Scala di Furno,,,61,,,Italy,,40.27768,17.86804
+dc-10.26301-b7wr-zt40,"C. A. Belden House, 2004 Gough St. - Map the Moment",strong,Q39050563,C. A. Belden House,,,6,National Register of Historic Places listed place,,United States,belden house,37.79211,-122.4258
+dc-10.34946-d6jg6v,California High Speed Rail - North,none,,,,,,,,,,,
+dc-10.34946-d6p88s,California High Speed Rail - South,none,,,,,,,,,,,
+dc-10.26301-9k1y-3633,California Tower and Museum of Us - Balboa Park,strong,Q5020893,California Quadrangle,,,38,National Register of Historic Places listed place,,United States,california,32.731529,-117.152356
+dc-10.34946-d6xs37,Cane Peak (2023.03.16-kern-slides),strong,Q35732709,Cane Peak,,,764,,,United States,cane peak,35.726111111,-118.487777777
+dc-10.26301-t3mf-d997,Cape Canaveral Space History - Gemini Manned Missions at Launch Complex 19,strong,Q635619,Cape Canaveral Space Launch Complex 20,,,656,,,United States,canaveral cape launch space,28.512222222,-80.556666666
+dc-10.26301-et81-7282,Cape Canaveral Space History - Intercontinental ballistic missile sites at Launch Complexes 1-4,weak,Q1034338,Cape Canaveral Launch Complex 3,,,17,,,United States,canaveral cape launch,28.4655,-80.5349
+dc-10.26301-tt9n-0168,Cape Canaveral Space History - Mercury Friendship 7 at Launch Complex 14,strong,Q1034312,Cape Canaveral Space Launch Complex 14,,,9,,,United States,canaveral cape launch space,28.491145746,-80.546908271
+dc-10.26301-dpmx-zs95,Castello Svevo di Rocca Imperiale,strong,Q16538198,Castello Svevo of Rocca Imperiale,,,21,Italian national heritage,,Italy,castello imperiale rocca svevo,40.109514,16.577151
+dc-10.34946-d6fw2j,Castle of Kolossi,strong,Q1584818,Kolossi Castle,,,21,,,Cyprus,castle kolossi,34.665,32.93416667
+dc-10.34946-d6s592,Castle of Lemesos,strong,Q2247315,Limassol Castle,,Κάστρο Λεμεσού,50,,,Cyprus,castle,34.672308,33.041625
+dc-10.34946-d6ts39,Catalina Island Bathymetric Scans (2024.03-catalina-rtkcam),rejected,Q5051264,Catalina Island Marine Institute,,,332,,,United States,catalina island,33.3738,-118.3563
+dc-10.26301-y75k-5550,Cathedral of Beauvais,strong,Q513300,Beauvais Cathedral,Eglwys Gadeiriol Beauvais,Cathédrale Saint-Pierre de Beauvais,13,classified historical monument,,France,beauvais cathedral,49.4325,2.081388888
+dc-10.26301-kbgp-9c03,Cedar Creek Grist Mill,strong,Q5056630,Cedar Creek Grist Mill,,,98,National Register of Historic Places listed place,,United States,cedar creek grist mill,45.9383,-122.582
+dc-10.26301-zaqy-mc59,Ceramic Vessels at Pumapungo Museum,strong,Q41101321,Museo Pumapungo,,,201,,,Ecuador,pumapungo,-2.9060782,-78.9968199
 dc-10.26301-3bev-wa81,"Ceremonial plaza, Huaca Cao Viejo",strong,Q5748136,Huaca Cao Viejo,,,71,cultural heritage of Peru,,Peru,cao huaca viejo,-7.915232,-79.30346
 dc-10.26301-13f0-e292,Cesar Chavez National Monument,strong,Q2811238,Cesar E. Chavez National Monument,,Cesar E. Chavez National Monument,244,National Historic Landmark,,United States,cesar chavez monument,35.2273,-118.561
+dc-10.26301-xgje-dv75,Chateau-Thierry American Monument,strong,Q470013,Chateau-Thierry American Monument,,,3,monument historique inscrit,,France,american chateau monument thierry,49.04194444,3.37166667
+dc-10.26301-w54r-pb82,Chav de Huantar,strong,Q732554,Chavin de Huantar,,,203,World Heritage Site,330,Peru,huantar,-9.592775,-77.178452777
+dc-10.34946-d6v31z,"Chicano Park, San Diego, California",strong,Q5095939,Chicano Park,,,23,National Historic Landmark,,United States,chicano,32.70015556,-117.14301111
 dc-10.26301-2atk-cq42,Chichen Itza,strong,Q5859,Chichen Itza,Chichén Itzá,,47,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
+dc-10.34946-d6ns3r,Chichen Itza Tourist Zone - NCALM Aerial LiDAR,strong,Q5859,Chichen Itza,Chichén Itzá,,57,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
+dc-10.26301-rg3a-nr94,Chiesa di San Francesco o del Rosario - Rocca Imperiale,rejected,Q16538198,Castello Svevo of Rocca Imperiale,,,161,Italian national heritage,,Italy,imperiale rocca,40.109514,16.577151
+dc-10.34946-d68c7q,Chrysoroyiatissa Monastery,none,,,,,,,,,,,
 dc-10.26301-4ttv-q296,Chumash Painted Cave,strong,Q4518038,Chumash Painted Cave State Historic Park,,,77,,,United States,cave chumash painted,34.504166666,-119.786944444
 dc-10.26301-74v4-k412,Chunakhola - Mosque City of Bagerhat,strong,Q25586848,Chuna Khola Mosque,,,6,,,Bangladesh,mosque,22.678598,89.732139
+dc-10.26301-naf7-v426,Church of Agios Mamas,strong,Q126540346,Chapel of Agios Mamas,,,17,,,Greece,agios mamas,36.885189,25.962414
+dc-10.26301-p14w-cd36,Church of St. Sophia,strong,Q164743,Church of St. Sophia,,Црква „Св. Софија“,25,part of UNESCO World Heritage Site,,North Macedonia,church sophia,41.111944444,20.793888888
 dc-10.26301-4wxv-ee80,Church of the Redeemer - Ani,strong,Q195431,Church of the Holy Redeemer of Ani,,,16,,,Turkey,ani church redeemer,40.5071,43.5768
+dc-10.26301-p1ek-4k68,Cidade Velha,weak,Q464913,Cidade Velha,,,203,World Heritage Site,1310,Cape Verde,cidade velha,14.916666666,-23.604166666
 dc-10.26301-4jw1-j002,Cidade Velha - Cathedral,weak,Q464913,Cidade Velha,,,344,World Heritage Site,1310,Cape Verde,cidade velha,14.916666666,-23.604166666
+dc-10.26301-zn32-tc25,Cidade Velha - Church,weak,Q464913,Cidade Velha,,,115,World Heritage Site,1310,Cape Verde,cidade velha,14.916666666,-23.604166666
+dc-10.26301-j352-kn54,Cidade Velha - Fort,weak,Q464913,Cidade Velha,,,249,World Heritage Site,1310,Cape Verde,cidade velha,14.916666666,-23.604166666
+dc-10.26301-q881-zx15,Cidade Velha - Pillory,weak,Q464913,Cidade Velha,,,206,World Heritage Site,1310,Cape Verde,cidade velha,14.916666666,-23.604166666
+dc-10.26301-wa8f-n728,"City Hall, NYC - Map the Moment",strong,Q111395019,Moxy NYC Downtown,,,257,,,United States,nyc,40.710815,-74.00771
 dc-10.26301-8m5e-8s49,Cloister of Cathedral of St. Mary of La Seu Vella,strong,Q2204013,La Seu Vella,,,0,bien de interés cultural,,Spain,seu vella,41.617777777,0.626666666
+dc-10.26301-x03k-3p09,Cloister of St. Trophime,strong,Q2979767,Saint-Trophime cloister in Arles,,,0,classified historical monument,,France,cloister trophime,43.6767,4.6278
 dc-10.26301-4z5b-vz23,Complex of Hue Monuments - An Dinh Palace,strong,Q10751137,An Dinh Residence,,,20,,,Vietnam,dinh,16.456475,107.598424
+dc-10.26301-n06n-qa49,Complex of Hue Monuments - Tomb of Tu Duc,strong,Q7481171,Tomb of Tự Đức,,,98,part of UNESCO World Heritage Site,678-007,Vietnam,tomb,16.4325,107.566
+dc-10.26301-axyh-ft88,Corbelled Houses of Karoo - Carnarvon,weak,Q625378,Carnarvon,,,516,,,South Africa,carnarvon,-30.966666666,22.133333333
+dc-10.26301-yezt-e606,Corbelled Houses of Karoo - Leifontein,none,,,,,,,,,,,
+dc-10.26301-sy3v-j946,Corbelled Houses of Karoo - Rietpoort,none,,,,,,,,,,,
+dc-10.26301-vf8z-df24,Corbelled Houses of Karoo - Silvery Holme,none,,,,,,,,,,,
 dc-10.26301-1y51-6f21,Corbelled Houses of Karoo - Slingersfontein,none,,,,,,,,,,,
+dc-10.26301-m1sm-3k02,Corbelled Houses of Karoo - Swaelkrans,none,,,,,,,,,,,
+dc-10.26301-qhqk-3425,Corbelled Houses of Karoo - Werda,none,,,,,,,,,,,
 dc-10.26301-3rcb-4j52,Corbelled Houses of Karoo - Ystervarkspoort,none,,,,,,,,,,,
 dc-10.26301-0gs4-dc04,Cossacks' artifacts from Khortytsia National Reserve at Khortytsia National Reserve,strong,Q914907,Khortytsia,,Хортиця,259,,,Ukraine,khortytsia,47.82,35.1
+dc-10.26301-dee1-8x51,Cossacks' artifacts from Khortytsia National Reserve at Khortytsia National Reserve,strong,Q914907,Khortytsia,,Хортиця,259,,,Ukraine,khortytsia,47.82,35.1
+dc-10.34946-d62p56,Culuccia 2023,none,,,,,,,,,,,
+dc-10.34946-d6s893,Culuccia 2024 - Multispectral,none,,,,,,,,,,,
+dc-10.34946-d6788r,Culuccia Atlas,none,,,,,,,,,,,
+dc-10.34946-d66g6r,Culuccia bathymetry - 2025,none,,,,,,,,,,,
+dc-10.34946-d6pg63,Culuccia benthic classification from satellite imagery - 2025,none,,,,,,,,,,,
+dc-10.34946-d6js46,Culuccia: coastal area - 2025,none,,,,,,,,,,,
+dc-10.34946-d6z01v,Culuccia: north area - 2022,none,,,,,,,,,,,
+dc-10.34946-d6r30n,Cuyamaca (2023.03.03-cuyamaca),strong,Q5197090,Cuyamaca Peak,,,67,,,United States,cuyamaca,32.9467,-116.606
+dc-10.34946-d6m885,Cuyamaca Peak (2023.11.06-14-cuyamacapeak),strong,Q5197090,Cuyamaca Peak,,,23,,,United States,cuyamaca peak,32.9467,-116.606
+dc-10.5284-1125909,"Data from a Building Survey and Construction integrated recording at Dews Farm, Hillingdon, Greater London, 2020-2021 (HS2 Phase One)",rejected,Q23301448,Dews Farm Sand Pits,,,554,,,United Kingdom,dews farm,51.584,-0.4736
+dc-10.5284-1125950,"Data from a Building Survey and Construction Integrated Recording at Durham Farm, Wendover Dean, Buckinghamshire, 2020-2021 (HS2 Phase One)",rejected,Q26499571,Wendover Dean Farm Cottage And Wisteria Cottage,,,179,Grade II listed building,,United Kingdom,dean farm wendover,51.733407,-0.724066
+dc-10.5284-1125949,"Data from a Building Survey and Construction integrated recording at RAF Greatworth Park, Greatworth, Northamptonshire, 2021-2022 (HS2 Phase One)",strong,Q1983883,Greatworth,Greatworth,,404,,,United Kingdom,greatworth,52.09,-1.19
+dc-10.5284-1125946,"Data from a Building Survey and Construction Integrated Recording at Road Barn Farm, Wendover, Buckinghamshire, 2019-2021 (HS2 Phase One)",strong,Q26411832,Barn To North Of Smalldeam Farmhouse,,,650,Grade II listed building,,United Kingdom,barn,51.748235,-0.74314
+dc-10.5284-1129088,"Data from a Building Survey at Capitol Joinery Timber Yard, Coleshill, Warwickshire, 2019-2023 (HS2 Phase One)",rejected,Q26286249,Coleshill Hall Farmhouse,,,65,Grade II listed building,,United Kingdom,coleshill,52.49183515,-1.72040281
+dc-10.5284-1129150,"Data from a Building Survey at Curzon Street Wall, Birmingham, West Midlands, 2019-2023 (HS2 Phase One)",strong,Q117715173,One Eastside,,,387,,,United Kingdom,one,52.4826458,-1.8902583
+dc-10.5284-1119901,"Data from a Building Survey at Grade II Listed Statue of Robert Stephenson, Camden, 2020 (HS2 Phase One)",strong,Q27084501,Statue of Robert Stephenson,,,82,Grade II listed building,,United Kingdom,robert statue stephenson,51.527865,-0.132594
+dc-10.5284-1125947,"Data from a Building Survey at Greatworth Hall, Northamptonshire, 2020-2022 (HS2 Phase One)",strong,Q26292370,Greatworth Hall,,,417,Grade II listed building,,United Kingdom,greatworth hall,52.08025535,-1.180886815
+dc-10.5284-1120841,"Data from a Building Survey at Pair of Stone Piers with Lamp Stands East of Mornington Street Railway Bridge, Camden, 2020-2021 (HS2 Phase One)",strong,Q27087610,Pair Of Stone Piers With Lamp Standards To West End Of Mornington Street Railway Bridge,,,29,Grade II listed building,,United Kingdom,bridge lamp mornington pair piers railway stone,51.534327,-0.143837
+dc-10.5284-1120842,"Data from a Building Survey at Pair of Stone Piers with Lamp Stands West of Mornington Street Railway Bridge, Camden, 2020-2021 (HS2 Phase One)",strong,Q27087610,Pair Of Stone Piers With Lamp Standards To West End Of Mornington Street Railway Bridge,,,29,Grade II listed building,,United Kingdom,bridge lamp mornington pair piers railway stone,51.534327,-0.143837
+dc-10.5284-1135591,"Data from a Building Survey at Shepherd's Fruze Farmhouse, Steeple Claydon, Aylesbury Vale, Buckinghamshire, 2020-2022 (HS2 Phase One)",strong,Q26509737,Shepherd's Furze Farmhouse,,,0,Grade II listed building,,United Kingdom,farmhouse shepherd,51.925195,-1.002224
+dc-10.5284-1119906,"Data from a Building Survey at the Old Oak Common Carriage Sheds and a Railway Turntable, Hammersmith and Fulham, 2019 (HS2 Phase One)",weak,Q5507922,Fulham Irish GAA Club,,,660,,,United Kingdom,fulham,51.521388888,-0.238888888
+dc-10.5284-1121984,"Data from a Historic Building and Setting Recording at Packington Moor Farm, Lichfield, Staffordshire, 2020-2023 (HS2 Phase One)",strong,Q7658481,Swinfen and Packington,,,124,,,United Kingdom,packington,52.65,-1.78333
+dc-10.5284-1121979,"Data from a Historic Building Recording at Glebe House, Oxford Road, Hartwell, Buckinghamshire, 2020-2022 (HS2 Phase One)",strong,Q26558797,Glebe House,,,0,Grade II listed building,,United Kingdom,glebe house,51.804327,-0.839597
+dc-10.5284-1122689,"Data from a Photogrammetric and Laser Scan Survey of the Embankment at Lydney Harbour, Lydney, Gloucestershire, July 2023",strong,Q17645686,Lydney Harbour,,,116,scheduled monument,,United Kingdom,harbour lydney,51.7099,-2.50887
+dc-10.5284-1136997,"Data from an Analytical Buildings Record (Level 3) at Printer's Devil Pub, Broad Plain, Bristol, December 2023",strong,Q26497689,"8 And 9, Broad Plain",,,7,Grade II listed building,,United Kingdom,broad plain,51.454119,-2.582933
+dc-10.5284-1126691,"Data from an Archaeological Building Survey at Barn Cottage, Drayton Bassett, Lichfield, Staffordshire, 2020 (HS2 Phase One)",weak,Q26483380,Hill Farmhouse,,,881,Grade II listed building,,United Kingdom,,52.607262,-1.742927
+dc-10.5284-1122726,"Data from an Archaeological Mitigation at Coleshill Moat and Gardens, Coleshill, Warwickshire, 2020-2022 (HS2 Phase One)",strong,Q24661471,Coleshill,,,152,,,United Kingdom,coleshill,52.4923,-1.721
+dc-10.5284-1125917,"Data from an Excavation and Construction Integrated Recording at The Lodge, Quainton, Buckinghamshire, 2020-2021 (HS2 Phase One)",strong,Q4983267,Buckinghamshire Railway Centre,,,701,,,United Kingdom,buckinghamshire,51.865,-0.929
+dc-10.5284-1134881,"Data from Building Survey Work at 14-15 Melton Street, Camden, 2017 to 2019 (HS2 Phase One)",strong,Q26407030,14 and 15 Melton Street,,,122,Grade II listed building,,United Kingdom,melton,51.527463,-0.135003
+dc-10.5284-1135760,"Data from Building Survey Work at Moor Cottages, Knox's Grave Lane, Lichfield, Staffordshire, 2020-2023 (HS2 Phase One)",weak,Q7658481,Swinfen and Packington,,,719,,,United Kingdom,,52.65,-1.78333
+dc-10.5284-1122714,"Data from Building Survey Work at The Old Barn, Birmingham Road, Coleshill, Warwickshire, 2020-2022 (HS2 Phase One)",rejected,Q26286249,Coleshill Hall Farmhouse,,,61,Grade II listed building,,United Kingdom,coleshill,52.49183515,-1.72040281
+dc-10.26301-qx9f-av27,Deadwood,weak,Q262483,Deadwood,Deadwood,Owáyasu Otȟúŋwahe,144,,,United States,deadwood,44.376666666,-103.729166666
+dc-10.34946-d6s019,Debris Basins - Post Eaton Fire,weak,Q6924627,Mount Wilson Toll Road,,,743,,,United States,,34.1983,-118.054
+dc-10.34946-d6rp5d,Delphi Archaeological Site,strong,Q17652439,archaeological Site of Delphi,,,221,World Heritage Site,393,Greece,archaeological delphi,38.482015,22.500215
+dc-10.34946-d63w3t,Desa Kalikur,strong,Q26753544,Teluk Kalikur,,,522,,,Indonesia,kalikur,-8.175555555,123.766666666
+dc-10.26301-q70e-6p13,Dhandimagu Miskiyy (GNI-DDM-5 ),none,,,,,,,,,,,
+dc-10.26301-bezr-xd16,Dhonbandaara Miskiiy - Hura (KFA-HRA-1 ),weak,Q112003454,Kanborani,,,78,,,Maldives,,4.331813,73.601074
+dc-10.5284-1145100,"Digital Archive from Archaeological Investigations of the Denge Quarry Shipwreck Timbers, Lydd, Kent, 2022",weak,Q6707514,Lydd-on-Sea Halt railway station,,,391,,,United Kingdom,lydd,50.9335,0.9644
+dc-10.5284-1135491,"Digital Archive from Archaeological Recording of a Kiln at West Hyde Embankment, Hertfordshire, July 2019 (HS2 Phase One)",strong,Q21061521,West Hyde,,,568,,,United Kingdom,hyde,51.6103,-0.5118
+dc-10.5284-1139319,"Digital Archive from Photographic and Laser Scanning Surveys at 9-13 Meadow Street, Sheffield, 2024 and 2025",weak,Q7981098,Well Meadow Street Crucible Furnace,,,158,Grade II* listed building,,United Kingdom,meadow,53.3855,-1.48024
+dc-10.5284-1090382,Digital Archive from the Analysing Britain's Most Elusive Roman Sculptures Project,none,,,,,,,,,,,
+dc-10.5284-1117730,"Digital Datasets from a Flood Alleviation Scheme at Swine Castle Hill, Bransholme, Hull, 2011-2023",strong,Q17646251,Swine Castle Hill,,,5,scheduled monument,,United Kingdom,castle hill swine,53.7932,-0.29294
+dc-10.26301-wrg9-p135,Downtown Madaba,weak,Q1683958,Madaba,,مادبا,492,,,Jordan,madaba,31.716666666,35.8
 dc-10.26301-5ec5-gp52,Early Iron Age artifacts from Ukraine at the National Museum of the History of Ukraine,strong,Q2084457,National Museum of the History of Ukraine,,Перший державний музей,7,architectural monument of local significance of Ukraine,,Ukraine,history museum ukraine,50.45833333,30.51611111
+dc-10.34946-d6xk5x,Eaton Fire 2025 (segmented),weak,Q49055340,Mount Zion,,,777,,,United States,,34.214166666,-118.028055555
+dc-10.34946-d6689t,Eglise catholique Saint-Pierre-le-Jeune,rejected,Q1534869,Saint-Pierre-le-Jeune Protestant Church,,,334,monument historique inscrit,,France,jeune pierre,48.585555555,7.746388888
 dc-10.26301-1xpb-f167,"Ehgan Ziyaaraiyy, Hukuru miskiyy sarahahdhu",weak,Q4180967,Rasgetheemu,,,213,,,Maldives,,5.80805556,73.00333333
+dc-10.34946-d68k51,El Caracol - Chichen Itza,strong,Q2253987,"El Caracol, Chichen Itza",,,7,,,Mexico,caracol chichen itza,20.6792,-88.5707
+dc-10.34946-d64s4g,El Gran Juego de Pelota - Chichen Itza,strong,Q5859,Chichen Itza,Chichén Itzá,,223,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
 dc-10.26301-8qrh-d712,El Morro National Monument,strong,Q1324397,El Morro National Monument,,,285,National Register of Historic Places listed place,,United States,monument morro,35.0383,-108.353
+dc-10.34946-d6j30s,El Osario - Chichen Itza,strong,Q5859,Chichen Itza,Chichén Itzá,,298,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
+dc-10.26301-eh15-4094,Els Vilars Fortess,strong,Q9093712,Els Vilars,,,63,bien de interés cultural,,Spain,els vilars,41.568218695,0.954634487
+dc-10.26301-hr10-4h66,Eneolithic Stelae at Dmytro Yavornytsky National Historical Museum of Dnipro,strong,Q4163238,Dmytro Yavornytsky National Historical Museum of Dnipro,,,44,State Register of Immovable Monuments of Ukraine,,Ukraine,dmytro dnipro historical museum yavornytsky,48.45583333,35.06388889
+dc-10.34946-d64595,"Esglesia de Santa Maria de l'Alba, Tarrega",strong,Q11920554,Església de Santa Maria de l'Alba,,,7,Cultural Asset of National Interest,,Spain,alba maria,41.6467,1.13918
+dc-10.34946-d6rc72,Fikardou Village,strong,Q5448228,Fikardou,,Φικάρδου,50,Tentative World Heritage Site,,Cyprus,fikardou,34.95919199,33.17134805
+dc-10.26301-e22j-4c22,Fire Temple - Mesa Verde National Park,strong,Q65658501,Fire Temple,Fire Temple,Fire Temple,2,,,United States,fire temple,37.165364,-108.479005
+dc-10.26301-9d0a-as76,Flanders Field American Cemetery,strong,Q2216737,Flanders Field American Cemetery,,Flanders Field American Cemetery and Memorial,24,beschermd monument,,Belgium,american cemetery field flanders,50.873611,3.453889
+dc-10.34946-d6wk5m,FLIP (FLoating Instrument Platform),weak,Q105304166,Nimitz Marine Facility,,,512,,,United States,,32.707222222,-117.238888888
 dc-10.26301-3tpx-nd97,Folger Shakespeare Library,strong,Q728116,Folger Shakespeare Library,,,35,National Register of Historic Places listed place,,United States,folger library shakespeare,38.889361,-77.003172
+dc-10.34946-d6kk66,Fontaine de Janus,weak,Q55523908,"Strasbourg: from Grande-île to Neustadt, a European urban scene",,,310,World Heritage Site,495,France,,48.58444,7.74889
+dc-10.26301-as7e-1y57,Fontana delle Piazza Santa Maria - Rome,weak,Q5197044,Palazzo San Callisto,,,26,part of UNESCO World Heritage Site,91-004a,Italy,,41.8893,12.4702
+dc-10.26301-k5y6-jr37,Fontana delle Tartarughe - Rome,strong,Q936296,Fontana delle Tartarughe,,,7,,,Italy,delle fontana tartarughe,41.893805555,12.4775
+dc-10.26301-grmg-5g50,Fontana di Piazza Farnese - Rome,weak,Q523026,historic centre of Rome,Hen Rufain,,458,part of UNESCO World Heritage Site,91-001,Italy,rome,41.899,12.47
+dc-10.34946-d6388h,Forest Falls (2022.11.15-forestfalls),strong,Q5468854,Forest Falls,,,7,,,United States,falls forest,34.0883,-116.92
+dc-10.5284-1012711,Forest of Dean Archaeological Survey: LiDAR Survey,rejected,Q116738921,Dean Forest Railway Museum,,,237,,,United Kingdom,dean forest,51.736386,-2.538743
 dc-10.26301-6n10-bt34,Fort Brown,weak,Q2613729,Fort Brown,,,490,National Historic Landmark,,United States,brown fort,25.88623361,-97.49405649
+dc-10.26301-vekr-zf42,Fort Conger,weak,Q58189509,Dedricks Hut,,,57,classified federal heritage building of Canada,,Canada,,81.7449,-64.7858
+dc-10.26301-qcc3-b484,Fort Laramie National Historic Site,strong,Q67202805,Fort Laramie National Historic Site,Fort Laramie National Historic Site,Fort Laramie National Historic Site,995,National Register of Historic Places listed place,,United States,fort historic laramie,42.2030166,-104.5459112
 dc-10.26301-1g63-yq03,Fort Lytton,weak,Q25182614,Fort Lytton,,,251,listed on the Queensland Heritage Register,,Australia,fort lytton,-27.41224212,153.15079094
+dc-10.26301-jndy-6p72,Fort San Lorenzo,strong,Q1034179,Chagres and Fort San Lorenzo,,Fuerte de San Lorenzo,56,part of UNESCO World Heritage Site,135-002,Panama,fort lorenzo,9.322587,-80.002425
 dc-10.26301-2pys-t414,Fort York National Historic Site,weak,Q204083,Fort York,,,100,national historic site of Canada,,Canada,fort york,43.638888888,-79.403611111
+dc-10.26301-g8hj-0m29,Founders Rock,weak,Q94070419,Pap Madison Cabin,Pap Madison Cabin,Pap Madison Cabin,525,National Register of Historic Places listed place,,United States,,44.083888888,-103.238055555
+dc-10.34946-d6tg7q,"FR38_2013-09-06, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d6ps32,"FR38_2014-09-18, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d6k303,"FR38_2015-09-29, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d6f88m,"FR38_2016, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d6kp4g,"FR38_2017-09-26, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d6g02w,"FR38_2018, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d69p40,"FR38_2019-09-11, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d6fg6x,"FR38_2020-12-04, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d6qg7s,"FR38_2021-11-20, Palmyra Atoll",weak,Q31920181,Home Island,,,773,,,United States,,5.873,-162.09711
+dc-10.34946-d6sk5p,"Friendship Gate, Philadelphia",weak,Q390028,Independence Hall,Neuadd Annibyniaeth Philadelphia,Independence Hall,764,World Heritage Site,78,United States,,39.948888888,-75.15
+dc-10.26301-a6s9-pz65,Funadhoo Mosque ( GNI-FUD-1 ),weak,Q112003407,Marina Boutique Hotel,,,219,,,Maldives,,-0.30238,73.42948
 dc-10.26301-8f5j-dq84,Fuvahmulah Havitta (GNI-HAD-6 ),strong,Q5506868,Fua Mulaku Havitta,,,88,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-2rh9-xs62,Fuvahmulah Havitta 10 (GNI-HAD-6-S10 ),strong,Q5506868,Fua Mulaku Havitta,,,121,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-2we8-d437,Fuvahmulah Havitta 11 ( GNI-HAD-6-S11 ),strong,Q5506868,Fua Mulaku Havitta,,,134,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-3bkw-zz32,Fuvahmulah Havitta 12 (GNI-HAD-6-S12 ),strong,Q5506868,Fua Mulaku Havitta,,,129,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-3csj-ff50,Fuvahmulah Havitta 13 ( GNI-HAD-6-S13 ),strong,Q5506868,Fua Mulaku Havitta,,,141,,,Maldives,havitta,-0.281111,73.41902
+dc-10.26301-jc6h-e678,Fuvahmulah Havitta 2 (GNI-HAD-6-S2),strong,Q5506868,Fua Mulaku Havitta,,,23,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-0bab-t430,Fuvahmulah Havitta 3 (GNI-HAD-6-S3),strong,Q5506868,Fua Mulaku Havitta,,,6,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-0rhk-q439,Fuvahmulah Havitta 4 (GNI-HAD-6-S4),strong,Q5506868,Fua Mulaku Havitta,,,14,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-0t82-j920,Fuvahmulah Havitta 5 (GNI-HAD-6-S5 ),strong,Q5506868,Fua Mulaku Havitta,,,47,,,Maldives,havitta,-0.281111,73.41902
@@ -54,91 +257,413 @@ dc-10.26301-1f1v-4r05,Fuvahmulah Havitta 7 (GNI-HAD-6-S7),strong,Q5506868,Fua Mu
 dc-10.26301-2eym-zc76,Fuvahmulah Havitta 8 (GNI-HAD-6-S8),strong,Q5506868,Fua Mulaku Havitta,,,82,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-2jj5-nx76,Fuvahmulah Havitta 9 (GNI-HAD-6-S9 ),strong,Q5506868,Fua Mulaku Havitta,,,114,,,Maldives,havitta,-0.281111,73.41902
 dc-10.26301-0fpr-b340,Gampong Pande,strong,Q18071571,Gampong Pande,,,597,,,Indonesia,gampong pande,5.575,95.312
+dc-10.26301-r3yx-0c81,Gan Mound (LAM-GAN-2 ),none,,,,,,,,,,,
+dc-10.26301-vwr1-4991,Gan Mound (LAM-GAN-2-S2 ),none,,,,,,,,,,,
+dc-10.34946-d6xg68,"Gandharan Sculptures, Chandigarh Museum",strong,Q3112812,"Government Museum and Art Gallery, Chandigarh",,,27,,,India,chandigarh museum,30.748875,76.787425
+dc-10.34946-d6v01x,Geisel Library - UC San Diego Forum Level North,strong,Q962291,Geisel Library,,,2,,,United States,geisel library,32.88116,-117.237651
+dc-10.26301-tyye-f633,Gem Miskiyy (GNI-DDM-1),weak,Q5506868,Fua Mulaku Havitta,,,371,,,Maldives,,-0.281111,73.41902
 dc-10.26301-5b6m-ap62,Gereza - Kilwa Kisiwani,strong,Q55437888,Gereza Fort,,,4,Heritage of Portuguese Influence,,Tanzania,gereza,-8.957789,39.499395
+dc-10.26301-bfzm-v295,Great Mosque - Kilwa Kisiwani,strong,Q2035513,Great Mosque of Kilwa,,,9,,,Tanzania,kilwa mosque,-8.9591,39.4982
+dc-10.34946-d62c7v,Guadaloupe (2023.07.25-guadalupe),none,,,,,,,,,,,
+dc-10.34946-d67w2p,Guimerà Tower,weak,Q1902128,Guimerà,,,86,bien de interés cultural,,Spain,guimerà,41.564537,1.185395
+dc-10.26301-p1vw-ae12,Gunongan (F1),strong,Q4199258,Gunongan Historical Park,,,17,,,Indonesia,gunongan,5.54588,95.31623
+dc-10.34946-d6h887,Gymnasium - Delphi Archaeological Site,strong,Q22668472,Gymnasium at Delphi,,,575,archaeological site in Greece,,Greece,delphi gymnasium,38.481614,22.505981
+dc-10.34946-d6030t,Halimaking Padalangun Wooden Thatched House,weak,Q12488066,Jontona,,,786,,,Indonesia,,-8.295277777,123.515833333
+dc-10.26301-sjc3-9y05,Hall of the 500 - Palazzo Vecchio,weak,Q271928,Palazzo Vecchio,Palazzo Vecchio,Palazzo Vecchio,36,Italian national heritage,,Italy,palazzo vecchio,43.769444444,11.256111111
+dc-10.26301-dhtq-qb60,Hammam Nur al-Din,strong,Q12208702,Hammam Nur al-Din,,,14,,,Syria,din hammam nur,33.509559,36.306401
 dc-10.26301-0qce-vj74,Heart of Neolithic Orkney - Maeshowe,weak,Q507076,Maes Howe,Maes Howe,,9,scheduled monument,514bis-001,United Kingdom,,58.9966,-3.1882
+dc-10.26301-bg71-j789,Heart of Neolithic Orkney - Skara Brae,strong,Q816437,Skara Brae,Skara Brae,Skara Brae,3,scheduled monument,514bis-004,United Kingdom,brae skara,59.0487138,-3.3417499
+dc-10.26301-pcpm-h210,Heart of Neolithic Orkney - The Ring of Brodgar,strong,Q1334966,Heart of Neolithic Orkney,Calon Ynysoedd Erch Neolithig,,956,World Heritage Site,514,United Kingdom,heart neolithic orkney,58.9975,-3.215
 dc-10.26301-2tka-0y25,Heart of Neolithic Orkney - The Stones of Stenness,strong,Q1334966,Heart of Neolithic Orkney,Calon Ynysoedd Erch Neolithig,,555,World Heritage Site,514,United Kingdom,heart neolithic orkney,58.9975,-3.215
+dc-10.34946-d6n88g,"High Point, Palomar Mountain",strong,Q7128608,Palomar Mountain,,,56,,,United States,mountain palomar,33.363483333,-116.836394444
+dc-10.34946-d61s4j,Historial photographs of Culuccia - from 1939 to 2019,none,,,,,,,,,,,
 dc-10.26301-3j4d-7z47,Hoadhadho Local House ( GNI-HAD-5),weak,Q114354102,Vieni Qua Grand,,,41,,,Maldives,,-0.28583,73.42184
 dc-10.26301-7tbq-c529,Hoarafushi Old Cemetery (HAF-HRF-1),strong,Q3497997,Hoarafushi,,,113,,,Maldives,hoarafushi,6.98055556,72.89583333
+dc-10.26301-zdtd-mt66,Honouliuli Internment Camp,strong,Q5897139,Honouliuli Internment Camp,,,29,National Register of Historic Places listed place,,United States,camp honouliuli internment,21.3917,-158.06
+dc-10.26301-sjyw-3r43,Houghton Hall,strong,Q2731553,Houghton Hall,,,10,Grade I listed building,,United Kingdom,hall houghton,52.8269,0.6576
 dc-10.26301-2zz6-k952,Hukuru Miskiyy - Keela (HAF-KLA-2),weak,Q2026626,Kelaa,,,51,,,Maldives,,6.95972222,73.21277778
+dc-10.5284-1045361,"Hydrological assessment of Star Carr catchment, Yorkshire",strong,Q2299200,Star Carr,,Star Carr,25,scheduled monument,,United Kingdom,carr star,54.2143,-0.423661
+dc-10.26301-h45n-ep48,Hypogeum of the Volumnis,weak,Q111412351,Perugia Plaza Hotel,,,810,,,Italy,,43.09614,12.38558
+dc-10.26301-bnx3-n887,IESSO Archaeological Park,strong,Q5908877,Iesso,,,31,bien de interés cultural,,Spain,iesso,41.78767222,1.28990833
 dc-10.26301-4qq4-8d77,Il Ont,weak,Q621498,Osun-Osogbo,,Osun-Osogbo,294,World Heritage Site,1118,Nigeria,,7.75491,4.550625
+dc-10.26301-kzxv-xn13,Immobiliary stone artifacts from Khortytsia Island at Khortytsia National Reserve,strong,Q914907,Khortytsia,,Хортиця,259,,,Ukraine,khortytsia,47.82,35.1
 dc-10.26301-939f-ap38,Independence Rock,strong,Q944336,Independence Rock,,,171,National Historic Landmark,,United States,independence rock,42.493611,-107.129444
 dc-10.26301-74bn-0p07,Ingapirca,strong,Q1478056,Ingapirca,,,20,,,Ecuador,ingapirca,-2.539722222,-78.875
+dc-10.26301-hevx-jf76,Iy Mo,weak,Q621498,Osun-Osogbo,,Osun-Osogbo,193,World Heritage Site,1118,Nigeria,,7.75491,4.550625
 dc-10.26301-403p-tb11,Jack London Wolf House,strong,Q8029846,Wolf House,,,502,National Register of Historic Places contributing property,,United States,house wolf,38.3506,-122.543
+dc-10.26301-prmc-an45,Jackson Rooming House - A Jim Crow Era Boarding House in the South,strong,Q6117358,Jackson Rooming House,,,10,National Register of Historic Places listed place,,United States,house jackson rooming,27.952222,-82.451944
+dc-10.34946-d6js3t,Jam Jaskar Goth,none,,,,,,,,,,,
+dc-10.26301-pb6n-zc53,Jamia Masjid Khudabad,rejected,Q67027046,GBPS Khudabad Masjid Paro,,,181,,,Pakistan,khudabad masjid,26.6473,67.738
+dc-10.26301-9q3d-b036,Jaulian,strong,Q593411,Jaulian,,,69,part of UNESCO World Heritage Site,139-015,Pakistan,jaulian,33.76552,72.87498
+dc-10.26301-kzxj-hs89,John Muir Birthplace,strong,Q6249696,John Muir's Birthplace,,,3,category B listed building,,United Kingdom,birthplace john muir,56.0029,-2.51693
 dc-10.26301-0scs-yy66,John Muir National Historic Site,strong,Q1701162,John Muir National Historic Site,John Muir National Historic Site,John Muir National Historic Site,146,National Historic Landmark,,United States,historic john muir,37.9913,-122.133
+dc-10.26301-bpy9-hd05,Junipero Serra Cenotaph,weak,Q2689743,Mission San Carlos Borromeo de Carmelo,,,70,National Historic Landmark,,United States,,36.542777777,-121.919166666
+dc-10.26301-asw2-9420,Kandang (F2),weak,Q64827225,Komplek Makam Kandang Xii,,,457,,,Indonesia,kandang,5.548916666,95.319111111
+dc-10.26301-d998-rd62,Kastro Apalirou,weak,Q108612401,Apaliros Castle,,,28,,,Greece,,37.011782,25.452489
+dc-10.26301-x8t5-r843,Kathleen,weak,Q2475631,Aquatic Park Historic District,,Aquatic Park Historic District,15,National Historic Landmark,,United States,,37.8063,-122.424
 dc-10.26301-42w2-ga96,Kedeyre Miskiyy (GNI-MAD-2 ),weak,Q2060910,Fuvahmulah,,,389,,,Maldives,,-0.293211111,73.4236
+dc-10.34946-d6vc8c,Kerajaan Dulolong Site - Wooden Grave Markers,none,,,,,,,,,,,
+dc-10.26301-wvvm-ck87,Khan Asad Pasha,weak,Q1061557,Khan As'ad Pasha,,,12,,,Syria,khan pasha,33.509167,36.306667
+dc-10.26301-jzqg-pc30,Khirbat en-Nahas,strong,Q6401745,Khirbat en-Nahas,,,87,,,Jordan,khirbat nahas,30.68055556,35.43611111
+dc-10.26301-vfnc-yc47,Kobe Mosque,strong,Q1334137,Kobe Mosque,,,14,,,Japan,kobe mosque,34.696111,135.187778
 dc-10.26301-1wv3-9775,Komainu/ Kobe/ Ikuta-jinja,strong,Q11574764,Ikuta‐ku,,,955,,,Japan,ikuta,34.6908507,135.1813705
 dc-10.26301-2xa9-r925,Kompleks Makam Sultan Malikussaleh (F1),strong,Q56230042,Sultan Malikussaleh Cemetery,,,18,,,Indonesia,malikussaleh sultan,5.132361111,97.203527777
+dc-10.26301-dmnp-zr61,Kompleks Makam Sultan Malikussaleh (F2),strong,Q56230042,Sultan Malikussaleh Cemetery,,,20,,,Indonesia,malikussaleh sultan,5.132361111,97.203527777
+dc-10.26301-d9zw-y286,Kompleks Makam Tuan Maqdum (Sayed Muhammad Al-Kadir),strong,Q64827221,Makam Tgk. Dibitai,,,356,,,Indonesia,makam,5.537916666,95.291833333
+dc-10.26301-e9vp-dr86,Kompleks Meunasah Tuha Dayah Muara (F2),rejected,Q18052230,Dayah Muara,,,62,,,Indonesia,dayah muara,5.323,95.956
+dc-10.34946-d66c73,Kourion - House of Eustolios,strong,Q139330146,House of the Gladiators at Kourion,,,674,,,Cyprus,house kourion,34.6680917,32.8830325
+dc-10.26301-yyvg-1157,Kuagannu Cemetery - Hulhumeedhoo (SEN-HMD-1),strong,Q10998352,Hulhumeedhoo,,,737,,,Maldives,hulhumeedhoo,-0.587218,73.231238
 dc-10.26301-9cpm-7h71,Kuda Miskiiy - Gaafaru (KFA-GFR-3),strong,Q599234,Gaafaru,,,317,,,Maldives,gaafaru,4.73611111,73.49861111
+dc-10.26301-bb7q-rn71,Kuda Ziyaarat (KFA-HMF-1 ),weak,Q112003429,Jail Break Surf Inn,,,88,,,Maldives,,4.30949,73.56939
+dc-10.26301-cw7a-wp35,Kuruhinna Tharagaandu (KFA-KSD-1),strong,Q6447346,Kuruhinna Tharaagandu,,,0,,,,kuruhinna,4.956628,73.462924
+dc-10.26301-d785-9q97,Kuruhinna Tharagaandu 13 (KFA-KSD-13 ),strong,Q6447346,Kuruhinna Tharaagandu,,,16,,,,kuruhinna,4.956628,73.462924
+dc-10.34946-d6sp4b,LA County,weak,Q5451973,Firestone,,,225,,,United States,,33.9599,-118.243
+dc-10.26301-a80z-ax56,La Verna,weak,Q14552418,Santuario della Verna,,,19,Italian national heritage,,Italy,verna,43.70729,11.93077
+dc-10.34946-d6pk5r,Lahiri Bandar,none,,,,,,,,,,,
 dc-10.26301-2nka-an55,Lamguron,weak,Q25175444,Krueng Bau,,,258,,,Indonesia,,5.553055555,95.246111111
+dc-10.26301-p40q-kq68,Latham Square - Map the Moment,strong,Q136165274,Latham Square Building,,,49,,,United States,latham,37.806424002,-122.270690209
+dc-10.34946-d6qk52,Lerabain Old Settlement Site,weak,Q26751697,Tanjung Kiulerabaing,,,219,,,Indonesia,,-8.436388888,124.567222222
+dc-10.34946-d6kw35,Leutubung Old Settlement,none,,,,,,,,,,,
+dc-10.34946-d6g305,Liang Laru - Rock Art,weak,Q124113519,SD Negeri Roma,,,481,,,Indonesia,,-8.2333,123.7316
+dc-10.34946-d6bc8q,Limestone Cliff,weak,Q123791782,SMP Negeri 4 Omesuri,,,607,,,Indonesia,,-8.2433,123.7418
 dc-10.26301-90yg-1054,Lincoln Memorial,weak,Q213559,Lincoln Memorial,Cofeb Lincoln,Lincoln Memorial,8,National Register of Historic Places listed place,,United States,lincoln memorial,38.889277777,-77.050138888
 dc-10.26301-730t-c736,Llanthony Secunda Priory,none,,,,,,,,,,,
+dc-10.34946-d66s3q,Loggia dei Lanzi Thermography 2025 - Florence,strong,Q839746,Loggia dei Lanzi,,Loggia dei Lanzi,8,Italian national heritage,,Italy,dei lanzi loggia,43.76920278,11.25565833
+dc-10.34946-d6zk57,Loma Ridge Hyperspectral (2023.09.05-lomaridge-hyperspec),strong,Q49692748,Loma Ridge,,,9,,,United States,loma ridge,33.750833333,-117.720555555
+dc-10.26301-9qbf-bq75,Lourdes Grotto,strong,Q1918916,Massabielle Grotto,,,24,,,France,grotto,43.097538888,-0.058508333
+dc-10.26301-tnav-3t41,Lukang Longshan Temple,strong,Q3846720,Lukang Longshan Temple,,Lo̍k-káng Liông-san-sī,44,country-level monument,,Taiwan,longshan lukang temple,24.0504,120.435
 dc-10.26301-2164-0932,Luxor Temple Chapel,strong,Q319841,Luxor Temple,,معبد الاقصر,25,part of UNESCO World Heritage Site,87-002,Egypt,luxor temple,25.7,32.639166666
+dc-10.26301-m6m2-c393,Luxor Temple Entrance Night,strong,Q319841,Luxor Temple,,معبد الاقصر,22,part of UNESCO World Heritage Site,87-002,Egypt,luxor temple,25.7,32.639166666
+dc-10.26301-ekv0-gq81,Luxor Temple First Court Night 1,strong,Q319841,Luxor Temple,,معبد الاقصر,20,part of UNESCO World Heritage Site,87-002,Egypt,luxor temple,25.7,32.639166666
+dc-10.26301-qe2p-r626,Luxor Temple First Court Night 2,strong,Q319841,Luxor Temple,,معبد الاقصر,19,part of UNESCO World Heritage Site,87-002,Egypt,luxor temple,25.7,32.639166666
 dc-10.26301-5rga-yk77,Luxor Temple Outside Columns,strong,Q319841,Luxor Temple,,معبد الاقصر,29,part of UNESCO World Heritage Site,87-002,Egypt,luxor temple,25.7,32.639166666
+dc-10.26301-wd8n-1z74,Maaloodhu Gee - Keela (HAF-KLA-1),weak,Q2026626,Kelaa,,,205,,,Maldives,,6.95972222,73.21277778
+dc-10.26301-akm7-ma43,"Maaloodhuge, Baarah (HAF-BRH-3)",strong,Q2782953,Baarah,,,209,,,Maldives,baarah,6.818888888,73.208333333
+dc-10.34946-d66k6s,Mabur Traditional Village,weak,Q128110658,Lungu Kaha,,,467,,,Indonesia,,-8.4919,123.0501
+dc-10.34946-d62w24,Mabur Traditional Village Site,none,,,,,,,,,,,
 dc-10.26301-7bzx-v340,Madaba - Burnt Palace,weak,Q1683958,Madaba,,مادبا,391,,,Jordan,madaba,31.716666666,35.8
+dc-10.26301-mv5j-ef62,Madaba - Church of the Virgin Mary Hippolytus Hall,strong,Q82074170,"Church of the Virgin Mary, Madaba",,,197,,,Jordan,church madaba mary virgin,31.716022,35.795361
+dc-10.26301-n0cw-2k64,Madaba - St. George's Greek Orthodox Church,strong,Q82074174,"St. George's Church, Madaba",,,10,,,Jordan,church george madaba,31.717773,35.794125
 dc-10.26301-65b0-3835,Madaen Saleh Al Khuraymat,weak,Q20403473,Qasr al-Farid,,,14,,,Saudi Arabia,,26.77397,37.96122
 dc-10.26301-3z4g-2870,Madaen Saleh Al-Diwan,weak,Q20403473,Qasr al-Farid,,,14,,,Saudi Arabia,,26.77397,37.96122
+dc-10.26301-zfkk-6975,Madaen Saleh Rock Formation,weak,Q20403473,Qasr al-Farid,,,14,,,Saudi Arabia,,26.77397,37.96122
 dc-10.26301-4y32-7m46,Madaen Saleh Second Tomb Interior,weak,Q20403473,Qasr al-Farid,,,14,,,Saudi Arabia,,26.77397,37.96122
+dc-10.26301-f8ke-7943,Madaen Saleh Tomb,weak,Q27356,Hegra,,مدائن صالح,18,World Heritage Site,1293,Saudi Arabia,,26.814166666,37.9475
+dc-10.34946-d6z31w,Madelemang Old Settlement I Site,weak,Q123789204,SMP Negeri 1 Langkuru,,,889,,,Indonesia,,-8.3844,124.8398
+dc-10.34946-d6tc7p,Madelemang Old Settlement II Site,weak,Q124114004,SD Negeri 1 Belekuru,,,447,,,Indonesia,,-8.3848,124.8385
+dc-10.26301-z4ay-yf48,Madrasa al-Jaqmaqiya,weak,Q3678596,Ancient City of Damascus,Dinas Hynafol Damascus,,160,World Heritage Site,20,Syria,,33.51111222,36.30639
+dc-10.26301-e5en-xf49,Mahd adh Dhahab Slag Mound 1,none,,,,,,,,,,,
+dc-10.26301-cwze-5241,Mahd adh Dhahab Slag Mound 2,none,,,,,,,,,,,
+dc-10.26301-9t2g-8z25,Makam Cot Bada Baroeh 1,rejected,Q13546290,Cot Bada Baroh,,,94,,,Indonesia,bada cot,5.22,96.746
+dc-10.26301-rbzy-c847,Makam Habib 1,weak,Q123802768,SD Negeri 4 Jeumpa,,,354,,,Indonesia,,5.1888,96.62
+dc-10.26301-znx5-bm31,Makam Nisan Granit (F1),weak,Q12476093,Beuringen,,,188,,,Indonesia,,5.137,97.203
+dc-10.26301-hxz2-j852,Makam Nisan Granit (F2),weak,Q12476093,Beuringen,,,189,,,Indonesia,,5.137,97.203
 dc-10.26301-677c-rs40,Makam Pango Raya,strong,Q12699497,Pango Raya,,,162,,,Indonesia,pango raya,5.54,95.346
 dc-10.26301-8nh0-ee76,Makam Po Teumereuhom (F12),weak,Q17872783,Barieh,,,462,,,Indonesia,,5.251,95.902
+dc-10.26301-jt3v-yg67,Makam Putroe Balee,weak,Q123800658,SD Negeri 1 Sanggeue,,,269,,,Indonesia,,5.3695,95.9306
+dc-10.26301-yrqz-v070,Makam Ratu Dannir (F1),weak,Q125031543,SMP Nurul Iman Pirak Timur,,,343,,,Indonesia,,4.9989,97.2685
+dc-10.26301-xm7p-7g80,Makam Sultan Ma'ruf Syah,weak,Q123800350,SD Negeri Nebuek Baduek,,,124,,,Indonesia,,5.3552,95.9269
+dc-10.26301-nzeg-d074,Makam Syaikh Abdurrahim al Madani (F1),weak,Q18709622,Keutumbu,,,167,,,Indonesia,,5.371,95.924
+dc-10.26301-dvwv-7f88,Makam Tengku Di Bitay (Selahaddin),strong,Q64827221,Makam Tgk. Dibitai,,,22,,,Indonesia,makam,5.537916666,95.291833333
 dc-10.26301-52e0-7r07,Makam Teungku Meurah (F5),weak,Q12476421,Bireun Meunasah Teungku Digadong,,,707,,,Indonesia,teungku,5.192,96.697
+dc-10.26301-zvms-ht65,Makam Teungku Peuet Ploh Peuet,weak,Q12476093,Beuringen,,,307,,,Indonesia,,5.137,97.203
+dc-10.26301-hfj0-kq76,Makam Tgk Marhum,weak,Q123768145,MIN 16 Bireuen,,,144,,,Indonesia,,5.198608,96.575841
+dc-10.26301-w6g8-zh94,Malindi Mosque - Kilwa Kisiwani,rejected,Q2035513,Great Mosque of Kilwa,,,245,,,Tanzania,kilwa mosque,-8.9591,39.4982
 dc-10.26301-60ms-dk30,Mandalay Shipwreck - Biscayne Bay,none,,,,,,,,,,,
 dc-10.26301-36b2-mp38,Manzanar National Historic Site,strong,Q49521356,Manzanar National Historic Site,,,254,,,United States,historic manzanar,36.725555555,-118.154722222
-dc-10.26301-0w4e-en15,Masjid Tuha Bueng Sidom (F1),strong,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
+dc-10.26301-mhb0-3218,Marble House,strong,Q2650982,Marble House,Marble House,,16,National Historic Landmark,,United States,house marble,41.461956,-71.305617
+dc-10.26301-kvf6-cz65,Maritime archaeology artifacts from Ukarine at Khortytsia National Reserve,strong,Q914907,Khortytsia,,Хортиця,259,,,Ukraine,khortytsia,47.82,35.1
+dc-10.34946-d6pk64,Masjid At-taqwa Lerabain,weak,Q26751697,Tanjung Kiulerabaing,,,139,,,Indonesia,,-8.436388888,124.567222222
+dc-10.26301-h7ce-2590,Masjid Tgk. Di Kandang (O1),strong,Q18748201,Kandang,,,532,,,Indonesia,kandang,5.25,95.912
+dc-10.26301-0w4e-en15,Masjid Tuha Bueng Sidom (F1),rejected,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
+dc-10.26301-9tk7-h175,Masjid Tuha Bueng Sidom (F1),rejected,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
+dc-10.26301-gjg6-9353,Masjid Tuha Bueng Sidom (F1),rejected,Q4122391,Bueng Sidom,,,236,,,Indonesia,bueng sidom,5.514,95.409
 dc-10.26301-41q8-fd26,Masjid Tuha Bugeng (F1),strong,Q25198228,Krueng Bugeng,,,890,,,Indonesia,bugeng,5.201666666,96.556388888
 dc-10.26301-8q1w-d307,Masjid Tuha Indrapuri (F1),strong,Q4845987,Indrapuri,,,434,,,Indonesia,indrapuri,5.419,95.448
+dc-10.26301-gj39-0514,Masjid Tuha Lam Ura (F1),strong,Q12472785,Ateuk Lam Ura,,,609,,,Indonesia,lam ura,5.48,95.355
+dc-10.26301-gny1-1n48,Masjid Tuha Teungku Chik Di Tiro (F1),strong,Q123769707,SMP Negeri 1 Tiro,,,686,,,Indonesia,tiro,5.2224,95.9547
 dc-10.26301-5z6h-qk16,Masjid Wazir Khan,strong,Q2352054,Wazir Khan Mosque,,,31,Tentative World Heritage Site,,Pakistan,khan wazir,31.583055555,74.323333333
+dc-10.26301-kdan-hk83,Matheerah Ziyaarat Complex (HAF-MTR-1),strong,Q2959182,Matheerah,,,80,,,Maldives,matheerah,7.02754198,72.81905299
+dc-10.34946-d6jw2g,Mausoleum of the Kings of Taebenu,weak,Q12496785,Mantasi,,,137,,,Indonesia,,-10.171944444,123.580833333
+dc-10.34946-d6gk5w,Mecca Hills Magnetometry (2022.06.27-meccahills-mag),strong,Q14683317,Mecca Hills,,,73,,,United States,hills mecca,33.6286,-116.017
+dc-10.26301-frm1-vk62,Medieval Kyivan Rus artifacts at the National Museum of the History of Ukraine,weak,Q12138310,Memorial sign to the first school in Kievan Rus,,,118,historic monument of local significance of Ukraine,,Ukraine,rus,50.4575,30.51702778
+dc-10.26301-k2yg-p293,Medinet Habu - Columns Blue Ceiling,strong,Q932622,Medinet Habu,,,38,,,Egypt,habu medinet,25.72,32.600833
+dc-10.26301-xm5s-mh78,Medinet Habu - Hypostyle,strong,Q932622,Medinet Habu,,,33,,,Egypt,habu medinet,25.72,32.600833
+dc-10.26301-zj4q-4w56,Medinet Habu - Royal Treasure 1,strong,Q932622,Medinet Habu,,,18,,,Egypt,habu medinet,25.72,32.600833
 dc-10.26301-8cfj-wq14,Medinet Habu - Royal Treasure 2,strong,Q141872720,Valley of the Royal Cache,,,833,,,Egypt,royal,25.736161,32.6046636
+dc-10.26301-vq5n-kk71,Medinet Habu First Court,strong,Q932622,Medinet Habu,,,24,,,Egypt,habu medinet,25.72,32.600833
+dc-10.26301-hz7v-hp59,Medinet Habu Second Court,strong,Q932622,Medinet Habu,,,43,,,Egypt,habu medinet,25.72,32.600833
+dc-10.34946-d6f60w,Megalithic Site - Inscribed Stone,none,,,,,,,,,,,
+dc-10.26301-az9d-mx47,Mesa Verde National Park- Balcony House,strong,Q65553729,Balcony House,Balcony House,Balcony House,18,,,United States,balcony house,37.1616627,-108.4645318
 dc-10.26301-5tch-xv24,Meurah I Cemetery Complex,weak,Q123444661,MAS Ruhul Islam Anak Bangsa,,,734,,,Indonesia,,5.511189,95.29762
 dc-10.26301-07hf-ts60,Meurah II Cemetery Complex,weak,Q4285090,Ulee Lueng,,,177,,,Indonesia,,5.51,95.311
 dc-10.26301-1b61-df36,Meurah II Cemetery Complex,weak,Q4285090,Ulee Lueng,,,177,,,Indonesia,,5.51,95.311
 dc-10.26301-4kfv-vw39,Meurah II Cemetery Complex,weak,Q4285090,Ulee Lueng,,,177,,,Indonesia,,5.51,95.311
 dc-10.26301-6c2g-wf36,Meurah II Cemetery Complex,weak,Q4285090,Ulee Lueng,,,177,,,Indonesia,,5.51,95.311
+dc-10.26301-r6h6-nf56,Meurah II Cemetery Complex,weak,Q4285090,Ulee Lueng,,,177,,,Indonesia,,5.51,95.311
 dc-10.26301-50d6-k071,Meurah III Cemetery Complex,weak,Q4167162,Kandang,,,46,,,Indonesia,,5.51,95.315
 dc-10.26301-91mk-xf60,Meuse-Argonne American Cemetery,strong,Q2215301,Meuse-Argonne American Cemetery,,Meuse-Argonne American Cemetery,405,World Heritage Site,,France,american argonne cemetery meuse,49.334167,5.093333
 dc-10.26301-8j7j-6m43,Mexico City Metropolitan Cathedral,strong,Q610961,Mexico City Metropolitan Cathedral,,,31,,,Mexico,cathedral metropolitan mexico,19.434166666,-99.133055555
 dc-10.26301-5xqf-k959,Mexico City National Cemetery,strong,Q6826209,Mexico City National Cemetery,,,163,,,Mexico,cemetery mexico,19.44288056,-99.16568889
 dc-10.26301-6pyp-hk82,Mission Dolores,weak,Q11519,Mission Dolores Park,,,658,,,United States,dolores mission,37.758333333,-122.4275
+dc-10.26301-gkca-yk17,Mission San Carlos Borromeo del Rio Carmelo,strong,Q2689743,Mission San Carlos Borromeo de Carmelo,,,104,National Historic Landmark,,United States,borromeo carlos carmelo mission,36.542777777,-121.919166666
 dc-10.26301-4cxq-gg42,Mission San Francisco Solano de Sonoma,strong,Q117542351,Mission San Francisco Solano Cemetery,,,11,,,United States,francisco mission solano,38.29372,-122.45618
+dc-10.26301-xzvt-q669,Mission San Juan Bautista,strong,Q6878725,Mission San Juan Bautista,,,83,California Historical Landmark,,United States,bautista juan mission,36.8451,-121.536
+dc-10.26301-yn09-ys46,Mission San Juan Bautista,strong,Q6878725,Mission San Juan Bautista,,,93,California Historical Landmark,,United States,bautista juan mission,36.8451,-121.536
+dc-10.26301-gtv8-ax05,Mission San Luis Rey,strong,Q6878751,Mission San Luis Rey de Francia,,,29,National Historic Landmark,,United States,luis mission rey,33.232352,-117.319761
+dc-10.34946-d6901z,Mojave Dam Surveys,strong,Q17183619,Mojave Forks Dam,,,53,,,United States,dam mojave,34.343333333,-117.234166666
 dc-10.26301-7y70-rh48,Monastery of Geghard,strong,Q499285,Geghard,,Գեղարդ,65,cultural heritage monument in Armenia,,Armenia,geghard,40.140468,44.818594
+dc-10.26301-hhgh-v553,Monastery of Santa Maria de Santes Creus,weak,Q159615,Santes Creus,,,129,bien de interés cultural,,Spain,creus santes,41.34722222,1.36277778
+dc-10.26301-shjj-ed10,Monastery of Santa Maria Vallsanta,strong,Q6021546,Santa Maria de Vallsanta,,,3,Cultural Asset of Local Interest,,Spain,maria vallsanta,41.566926,1.162019
+dc-10.26301-xhj8-8x48,Montcortes Castle and Santa Anna Church,strong,Q25423080,Santa Anna de Montcortès,,,37,Cultural Asset of Local Interest,,Spain,anna,41.706361111,1.23035
+dc-10.26301-edsm-3w14,Monte Alban - System IV,strong,Q464899,Monte Albán,,,152,Cultural property under special protection,415-002,Mexico,monte,17.043888888,-96.767777777
+dc-10.34946-d6630p,Montecito,strong,Q1008912,Montecito,,Montecito,795,,,United States,montecito,34.433611111,-119.631944444
+dc-10.26301-ez8d-zk58,Mother Tree,weak,Q43371273,Headquarters Administration Building,Headquarters Administration Building,,300,National Register of Historic Places listed place,,United States,,37.172372,-122.221778
 dc-10.26301-296p-dn53,Mount Titano,weak,Q3949209,Santa Mustiola,,,755,,,San Marino,,43.934433333,12.438233333
+dc-10.26301-ewcf-wv74,Muladhoo Old Cemetery (HAF-MLD-1),weak,Q4179934,Mulhadhoo,,,286,,,Maldives,,7.01204925,72.99724666
+dc-10.26301-csrk-x586,Nafeesatha Mosque (KFA-KSD-6 ),weak,Q114354173,Global Residence,,,196,,,Maldives,,4.96068,73.4623
+dc-10.26301-t2d3-s071,Naniwa-Sumiyoshi Komainu,strong,Q141237524,Fukusaki-Sumiyoshi Shrine,,,888,,,Japan,sumiyoshi,34.659,135.459138888
+dc-10.34946-d61g66,Napa Valley Earthquake Response – Trefethen Family Vineyard,strong,Q111393327,The Cottages of Napa Valley,,,787,,,United States,napa valley,38.36526,-122.3388
 dc-10.26301-2bkv-jf29,Natchez National Historical Park - Johnson House,strong,Q38051147,William Johnson House,,,2,National Register of Historic Places contributing property,,United States,house johnson,31.560059,-91.405795
 dc-10.26301-773d-jn62,Natchez National Historical Park - Melrose,strong,Q6968560,Natchez National Historical Park,,Natchez National Historical Park,11,National Register of Historic Places listed place,,United States,historical natchez,31.543333,-91.383056
+dc-10.26301-bsj9-3880,Neusu Aceh Cemetery 3,weak,Q56230044,Sultan Iskandar Muda Cemetery,,,924,,,Indonesia,cemetery,5.547305555,95.320805555
 dc-10.26301-64p7-xm85,Neusu Aceh Cemetery 4,weak,Q56230044,Sultan Iskandar Muda Cemetery,,,861,,,Indonesia,cemetery,5.547305555,95.320805555
 dc-10.26301-3e9p-t207,New York State Pavilion,strong,Q4571746,New York State Pavilion,,,57,National Register of Historic Places listed place,,United States,pavilion state york,40.744028,-73.844417
+dc-10.5284-1044659,Newport Medieval Ship,strong,Q115714042,Newport Medieval Ship,long canoloesol Casnewydd,,53,protected shipwreck (Section 1),,United Kingdom,medieval newport ship,51.58805,-2.99331
+dc-10.26301-xypg-he49,Nine Dome Mosque - Mosque City of Bagerhat,strong,Q7038296,Nine Dome Mosque,,,4,,,Bangladesh,dome mosque nine,22.6585,89.75536111
+dc-10.26301-hk15-b859,Normandy American Cemetery,strong,Q2134416,Normandy American Cemetery,,Normandy American Cemetery and Memorial,29,,,France,american cemetery normandy,49.36,-0.8575
+dc-10.26301-e3tw-gb83,Northeast Insulae Project at the Hippos Excavations,strong,Q1620075,Hippos,,Ίππου,110,,,Israel,hippos,32.77888889,35.65944444
+dc-10.34946-d6nc74,now doth aught not it work,weak,Q2707802,Historic Centre of Florence,,,279,World Heritage Site,174quater,Italy,,43.77306,11.25611111
+dc-10.34946-d6vg6n,Nv5 South Coast Delivery 2,weak,Q49837071,Alder Creek,,,661,,,United States,,34.146111111,-117.067777777
+dc-10.34946-d6g88x,Nv5 South Coast Delivery 3,none,,,,,,,,,,,
+dc-10.34946-d6x01j,Nv5 South Coast Delivery 5,none,,,,,,,,,,,
+dc-10.34946-d6w02m,Nv5 South Coast Delivery 6,none,,,,,,,,,,,
+dc-10.34946-d6fs48,Nv5 South Coast Delivery 7,weak,Q49440293,Pick and Shovel Mine,,,597,,,United States,,35.360555555,-120.67
+dc-10.34946-d6c31m,Nymphaeum of Egeria,strong,Q21208527,Nymphaeum of Egeria,,,10,,,Italy,egeria nymphaeum,41.85913889,12.52430556
+dc-10.26301-qafh-a256,Oise-Aisne American Cemetery,strong,Q2972490,Oise-Aisne American Cemetery,,,176,,,France,aisne american cemetery oise,49.202222222,3.548333333
+dc-10.26301-wr06-mh92,Oj,weak,Q621498,Osun-Osogbo,,Osun-Osogbo,68,World Heritage Site,1118,Nigeria,,7.755555555,4.552222222
+dc-10.26301-xjrn-0h22,Okazaki komainu,weak,Q11356851,Sanja Shrine (Osaka),,,14,,,Japan,,34.66647222,135.46016667
+dc-10.26301-z86f-3z78,Okotoks Erratic,strong,Q859199,Okotoks Erratic,,,36,provincial historic resource,,Canada,erratic okotoks,50.7059,-114.076
+dc-10.34946-d69c71,Old Settlement of Lewohala,weak,Q12488066,Jontona,,,765,,,Indonesia,,-8.295277777,123.515833333
+dc-10.34946-d6501q,Omphalos - Delphi Museum,strong,Q19726392,Omphalos of Delphi,,,216,,,Greece,delphi omphalos,38.4816887,22.5013012
+dc-10.34946-d6dw27,"Orsanmichele, Florence",weak,Q2947745,Museum of Orsanmichele,Amgueddfa Orsanmichele,,21,Italian national heritage,,Italy,orsanmichele,43.770785,11.254772
+dc-10.34946-d65c7s,"Ospedale degli Innocenti, Florence",rejected,Q116844709,High Altar of Ospedale degli Innocenti,,,20,,,,degli innocenti ospedale,43.77632,11.26102
+dc-10.26301-vdae-mr89,Palace of Fine Arts,strong,Q1139081,Palace of Fine arts,,Palacio de Bellas Artes,22,Artistical monument,,Mexico,arts fine palace,19.435277777,-99.141388888
+dc-10.26301-jgf3-jm06,Palacio Rivero - Chan Chan Archaeological Zone,strong,Q277540,Chan Chan,,Chan Chan,366,World Heritage Site,366,Peru,chan,-8.110555555,-79.075
 dc-10.26301-4h29-7e80,Palacio Tschudi - Chan Chan,strong,Q277540,Chan Chan,,Chan Chan,70,World Heritage Site,366,Peru,chan,-8.110555555,-79.075
+dc-10.34946-d6v30k,Palazzo Davanzati,weak,Q657629,Palazzo Davanzati,,,18,Italian national heritage,,Italy,davanzati palazzo,43.770203,11.252855
+dc-10.34946-d64k5s,"Palazzo Medici Riccardi, Florence",strong,Q911047,Palazzo Medici Riccardi,,Palazzo Medici Riccardi,21,Italian national heritage,,Italy,medici palazzo riccardi,43.775288,11.255986
+dc-10.34946-d63k5g,"Palazzo Medici Riccardi, Residence, Florence",strong,Q911047,Palazzo Medici Riccardi,,Palazzo Medici Riccardi,1,Italian national heritage,,Italy,medici palazzo riccardi,43.775288,11.255986
 dc-10.26301-89td-rv98,Palazzo Pubblico and Piazza della Liberta,strong,Q1705125,Palazzo Pubblico,,Palazzo Pubblico,252,,,San Marino,palazzo pubblico,43.936786111,12.446436111
+dc-10.34946-d67c7d,"Palazzo Pubblico, Siena",strong,Q1190961,Palazzo Pubblico,,Palazzo Pubblico,36,Italian national heritage,,Italy,palazzo pubblico,43.318007,11.331942
+dc-10.26301-rp8j-ba59,Palazzo Ruccellai - Florence,weak,Q3891525,Palazzo delle Poste Centrali in Florence,,,326,Italian national heritage,,Italy,florence palazzo,43.770667,11.253289
+dc-10.34946-d6w017,"Palazzo Vecchio, City Hall, Florence",weak,Q271928,Palazzo Vecchio,Palazzo Vecchio,Palazzo Vecchio,8,Italian national heritage,,Italy,palazzo vecchio,43.769444444,11.256111111
+dc-10.34946-d6ks34,Palenque 3D Archaeological Atlas,strong,Q181427,Palenque,Palenque,,126,World Heritage Site,411,Mexico,palenque,17.484166666,-92.046388888
+dc-10.26301-gyn6-0g59,Paleolithic objects and tools from Ukraine at the National Museum of the History of Ukraine,strong,Q2084457,National Museum of the History of Ukraine,,Перший державний музей,7,architectural monument of local significance of Ukraine,,Ukraine,history museum ukraine,50.45833333,30.51611111
+dc-10.34946-d6sw2n,Palisades Fire 2025 (segmented),weak,Q140964912,Dan House,,,339,,,United States,,34.0418,-118.6565
+dc-10.26301-ys52-y774,Palm Beach Bath Tennis Club,weak,Q1262898,Mar-a-Lago,,Mar-a-Lago,198,National Register of Historic Places listed place,,United States,,26.677044444,-80.037127777
+dc-10.34946-d6bs3z,Palmdale Magnetometry Survey (2022.10.27-palmdale-mag),none,,,,,,,,,,,
+dc-10.34946-d6jc76,Palomar Mountain (2023.06.23-palomarmtn),strong,Q7128608,Palomar Mountain,,,22,,,United States,mountain palomar,33.363483333,-116.836394444
+dc-10.26301-t9sj-mf53,Pantheon,weak,Q99309,Pantheon,Pantheon,Pantheon,8,Italian national heritage,,Italy,pantheon,41.898611111,12.476944444
+dc-10.34946-d60p46,Paphos Castle,strong,Q2505824,Paphos Castle,,,4,,,Cyprus,castle paphos,34.7536747,32.4069594
+dc-10.26301-v9qk-7s37,Patarana Batu Berukir (F3),weak,Q64827214,Pendopo Gubernur,,,466,cultural properties of Indonesia,,Indonesia,,5.54667,95.32028
+dc-10.34946-d6kg65,"Piazalle Michelangelo, Torre di San Niccolo, Fontane delle Rampe del Poggi, Florence",strong,Q3902222,Piazza Giuseppe Poggi,,,204,,,Italy,poggi,43.76466111,11.26458056
+dc-10.26301-dbg6-x966,Piazza del Duomo - Pisa,strong,Q95979838,Piazza del Duomo,,piazza del Duomo,48,,,Italy,duomo piazza,43.722664,10.395996
+dc-10.34946-d6r59r,"Piazza Della Signoria (North Side), Florence",strong,Q849846,piazza della Signoria,,,6,,,Italy,piazza signoria,43.769722222,11.255555555
+dc-10.26301-a4wg-pm35,Plaza of the Three Cultures - Tlatelolco,weak,Q1851912,Plaza de las Tres Culturas,,,95,,,Mexico,plaza,19.451667,-99.136111
+dc-10.26301-xgd9-jw35,Pointe du Hoc,weak,Q284649,Pointe du Hoc,,,9,,,France,hoc pointe,49.397857,-0.989394
 dc-10.26301-88jt-yz94,Pompeii,weak,Q16920958,"Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",,,144,World Heritage Site,829,Italy,,40.75,14.48333333
+dc-10.34946-d6fs3w,"Ponte Vecchio, Florence",weak,Q208633,Ponte Vecchio,,Ponte Vecchio,19,part of UNESCO World Heritage Site,,Italy,ponte vecchio,43.76798889,11.25319167
+dc-10.34946-d65p54,Prehistoric cave,weak,Q128110806,Mol Baringbur,,,365,,,Indonesia,,-8.437,124.5587
+dc-10.34946-d61w2t,Prehistoric rock shelter - Rock art,weak,Q123789204,SMP Negeri 1 Langkuru,,,557,,,Indonesia,,-8.3844,124.8398
 dc-10.26301-0yej-xt65,Presidio of San Francisco,weak,Q1755360,Presidio of San Francisco,,Presidio of San Francisco,599,National Historic Landmark,,United States,francisco presidio,37.798055555,-122.465833333
+dc-10.26301-e4dv-0e82,Presidio of San Francisco - Mesa Room,weak,Q1755360,Presidio of San Francisco,,Presidio of San Francisco,611,National Historic Landmark,,United States,francisco presidio,37.798055555,-122.465833333
+dc-10.26301-g4d7-f772,Qasr al-Farid,strong,Q20403473,Qasr al-Farid,,,14,,,Saudi Arabia,farid qasr,26.77397,37.96122
+dc-10.26301-nz7g-ts22,Qasr al-Farid,strong,Q20403473,Qasr al-Farid,,,9,,,Saudi Arabia,farid qasr,26.77397,37.96122
+dc-10.26301-j7dp-3713,Ramesseum,strong,Q311581,Ramesseum,,,49,part of UNESCO World Heritage Site,,Egypt,ramesseum,25.727777777,32.610555555
+dc-10.26301-s9by-nv28,Ramesseum - Thebes,strong,Q311581,Ramesseum,,,13,part of UNESCO World Heritage Site,,Egypt,ramesseum,25.727777777,32.610555555
+dc-10.34946-d6988c,Ranokot,none,,,,,,,,,,,
+dc-10.34946-d6f30v,Ratukot,weak,Q133521250,Ratto Kot,,,473,,,Pakistan,,24.7511,67.2322
+dc-10.34946-d6302g,reuse,weak,Q5859,Chichen Itza,Chichén Itzá,,80,World Heritage Site,483,Mexico,,20.683055555,-88.568611111
+dc-10.34946-d6w891,reuse,weak,Q988570,Ek' Balam,,,144,,,Mexico,,20.89108611,-88.13626389
+dc-10.26301-ck42-e122,Rock Art Sites of Somaliland - Dhagah Kureh,none,,,,,,,,,,,
+dc-10.26301-v7a2-me37,Rock Art Sites of Somaliland - Laas Geel,strong,Q1799347,Laas Gaal,,,98,,,Somaliland,laas,9.780277777,44.443333333
+dc-10.26301-r518-1t94,Rock Art Sites of Somaliland - Nabi Galay,none,,,,,,,,,,,
 dc-10.26301-7rq9-x394,"Room of the Elements - Palazzo Vecchio, Florence",strong,Q3945255,Clement VII room,,,88,,,Italy,room,43.76892778,11.25708611
+dc-10.34946-d6x607,Rumah Adat Fiawati,none,,,,,,,,,,,
+dc-10.34946-d6sc7c,Rumah Adat Kiryas - Thatched House,weak,Q32214982,Alu Kabir,,,406,,,Indonesia,,-8.257222222,124.213611111
+dc-10.34946-d6np5g,Rumah Adat Kolwah,none,,,,,,,,,,,
+dc-10.34946-d6hw25,Rumah Adat Lakatuil,weak,Q13549034,Ampera,,,475,,,Indonesia,,-8.253888888,124.428611111
+dc-10.34946-d6d60k,Rumah Adat Makainwat,weak,Q123391065,SMA Negeri Probur,,,502,,,Indonesia,,-8.3705,124.4162
+dc-10.34946-d68c83,Rumah Adat Mayeli,weak,Q128002880,Wai Watubawa,,,705,,,Indonesia,,-8.5193,123.4837
+dc-10.34946-d64p4f,Rumah Adat Paseng - Thatched House,weak,Q123791258,SMP Negeri Helangdohi,,,540,,,Indonesia,,-8.2052,124.2868
+dc-10.34946-d60w3w,Rumah Adat Watang,weak,Q12471540,Alor Kecil,,,282,,,Indonesia,,-8.269,124.406
+dc-10.34946-d6w590,Rumah Adat Wawin,weak,Q124113562,SD Inpres Waiwejak,,,270,,,Indonesia,,-8.5083,123.5437
+dc-10.34946-d6rc8f,Rumah Adat Wawin Site,weak,Q124113562,SD Inpres Waiwejak,,,265,,,Indonesia,,-8.5083,123.5437
 dc-10.26301-4e4h-kz71,Russell Cave National Monument - Cave shelter site,strong,Q661092,Russell Cave National Monument,Russell Cave National Monument,Russell Cave National Monument,382,National Register of Historic Places listed place,,United States,cave monument russell,34.97662,-85.81425
+dc-10.34946-d6zs3j,"Sagitario, La Mina, Quintana Roo",none,,,,,,,,,,,
 dc-10.26301-7az2-3v68,Salvation Mountain,strong,Q1549866,Salvation Mountain,,,6,,,United States,mountain salvation,33.254138888,-115.472611111
+dc-10.34946-d60c77,Salvation Mountain,strong,Q1549866,Salvation Mountain,,,45,,,United States,mountain salvation,33.254138888,-115.472611111
+dc-10.34946-d6jk5h,Salvation Mountain - November 2026,strong,Q1549866,Salvation Mountain,,,6,,,United States,mountain salvation,33.254138888,-115.472611111
+dc-10.26301-b3jg-7146,Samarkand Registan,strong,Q1373583,Registan,,,17,object of tangible cultural heritage of Uzbekistan,,Uzbekistan,registan,39.654722222,66.975555555
 dc-10.26301-73pg-r549,San Antonio Missions - Aqueduct,strong,Q10498483,San Antonio Missions,,,513,World Heritage Site,1466,United States,antonio missions,29.3281,-98.46
+dc-10.26301-qg7a-d271,San Antonio Missions - Mission Concepcion,strong,Q6629903,San Antonio Missions National Historical Park,,,323,National Register of Historic Places listed place,,United States,antonio missions,29.39073467,-98.49002503
+dc-10.26301-gke9-zf09,San Antonio Missions - Mission Espada,strong,Q2393728,Mission San Francisco de la Espada,,,305,National Register of Historic Places contributing property,1466-001,United States,espada mission,29.31791059,-98.45028505
+dc-10.26301-v398-0657,San Antonio Missions - Mission San Jose,rejected,Q2393728,Mission San Francisco de la Espada,,,468,National Register of Historic Places contributing property,1466-001,United States,mission,29.31791059,-98.45028505
+dc-10.26301-tmfy-yc09,San Antonio Missions - Mission San Juan,weak,Q109999648,Mission Parkway Historic-Archeological District,,,733,National Register of Historic Places listed place,,United States,mission,29.3498073,-98.46892919
+dc-10.34946-d6qs3c,San Diego LiDAR Collection - USGS,weak,Q30280240,Kaiser Permanente San Diego Medical Center,,,806,,,United States,diego,32.791531,-117.095142
+dc-10.34946-d6v59p,San Diego Safari Park ALS - 2015,strong,Q1368242,San Diego Zoo Safari Park,,,955,,,United States,diego safari,33.1,-117.0025
+dc-10.34946-d6cg69,"San Felice in Piazza, Church, Florence",weak,Q3585333,San Felice church,,,14,,,Italy,church felice,43.76517,11.24766
+dc-10.34946-d6ww2k,"San Giovanni, Baptistery, Florence",strong,Q732511,Florence Baptistery,,Battistero di San Giovanni,6,part of UNESCO World Heritage Site,,Italy,baptistery florence,43.773055555,11.255
+dc-10.34946-d68w20,San Jacinto Fault (2024.02.07-sanjacintofault),weak,Q97757860,Mount San Jacinto State Park Historic District,,Mount San Jacinto State Park Historic District,72,National Register of Historic Places listed place,,United States,jacinto,33.814295,-116.678345
+dc-10.26301-yf3n-hj29,San Lorenzo in Miranda / Temple of Antoninus and Faustina,strong,Q752555,Temple of Antoninus and Faustina,,Tempio di Antonino e Faustina,71,,,Italy,antoninus faustina temple,41.892138888,12.486688888
+dc-10.34946-d61p4h,"San Lorenzo, Church and Cloisters, Florence",strong,Q3671585,Church san Pier Buonconsiglio,,,375,,,Italy,church,43.7715,11.2535
+dc-10.34946-d67s31,"San Marco, Church and Cloisters",weak,Q13453137,Museum of San Marco,,San Marco,39,Italian national heritage,,Italy,marco,43.778198,11.259329
+dc-10.34946-d6c307,"San Remigio, Church",strong,Q125816741,Nave of San Remigio,,,10,,,,remigio,43.76839,11.25834
+dc-10.34946-d6259j,"Sant'Ambrogio, Church, Florence",weak,Q116844924,Crossing of Church of Sant'Ambrogio,,,2,,,,ambrogio church sant,43.77154,11.2669
+dc-10.34946-d6401d,"Sant'Apollonia, Church and Cloisters, Florence",weak,Q2786038,Sant'Apollonia,,,0,Italian national heritage,,Italy,apollonia sant,43.778668,11.256569
 dc-10.26301-07af-c325,Santa Cruz Mission Adobe State Historic Park,strong,Q49557675,Santa Cruz Mission State Historic Park,,,21,,,United States,cruz historic mission state,36.9775,-122.027777777
+dc-10.26301-srn0-8v04,Santa Maria Antiqua al foro Romano,strong,Q195660,Santa Maria Antiqua,,,22,Italian national heritage,,Italy,antiqua maria,41.891,12.485583333
+dc-10.26301-ssvf-5286,Santa Maria d'Agramunt Portico,strong,Q11947569,Santa Maria d'Agramunt,,,4,bien de interés cultural,,Spain,agramunt maria,41.78720278,1.09899444
 dc-10.26301-37v3-j883,Santa Maria de Vilagrassa,strong,Q18007649,Santa Maria de Vilagrassa,,,4,Cultural Asset of National Interest,,Spain,maria vilagrassa,41.6483,1.10556
+dc-10.34946-d6zw26,"Santa Maria del Fiore, Church, Florence",weak,Q2707802,Historic Centre of Florence,,,37,World Heritage Site,174quater,Italy,florence,43.77306,11.25611111
+dc-10.34946-d6t59c,"Santa Maria Novella, Church and Cloisters, Florence",strong,Q125813405,Cloisters of San Pancrazio,,,333,,,,cloisters,43.77163,11.2499
+dc-10.26301-rhe9-0980,"Santa Trinita, Church, Florence",weak,Q125817050,Sacristy of Santa Trinita,,,59,,,,trinita,43.77037,11.25052
+dc-10.34946-d60w2h,"Santi Apostoli, Florence",weak,Q2223430,Santi Apostoli,,,7,,,Italy,apostoli santi,43.76924,11.25207
+dc-10.34946-d6w30w,"Santissima Annunziata, Florence",weak,Q2287001,Santissima Annunziata,Basilica della Santissima Annunziata,,57,part of UNESCO World Heritage Site,,Italy,annunziata santissima,43.7769,11.26128
+dc-10.34946-d6gw2v,"Santo Spirito, Church and Cloisters, Florence",strong,Q125813405,Cloisters of San Pancrazio,,,504,,,,cloisters,43.77163,11.2499
+dc-10.26301-am9e-2637,Santuario di Santa Maria Regina di Anglona - Tursi,strong,Q3950050,Santuario di Santa Maria Regina di Anglona,,,6,,,Italy,anglona maria regina santuario,40.24444444,16.55722222
+dc-10.34946-d6ws3x,"Scripps Institution of Oceanography (2025.03.27-sio) , University of California San Diego",strong,Q604029,Scripps Institution of Oceanography,Sefydliad Scripps mewn Eigioneg,,281,,,United States,institution oceanography scripps,32.865437,-117.253626
+dc-10.26301-pvkt-zq12,Shiva Mandir Johi,strong,Q28868562,Shiva Mandir Johi,,,14,,,Pakistan,johi mandir shiva,26.689527777,67.611083333
 dc-10.26301-0skp-z245,Shukhov Tower,strong,Q662367,Shukhov Tower,,Шуховская башня,20,federal cultural heritage site in Russia,,Russia,shukhov tower,55.717222222,37.611388888
+dc-10.34946-d6t01m,Sierras B22 Phase 1A,weak,Q49449849,Snow Bird Mine,,,868,,,United States,,39.124444444,-120.739722222
+dc-10.34946-d6ds3k,Sierras B22 Phase 1B,none,,,,,,,,,,,
+dc-10.5284-1100288,"Site and Survey Data from an Historic Building Recording and Archaeological Watching Brief at the Former Fever Ward of Hexham Workhouse, Dene Avenue, Hexham, Northumberland, 2020",rejected,Q26294509,Former Stable Building To North West Of Prospect House,,,489,Grade II listed building,,United Kingdom,building former,54.97165918,-2.100210847
+dc-10.5284-1126806,"Site Data from an Archaeological Building Survey at Coleshill Hall Farm, Coleshill, Warwickshire, 2021-2022 (HS2 Phase One)",strong,Q26286249,Coleshill Hall Farmhouse,,,6,Grade II listed building,,United Kingdom,coleshill hall,52.49183515,-1.72040281
+dc-10.5284-1086829,Site Data from an Archaeological Photographic and Photogrammetric Survey at St Margaret's Church and Churchyard 2021,strong,Q17678504,St Margaret's Church and churchyard,,,3,scheduled monument,,United Kingdom,church churchyard margaret,54.35583,-0.536625
+dc-10.5284-1126805,"Site Data from Historic Building and Setting Recording at Hill Farm, Streethay, Lichfield, Staffordshire, 2020 (HS2 Phase One)",strong,Q593965,Streethay,,,344,,,United Kingdom,streethay,52.691,-1.791
+dc-10.34946-d6mp4s,Situs Kerajaan Labala,weak,Q128002880,Wai Watubawa,,,818,,,Indonesia,,-8.5193,123.4837
+dc-10.26301-sy7x-fz63,Sixty Dome Mosque - Mosque City of Bagerhat,strong,Q2834259,Sixty Dome Mosque,,ষাট গম্বুজ মসজিদ,2,,,Bangladesh,dome mosque sixty,22.6745,89.74182
+dc-10.26301-kxsh-xw74,Sogi Power Plant,none,,,,,,,,,,,
+dc-10.26301-dh5p-q964,Somme American Cemetery,strong,Q750011,Somme American Cemetery,,,196,,,France,american cemetery somme,49.98505,3.2133
+dc-10.34946-d6bg60,Southern California Continental Borderland - Bathymetry Merged,none,,,,,,,,,,,
+dc-10.34946-d61605,Sphinx of Naxos - Delphi Museum,strong,Q781243,Sphinx of Naxos,,,19,,,,naxos sphinx,38.480299298,22.49981999
+dc-10.34946-d6989r,Spiaggia dei Fratelli - Culuccia 2022,none,,,,,,,,,,,
 dc-10.26301-5vwp-yh91,Spruce Tree House - Mesa Verde National Park,strong,Q65553746,Spruce Tree House,Spruce Tree House,Spruce Tree House,73,,,United States,house spruce tree,37.1844401,-108.4873106
+dc-10.26301-cbtd-5b18,Square Tower House - Mesa Verde National Park,strong,Q65553790,Square Tower House,Square Tower House,,16,,,United States,house tower,37.1661068,-108.4914772
+dc-10.26301-fmkr-g474,SS Candace,weak,Q131521309,Coffin-Redington Building,,,196,National Register of Historic Places listed place,,United States,,37.788611111,-122.392777777
 dc-10.26301-4a3n-pn56,St Laurence Church - Bradford On Avon,strong,Q2323982,"St Laurence's Church, Bradford-on-Avon",,,4,Grade I listed building,,United Kingdom,avon bradford church laurence,51.347,-2.25382
 dc-10.26301-67nh-xc30,St. Mihiel American Cemetery,strong,Q647265,St. Mihiel American Cemetery,,,6,World Heritage Site,,France,american cemetery mihiel,48.9569,5.8524
+dc-10.34946-d6g598,Star of India - 3D Photoscan. In Digital Media Lab,weak,Q105676424,San Diego Marine,,,220,,,,,32.692202,-117.144342
+dc-10.26301-rebk-tb21,"Star of India, Maritime Museum of San Diego",strong,Q1581178,Star of India,,,5,National Historic Landmark,,United States,india star,32.720417,-117.173528
+dc-10.5284-1059003,Starcross 2; Underground Reservoirs at Starcross Pumping House: Survey (OASIS ID: wessexar1-329489),strong,Q17527242,The Starcross Pumping House,,,49,Grade I listed building,,United Kingdom,house pumping starcross,50.6265,-3.44709
+dc-10.34946-d6c01k,Statues - Loggia dei Lanzi - Florence,strong,Q839746,Loggia dei Lanzi,,Loggia dei Lanzi,5,Italian national heritage,,Italy,dei lanzi loggia,43.76920278,11.25565833
+dc-10.34946-d6qw21,Statues - Museo dell'Opera del Duomo - Florence,weak,Q1200696,Museo dell'Opera del Duomo,Museo dell'Opera del Duomo,Museo dell'Opera del Duomo,200,Italian national heritage,,Italy,dell duomo museo opera,43.7727,11.255817
+dc-10.34946-d6m59h,Statues - Palazzo Vecchio - Florence,weak,Q271928,Palazzo Vecchio,Palazzo Vecchio,Palazzo Vecchio,29,Italian national heritage,,Italy,palazzo vecchio,43.769444444,11.256111111
 dc-10.26301-61dn-p736,"Stavkirke, Washington Island Wisconsin",strong,Q85814506,Washington Island Stavkirke,,,26,,,United States,island stavkirke washington,45.3771255,-86.9241168
+dc-10.26301-gnv7-xz76,Stone figures from the Ukrainian Steppe at Dmytro Yavornytsky National Historical Museum of Dnipro,strong,Q4163238,Dmytro Yavornytsky National Historical Museum of Dnipro,,,44,State Register of Immovable Monuments of Ukraine,,Ukraine,dmytro dnipro historical museum yavornytsky,48.45583333,35.06388889
 dc-10.26301-65te-xx92,Stonewall National Monument,weak,Q24799699,Stonewall National Monument,,Stonewall National Monument,34,,,United States,monument stonewall,40.73387194,-74.002175
+dc-10.34946-d69k5b,Sub Marine Explorer,strong,Q2361436,Sub Marine Explorer,,,4,,,,explorer marine sub,8.28158333,-78.84588889
+dc-10.26301-armv-kz44,Sugar Mills of Florida - the Dummett Sugar Mill Ruin,strong,Q111454634,Dummett Plantation,,,25,,,United States,dummett,29.3554,-81.1066
 dc-10.26301-5sts-9k88,Sugar Mills of Florida - the Elliott Sugar Mill Site,none,,,,,,,,,,,
 dc-10.26301-75m2-df95,Sugar Mills of Florida - the Gamble Plantation Site,strong,Q5519660,Gamble Plantation Historic State Park,,,626,National Register of Historic Places listed place,,United States,gamble plantation,27.5333,-82.5333
+dc-10.26301-twzt-kd05,Suresnes American Cemetery,strong,Q2972491,Suresnes American Cemetery,,,43,listed in the general inventory of cultural heritage,,France,american cemetery suresnes,48.871811111,2.218013888
+dc-10.26301-nted-p659,Surrogate's Court,strong,Q7014750,New York Surrogate's Court,,,38,,,United States,court surrogate,40.7136,-74.0047
+dc-10.26301-phfx-fm65,"Sutro Tower, San Francisco California",strong,Q650097,Sutro Tower,,,1,,,United States,sutro tower,37.7552,-122.4528
+dc-10.34946-d6h026,Taharang Cave,weak,Q26753769,Teluk Baolang,,,393,,,Indonesia,,-8.302222222,124.165833333
+dc-10.26301-yh9w-3b63,Tambo Colorado,strong,Q1513848,Tambo Colorado,,,29,cultural heritage of Peru,,Peru,colorado tambo,-13.705278,-75.829167
+dc-10.26301-yva5-pc90,Taos Pueblo,weak,Q252814,Taos Pueblo,,Taos Pueblo,334,World Heritage Site,492rev,United States,pueblo taos,36.43889,-105.54167
 dc-10.26301-3axe-1f63,Temple of Apollo - Portara,strong,Q2104990,Portara of Naxos,,,22,archaeological site in Greece,,Greece,portara,37.110298,25.37226
+dc-10.34946-d6vp4z,Temple of Bel - Fusion,strong,Q797481,Temple of Bel,,,42,,,Syria,bel temple,34.547,38.274
+dc-10.26301-zjnn-wx58,Temple of Bel Tourist Photo Reconstruction,strong,Q797481,Temple of Bel,,,43,,,Syria,bel temple,34.547,38.274
+dc-10.34946-d6cp4m,"Temple of Bel, Palmyra, LiDAR Derivatives",strong,Q797481,Temple of Bel,,,72,,,Syria,bel temple,34.547,38.274
+dc-10.34946-d6hc7w,"Temple of Bel, Palmyra, Panoramic Network",strong,Q797481,Temple of Bel,,,38,,,Syria,bel temple,34.547,38.274
+dc-10.26301-ys65-1p53,Temple of Eshmun,strong,Q1367140,Temple of Eshmun,,,12,Tentative World Heritage Site,,Lebanon,eshmun temple,33.585555555,35.398055555
+dc-10.26301-rmgv-c264,Temple of Karnak Obelisks - Luxor,rejected,Q11912207,Roman Sanctuary in Luxor Temple,,,432,,,Egypt,luxor temple,25.71554,32.65533
+dc-10.26301-w47s-yq72,Templo Mayor,strong,Q774021,Templo Mayor,,Templo Mayor,68,,,Mexico,mayor templo,19.435,-99.131389
+dc-10.26301-anvt-a528,Teotihuac - Pyramid of Quetzalcoatl,strong,Q29238,Pyramid of the Sun,,Pirámide del Sol,229,,,Mexico,pyramid,19.6925,-98.8438
+dc-10.26301-w9nz-em50,Tewkesbury Abbey North Transept,weak,Q3405514,Tewkesbury Abbey,Abaty Tewkesbury,Tewkesbury Abbey,24,Grade I listed building,,United Kingdom,abbey tewkesbury,51.9903,-2.1604
+dc-10.26301-vvcn-p631,Tewkesbury Abbey South Transept,weak,Q3405514,Tewkesbury Abbey,Abaty Tewkesbury,Tewkesbury Abbey,24,Grade I listed building,,United Kingdom,abbey tewkesbury,51.9903,-2.1604
 dc-10.26301-24bt-m320,Thakandhoo Cemetery (HAF-TKD-1),strong,Q4179913,Thakandhoo,,,71,,,Maldives,thakandhoo,6.84556,72.9939
+dc-10.26301-hcbq-fw81,"The Black Bear Inn, Tewkesbury",strong,Q17539229,Black Bear Inn,,,4,Grade II* listed building,,United Kingdom,bear black inn,51.9969,-2.1557
 dc-10.26301-2h6g-jz80,The Cesta,weak,Q15613336,San Marino Historic Centre and Mount Titano,Canolfan Hanesyddol San Marino a Mwnt Titano,,73,World Heritage Site,1245,San Marino,,43.93277778,12.45194444
+dc-10.34946-d6wg6z,The Charioteer - Delphi Museum,strong,Q1230882,Charioteer of Delphi,,,18,,,Greece,charioteer delphi,38.48030556,22.49980556
+dc-10.34946-d6d01w,The Church of the Virgin Karmiotissa,strong,Q28320871,Panagia Karmiotissa,,,31,,,Cyprus,karmiotissa,34.71182,32.979334
+dc-10.26301-ywq4-dj36,The Guiata,weak,Q15613336,San Marino Historic Centre and Mount Titano,Canolfan Hanesyddol San Marino a Mwnt Titano,,387,World Heritage Site,1245,San Marino,,43.93277778,12.45194444
 dc-10.26301-97hb-zp97,"The Hall of Maps - Palazzo Vecchio, Florence",strong,Q271928,Palazzo Vecchio,Palazzo Vecchio,Palazzo Vecchio,77,Italian national heritage,,Italy,palazzo vecchio,43.769444444,11.256111111
+dc-10.34946-d6hp4v,The Hermitage of St. Neophytos,strong,Q11739828,Agios Neophytos Monastery,,,115,,,Cyprus,neophytos,34.8464,32.4462
+dc-10.26301-tc0g-ah24,The Lolurun Catholic Church of Petrus and Paulus,weak,Q12524422,Wertamrian,,,570,,,Indonesia,,-7.847678525,131.382632731
+dc-10.26301-sebe-xm37,The Montale,strong,Q2224877,Montale,,,15,,,San Marino,montale,43.9301,12.4526
+dc-10.34946-d6dg6m,The Novaglie Cannon Wreck,none,,,,,,,,,,,
+dc-10.26301-sxhy-m751,The Old Friday Mosque at Fonadhoo (LAM-FND-4),strong,Q27765591,Fonadhoo,,,93,,,Maldives,fonadhoo,1.83243,73.50257
+dc-10.34946-d6j59w,The Submerged Necropolis of Torre Chianca,strong,Q52822412,Torre Chianca,,,144,,,Italy,chianca torre,40.271667,17.870556
 dc-10.26301-7ymp-ta22,The Twelve Months Fountain of Valentino Park,strong,Q19830,Castello del Valentino,,,784,Italian national heritage,823bis-002,Italy,valentino,45.05379,7.684821
+dc-10.26301-txve-tm52,Theatre and Amphitheatre of Merida,strong,Q64850369,"Roman Theatre, Amphitheatre, the Amphitheatre House",,,223,part of UNESCO World Heritage Site,664-005,Spain,amphitheatre theatre,38.91762,-6.33664
+dc-10.26301-ezrw-bd42,Third Avenue United Church,rejected,Q6423625,Knox United Church,,,359,municipal heritage property,,Canada,church united,52.1306,-106.655
+dc-10.34946-d6n012,Tholos of Athena Pronaia - Delphi Archaeological Site,strong,Q12013451,Tholos of Delphi,,,27,archaeological site in Greece,,Greece,delphi tholos,38.480154,22.507896
+dc-10.26301-mpkc-8q07,Thomas Jefferson Memorial,strong,Q326183,Jefferson Memorial,Cofeb Jefferson,Jefferson Memorial,18,National Register of Historic Places listed place,,United States,jefferson memorial,38.881388888,-77.036666666
 dc-10.26301-708h-ss96,Tikal,weak,Q6063031,Tikal National Park,,,960,World Heritage Site,64,Guatemala,tikal,17.21666667,-89.61666667
 dc-10.26301-3h51-9f76,Topaz National Historic Landmark,weak,Q7824771,Topaz War Relocation Center,,,379,National Historic Landmark,,United States,topaz,39.4143965,-112.7727318
 dc-10.26301-5xsf-8w02,Torre dei Baldovinetti - Florence,strong,Q3995346,Torre dei Baldovinetti,,,12,,,Italy,baldovinetti dei torre,43.76901389,11.25378611
+dc-10.34946-d6gs36,"Tower Tomb of Elahbel, Palmyra",rejected,Q71990909,Royal Tomb at Palmyra,,,97,,,Syria,palmyra tomb,34.553478,38.250183
+dc-10.34946-d6c59b,Tron Bon Lei Shelter 1,weak,Q26751697,Tanjung Kiulerabaing,,,435,,,Indonesia,,-8.436388888,124.567222222
+dc-10.34946-d67g7f,Tron Bon Lei Shelter 2,weak,Q26751697,Tanjung Kiulerabaing,,,472,,,Indonesia,,-8.436388888,124.567222222
+dc-10.26301-b8zn-9a17,Trypillian Culture artifacts at the National Museum of the History of Ukraine,weak,Q122296276,"Settlement of Zarubintsy culture, Kiev",,,87,archaeological monument of local importance of Ukraine,,Ukraine,culture,50.457808,30.516908
+dc-10.26301-b66h-p364,Tule Lake National Monument,strong,Q5944942,Tule Lake National Monument,Tule Lake National Monument,Tule Lake National Monument,310,National Historic Landmark,,United States,lake monument tule,41.889444,-121.374722
+dc-10.34946-d6d889,Tzompantli - Chichen Itza,strong,Q5859,Chichen Itza,Chichén Itzá,,157,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
+dc-10.34946-d61c7j,UCSD California Fires Orthoimagery,weak,Q117557219,Stockdale Family Cemetery,,,362,,,United States,,39.24707,-121.06222
+dc-10.34946-d60k5j,UCSD Franklin Antonio Hall Canyon (2023.08.15-fah-canyon),weak,Q106296541,Conrad Prebys Concert Hall,,,821,,,United States,hall,32.87782,-117.234556
+dc-10.34946-d6vs3m,UCSD Franklin Antonio Hall Canyon Hyperspectral (2023.08.25-ucsd-canyon-hyperspec),weak,Q106296541,Conrad Prebys Concert Hall,,,886,,,United States,hall,32.87782,-117.234556
+dc-10.34946-d67300,UCSD Hopkins Drive Leak (2022.11.10-hopkinsleak),weak,Q105299199,UCSD Signaling Gateway,,,795,,,,ucsd,32.87935255,-117.231100493
+dc-10.34946-d69w29,UCSD Hopkins Drive Thermal (2024.07.19-hopkins-thermal),weak,Q7827103,Torrey Pines Gliderport,,,890,National Register of Historic Places listed place,,United States,,32.889722222,-117.246944444
+dc-10.34946-d6hg6j,UCSD Marine Conservation and Technology Facility Cliffs (2025.08.20-mctf-cliffs),weak,Q3881528,Old Scripps Building,,,706,National Historic Landmark,,United States,,32.865,-117.253333
+dc-10.26301-qar6-jd68,Upper Paleolithic javelin at Dmytro Yavornytsky National Historical Museum of Dnipro,strong,Q4163238,Dmytro Yavornytsky National Historical Museum of Dnipro,,,44,State Register of Immovable Monuments of Ukraine,,Ukraine,dmytro dnipro historical museum yavornytsky,48.45583333,35.06388889
+dc-10.34946-d61304,Upper Temple of the Jaguars - Chichen Itza,strong,Q5859,Chichen Itza,Chichén Itzá,,182,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
+dc-10.26301-dpmy-g187,Ushaiger Courtyard,strong,Q6824616,Ushaiger,,,616,,,Saudi Arabia,ushaiger,25.3425,45.183333333
 dc-10.26301-9a4q-vf33,Ushaiger Courtyard 2,strong,Q6824616,Ushaiger,,,616,,,Saudi Arabia,ushaiger,25.3425,45.183333333
+dc-10.26301-yzks-qm54,Ushaiger Meeting Hall,strong,Q6824616,Ushaiger,,,616,,,Saudi Arabia,ushaiger,25.3425,45.183333333
+dc-10.26301-a8y8-k745,Ushaiger Mosque Rooftop,strong,Q6824616,Ushaiger,,,616,,,Saudi Arabia,ushaiger,25.3425,45.183333333
+dc-10.26301-gbpn-r037,Ushaiger Ruin,strong,Q6824616,Ushaiger,,,616,,,Saudi Arabia,ushaiger,25.3425,45.183333333
 dc-10.26301-00cc-vk33,Ushaiger Tower Center,strong,Q6824616,Ushaiger,,,617,,,Saudi Arabia,ushaiger,25.3425,45.183333333
+dc-10.34946-d6mk6h,"USS Arizona Memorial, Pearl Harbor",strong,Q116718785,Pearl City Peninsula Solar Park,,,948,,,United States,pearl,21.375556,-157.9681
+dc-10.34946-d6n30q,"USS Arizona, Pearl Harbor",strong,Q506022,USS Arizona,,USS Arizona,31,National Historic Landmark,,United States,arizona uss,21.364775,-157.950112
+dc-10.34946-d6r88d,"USS Arizona, Photogrammetry 2026, Pearl Harbor",strong,Q116718785,Pearl City Peninsula Solar Park,,,948,,,United States,pearl,21.375556,-157.9681
+dc-10.26301-qdpd-2250,USS Pampanito Submarine,strong,Q2548504,USS Pampanito,,,7,National Historic Landmark,,United States,pampanito uss,37.81,-122.416389
+dc-10.34946-d6002j,USS Utah,strong,Q1754624,USS Utah,,USS Utah,45,National Historic Landmark,,United States,uss utah,21.368741,-157.962337
 dc-10.26301-88y7-fc79,Utheemu Gan'davaru (HAF-UTM-2),strong,Q4175428,Utheemu,,,278,,,Maldives,utheemu,6.83444,73.1131
+dc-10.26301-z4r4-ny15,Various Bronze Age objects from Ukrainian Steppe at Dmytro Yavornytsky National Historical Museum of Dnipro,strong,Q4163238,Dmytro Yavornytsky National Historical Museum of Dnipro,,,44,State Register of Immovable Monuments of Ukraine,,Ukraine,dmytro dnipro historical museum yavornytsky,48.45583333,35.06388889
+dc-10.26301-hy2g-vw29,Various Iron Age objects from Ukrainian Steppe at Dmytro Yavornytsky National Historical Museum of Dnipro,strong,Q4163238,Dmytro Yavornytsky National Historical Museum of Dnipro,,,44,State Register of Immovable Monuments of Ukraine,,Ukraine,dmytro dnipro historical museum yavornytsky,48.45583333,35.06388889
 dc-10.26301-39jv-9e11,Various Medieval objects from Ukrainian Steppe at Dmytro Yavornytsky National Historical Museum of Dnipro,strong,Q4163238,Dmytro Yavornytsky National Historical Museum of Dnipro,,,44,State Register of Immovable Monuments of Ukraine,,Ukraine,dmytro dnipro historical museum yavornytsky,48.45583333,35.06388889
+dc-10.26301-svf0-yb84,Vasha Veyo (GNI-DDG-1),weak,Q5510938,Fuvahmulah Airport,,,116,,,Maldives,,-0.30944444,73.4325
+dc-10.34946-d6q59f,"Villa Medici, Residence, Fiesole",strong,Q206365,Villa Medici,,Villa Medici,249,part of UNESCO World Heritage Site,175-004,Italy,medici villa,43.805717,11.289117
+dc-10.26301-sr8j-hj11,Villa Poniatowski - Rome,strong,Q40983248,Villa Poniatowski,,,41,Italian national heritage,,Italy,poniatowski villa,41.918318,12.475584
+dc-10.34946-d6k88v,Volcan Mountain (2024.05.01-volcanmtn),weak,Q49575850,Volcan Mountains Wilderness Preserve,,,303,,,United States,volcan,33.110277777,-116.5825
+dc-10.34946-d6fk5k,Volcan Mountain (2024.05.09-volcanmtn),weak,Q49575850,Volcan Mountains Wilderness Preserve,,,288,,,United States,volcan,33.110277777,-116.5825
+dc-10.34946-d6530c,Volcan Mountain (2024.11.06-8-volcanmtn),weak,Q49575850,Volcan Mountains Wilderness Preserve,,,294,,,United States,volcan,33.110277777,-116.5825
+dc-10.34946-d6cs38,Volcan Mountain (2025.08.27-volcanmtn),weak,Q49694544,Oak Ridge,,,417,,,United States,,33.146111111,-116.613611111
+dc-10.34946-d6488t,Volcan Mountain (2025.10.22-volcanmtn),weak,Q49575850,Volcan Mountains Wilderness Preserve,,,301,,,United States,volcan,33.110277777,-116.5825
+dc-10.34946-d6dk58,Volcan Mountain - Trees (2024.01.08-volcanmtn),weak,Q49575850,Volcan Mountains Wilderness Preserve,,,299,,,United States,volcan,33.110277777,-116.5825
+dc-10.26301-sgy0-jx56,Voortrekker Settler Cottage,strong,Q140924626,Voortrekker Complex,,,504,,,South Africa,voortrekker,-29.599138888,30.382388888
 dc-10.26301-8tt8-9f41,Vought 4Fu Corsair Planewreck - Midway Island,none,,,,,,,,,,,
+dc-10.26301-y65f-hh13,Waikiki Natatorium War Memorial,strong,Q7960023,Waikiki Natatorium War Memorial,,,0,National Register of Historic Places listed place,,United States,memorial natatorium waikiki war,21.264444,-157.821944
+dc-10.26301-v1pz-0r22,Waitangi - Ngtokimatawhaorua,weak,Q79311794,Waitangi,,,127,Wāhi Tūpuna,,New Zealand,waitangi,-35.266833,174.082296
+dc-10.26301-qjsg-hq73,Waitangi - Te Whare Rnanga,strong,Q124675446,Te Whare Rūnanga,,,104,,,New Zealand,whare,-35.26509,174.08191
+dc-10.5284-1056647,Warton Crag Lidar Survey Raw Data: Headlands to Headspace Landscape Partnership Scheme and Historic England,strong,Q17649372,Warton Crag small multivallate hillfort,,,68,scheduled monument,,United Kingdom,crag warton,54.1493,-2.77908
+dc-10.34946-d63p44,Watu Nale - Rock Art,none,,,,,,,,,,,
+dc-10.34946-d65g6f,Wetland - Culuccia 2023,weak,Q33342811,Spiaggia La liscia,,,322,,,Italy,,41.1924,9.29405
 dc-10.26301-14m8-ft44,Wilshire Boulevard - Map the Moment,weak,Q5086526,Charmont Apartments,,,157,National Register of Historic Places listed place,,United States,,34.02,-118.499444
+dc-10.26301-d8vx-ah49,Women's Rights National Historic Park - Elizabeth Cady Stanton House,strong,Q5362516,Elizabeth Cady Stanton House,,,1,National Historic Landmark,,United States,cady elizabeth house stanton,42.912628,-76.788378
+dc-10.26301-n0py-hx71,Women's Rights National Historic Park - Hunt House,strong,Q14706470,Hunt House,,,421,National Register of Historic Places listed place,,United States,house hunt,42.9061,-76.8444
+dc-10.26301-j8rw-xa22,Women's Rights National Historic Park - Wesleyan Chapel,strong,Q8031053,Women's Rights National Historical Park,,,130,National Register of Historic Places listed place,,United States,rights women,42.9108,-76.8014
+dc-10.34946-d60s3v,Xtoloc Temple - Chichen Itza,strong,Q5859,Chichen Itza,Chichén Itzá,,14,World Heritage Site,483,Mexico,chichen itza,20.683055555,-88.568611111
+dc-10.34946-d65884,Yosemite Valley - Visible/NIR Survey,none,,,,,,,,,,,
+dc-10.34946-d6z888,Yosemite Valley Aerial LiDAR,weak,Q96336256,Snow Creek Ski Hut,Snow Creek Ski Hut,Snow Creek Ski Hut,759,National Register of Historic Places listed place,,United States,,37.787453,-119.524433
+dc-10.26301-q83m-ps65,Zawiyah Cut Teungku Chik Di Tiro (F1),weak,Q14673868,Pulo Glumpang,,,259,,,Indonesia,,5.214,95.949
 dc-10.26301-2pkz-8z95,Zilla School,strong,Q6402931,Khulna Zilla School,,,79,,,Bangladesh,school zilla,22.8134,89.5741
 dc-10.26301-45jk-fw88,Çatalhöyük - East Mound 2015,strong,Q192522,Çatalhöyük,,,236,World Heritage Site,1405,Turkey,çatalhöyük,37.6675,32.828333333
+dc-10.26301-jw7s-jk65,Çatalhöyük - East Mound North Area 2012,strong,Q192522,Çatalhöyük,,,40,World Heritage Site,1405,Turkey,çatalhöyük,37.6675,32.828333333
+dc-10.26301-y6ve-1816,Çatalhöyük - East Mound North Area 2013,strong,Q192522,Çatalhöyük,,,40,World Heritage Site,1405,Turkey,çatalhöyük,37.6675,32.828333333
 dc-10.26301-97km-gt78,Çatalhöyük - East Mound North Area 2014,strong,Q192522,Çatalhöyük,,,40,World Heritage Site,1405,Turkey,çatalhöyük,37.6675,32.828333333
 dc-10.26301-1q9b-mq91,Çatalhöyük - East Mound North Area 2015,strong,Q192522,Çatalhöyük,,,40,World Heritage Site,1405,Turkey,çatalhöyük,37.6675,32.828333333
+dc-10.26301-pr0c-nz13,Çatalhöyük - East Mound North Area 2016,strong,Q192522,Çatalhöyük,,,40,World Heritage Site,1405,Turkey,çatalhöyük,37.6675,32.828333333
 dc-10.26301-0xe0-7v64,Çatalhöyük - East Mound North Area 2017,strong,Q192522,Çatalhöyük,,,39,World Heritage Site,1405,Turkey,çatalhöyük,37.6675,32.828333333
