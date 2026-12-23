@@ -20,6 +20,7 @@ import math
 import os
 import re
 import sys
+import unicodedata
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -58,8 +59,70 @@ MATCH_FIELDS = ["scan_id", "scan_title", "strength", "qid", "name_en", "name_cy"
                 "distance_m", "designation", "world_heritage", "country", "shared_words", "lat", "lon"]
 
 
+# Words that name a kind of place rather than a particular one. Sharing only these with a nearby
+# item proves nothing ("farm", "church", "mission"), so they don't count when deciding to apply.
+GENERIC = set("""building buildings former house houses cottage cottages farm farmhouse barn barns hall
+church chapel cathedral basilica abbey priory monastery convent mosque masjid temple shrine tomb tombs
+makam cemetery churchyard museum gallery library castle fort fortress tower palace villa mission united
+memorial monument monuments bridge mill station harbour port lake island hill mountain river forest
+park garden gardens court office school institute institution centre center camp archaeological
+historic historical heritage complex kompleks stone stones cross early high small""".split())
+# Words for a building or monument. If the scan names one but a nearby item without a designation
+# doesn't, the item is usually the village or district around it.
+BUILDING = set("""church chapel cathedral basilica abbey priory monastery mosque masjid temple shrine tomb
+makam cemetery castle fort fortress palace villa mission""".split())
+# Items that are not places: an expedition, a road or railway line, an organisation, or an object
+# inside a building (the scan is usually of the whole building).
+NOT_PLACE = set("expedition freeway motorway highway railway institute altar altarpiece pulpit".split())
+STRUCTURE = set("bridge station viaduct tunnel".split())  # "railway bridge" is a place
+# Different churches in the same town.
+DENOMINATIONS = ("cathol", "protest", "orthod", "anglic", "method", "baptis", "luther", "reform")
+
+
 def words(text):
-    return {w for w in re.findall(r"[^\W\d_]{3,}", (text or "").lower()) if w not in STOP}
+    # Fold accents (Tự Đức -> tu duc) so spellings with and without them match.
+    text = (text or "").replace("đ", "d").replace("Đ", "D")
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return {w for w in re.findall(r"[^\W\d_]{3,}", text.lower()) if w not in STOP}
+
+
+def _same(a, b):
+    # Same word, or the same first four letters (Baroh / Baroeh, Chav / Chavin).
+    return a == b or (len(a) >= 4 and len(b) >= 4 and a[:4] == b[:4])
+
+
+def sure_match(m):
+    """Is this strong match safe to apply without a person checking it? Returns (ok, reason).
+
+    Tested against the 23 lookalike matches rejected by hand in December 2026 (pull request 4):
+    it stops 16 of them and holds back 5 of the 242 good ones, which then wait for review in
+    site_matches.csv. It is deliberately cautious: a wrong site on the public map is worse
+    than a scan with no site.
+    """
+    if m["strength"] != "strong" or not m["distance_m"] or int(m["distance_m"]) > 600:
+        return False, "not strong or too far"
+    designated = bool(m["designation"] or m["world_heritage"])
+    if not (designated or len(m["shared_words"].split()) >= 2):
+        return False, "no designation and only one shared word"
+    title, name = words(m["scan_title"]), words(m["name_en"])
+    own = name - GENERIC  # the words that make the item's name its own
+    if own:
+        key = {w for w in own if any(_same(w, t) for t in title)}
+        if not key:
+            return False, "only general words such as 'farm' or 'church' in common"
+        if len(key) / len(own) < 0.5:
+            return False, "less than half of the item's own name is in the scan title"
+    elif len(title & name) < 2:
+        return False, "only general words such as 'farm' or 'church' in common"
+    if name & NOT_PLACE and not name & STRUCTURE:
+        return False, "the item is an event, road, organisation or object, not a place"
+    churches_t = {d for d in DENOMINATIONS for w in title if w.startswith(d)}
+    churches_n = {d for d in DENOMINATIONS for w in name if w.startswith(d)}
+    if churches_t and churches_n and not churches_t & churches_n:
+        return False, "a different church (denomination) from the one in the scan title"
+    if not designated and (title & BUILDING) and not (name & BUILDING):
+        return False, "the scan names a building but the item looks like the place around it"
+    return True, ""
 
 
 def best_match(scan, rows):
@@ -160,10 +223,9 @@ def main():
 
     if not args.apply:
         return
-    # Only apply matches that are close and clearly a heritage place, not the town, island or river
-    # around it: a designation or World Heritage status, or at least two shared name words.
-    sure = [m for m in strong if m["distance_m"] and int(m["distance_m"]) <= 600 and
-            (m["designation"] or m["world_heritage"] or len(m["shared_words"].split()) >= 2)]
+    # Only apply matches that are close and clearly the same heritage place, not a lookalike
+    # nearby; see sure_match(). Matches marked "rejected" by a person are never applied.
+    sure = [m for m in strong if sure_match(m)[0]]
     print(f"Applying {len(sure)} of {len(strong)} strong matches; the rest stay in site_matches.csv for review.")
     by_scan = {m["scan_id"]: m for m in sure}
     for m in sure:
