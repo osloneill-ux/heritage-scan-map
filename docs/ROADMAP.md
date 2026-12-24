@@ -6,5 +6,5 @@
 4. **More sources:** Europeana 3D (needs a free API key), more ADS collections, Smithsonian, hand-picked SuperSplat and Kompakkt scenes.
 5. **Bilingual:** English and Welsh interface; site names in local languages from Wikidata.
 6. **Contributions:** a form for scan owners to submit their own scans and choose a licence.
-7. **Hosting:** Cloudflare Worker serving `site/`, as for Planning Map Cymru. Not set up yet; nothing is live.
+7. **Hosting:** live since 20 December 2026 at https://heritage-scan-map.osl-oneill-492.workers.dev/. A Cloudflare Worker serves `site/`, as for Planning Map Cymru, and redeploys on each merge to `main`. Next: a custom domain.
 8. **Later:** STAC export, footprints for large sites, PMTiles if the index reaches many thousands of points.
