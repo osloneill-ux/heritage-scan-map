@@ -1,13 +1,14 @@
 // Heritage Scan Map. Reads data/scans.geojson (written by build.py) and shows it on a MapLibre map.
 "use strict";
 
-// Scan types, grouped for the filter chips. Colours follow the Terracotta Sunlit Studio palette.
+// Scan types, grouped for the filter chips. Every colour has at least 3:1 contrast on the map's land and water,
+// and 4.5:1 under the white numbers on shared pins.
 const GROUPS = [
   {id: "lidar", label: "Lidar", colour: "#1E6B63", types: ["terrestrial_lidar", "aerial_lidar", "mobile_lidar"]},
-  {id: "mixed", label: "Lidar + photo", colour: "#7A4823", types: ["lidar_and_photogrammetry"]},
-  {id: "photo", label: "Photogrammetry", colour: "#C4821D", types: ["photogrammetry", "aerial_photogrammetry"]},
+  {id: "mixed", label: "Lidar + photo", colour: "#6D4272", types: ["lidar_and_photogrammetry"]},
+  {id: "photo", label: "Photogrammetry", colour: "#946200", types: ["photogrammetry", "aerial_photogrammetry"]},
   {id: "splat", label: "Splats & meshes", colour: "#B84A27", types: ["3dgs", "mesh"]},
-  {id: "unknown", label: "Not stated", colour: "#9A8578", types: ["unknown"]}
+  {id: "unknown", label: "Not stated", colour: "#75665C", types: ["unknown"]}
 ];
 const TYPE_LABEL = {
   terrestrial_lidar: "Terrestrial lidar", aerial_lidar: "Aerial lidar", mobile_lidar: "Mobile lidar",
@@ -43,9 +44,10 @@ const BASE = {
   casing: "#E0CAB5", road: "#F7ECE1", rail: "#DCC7B3", boundary: "rgba(107,83,71,0.45)",
   label: "#6B5347", labelStrong: "#2B1D16", labelWater: "#3F6A64", halo: "#FBF3EB"
 };
-function tintBaseMap(map) {
-  for (const l of map.getStyle().layers) {
-    const id = l.id, set = (p, v) => { try { map.setPaintProperty(id, p, v); } catch (e) { /* layer lacks property */ } };
+// Recolours the style before it is drawn, so the grey original never shows.
+function tintBaseMap(style) {
+  for (const l of style.layers) {
+    const id = l.id, set = (p, v) => { (l.paint ??= {})[p] = v; };
     if (l.type === "background") set("background-color", BASE.background);
     else if (l.type === "fill") {
       if (id === "water") set("fill-color", BASE.water);
@@ -69,15 +71,16 @@ function tintBaseMap(map) {
       set("text-halo-width", 1.2);
     }
   }
+  return style;
 }
 
 const map = new maplibregl.Map({
   container: "map",
-  style: "https://tiles.openfreemap.org/styles/positron",
   center: [12, 28], zoom: 1.6, minZoom: 1,
   attributionControl: false,
   cooperativeGestures: false
 });
+map.setStyle("https://tiles.openfreemap.org/styles/positron", {transformStyle: (_, style) => tintBaseMap(style)});
 map.addControl(new maplibregl.AttributionControl({compact: true, customAttribution:
   'Scans: <a href="https://openheritage3d.org/" target="_blank" rel="noopener">Open Heritage 3D</a>, ' +
   '<a href="https://archaeologydataservice.ac.uk/" target="_blank" rel="noopener">ADS</a>, ' +
@@ -88,13 +91,25 @@ map.addControl(new maplibregl.NavigationControl({showCompass: false}), "bottom-r
 // ---------- Scan layers ----------
 const colourExpr = ["match", ["get", "type"]];
 for (const g of GROUPS) for (const t of g.types) colourExpr.push(t, g.colour);
-colourExpr.push("#9A8578");
+colourExpr.push(groupFor("unknown").colour);
 
 function collection(features) { return {type: "FeatureCollection", features}; }
 
+// Several scans can share one exact point. The pin shows how many, and the scan panel steps through them.
+const pointKey = f => f.geometry.coordinates.join();
+function countStacks() {
+  const n = {};
+  for (const f of shown) n[pointKey(f)] = (n[pointKey(f)] || 0) + 1;
+  for (const f of shown) f.properties._stack = n[pointKey(f)];
+}
+function stackOf(f) {
+  const same = list => list.filter(x => pointKey(x) === pointKey(f));
+  return shown.includes(f) ? same(shown) : same(all);
+}
+
 function addScanLayers() {
-  const clustered = $("t-cluster").checked;
-  for (const id of ["pulse", "selected", "points", "cluster-count", "clusters"]) if (map.getLayer(id)) map.removeLayer(id);
+  const clustered = $("t-cluster").checked, stacked = [">", ["get", "_stack"], 1];
+  for (const id of ["pulse", "selected", "stack-count", "points", "cluster-count", "clusters"]) if (map.getLayer(id)) map.removeLayer(id);
   for (const id of ["scans", "chosen"]) if (map.getSource(id)) map.removeSource(id);
 
   map.addSource("scans", {type: "geojson", data: collection(shown), cluster: clustered, clusterRadius: 42, clusterMaxZoom: 11, promoteId: "id"});
@@ -109,13 +124,16 @@ function addScanLayers() {
     paint: {"text-color": "#FBF3EB"}});
   map.addLayer({id: "points", type: "circle", source: "scans", filter: ["!", ["has", "point_count"]], paint: {
     "circle-color": colourExpr,
-    "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 5, 8, 6.5, 14, 8],
+    "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, ["case", stacked, 8, 5], 8, ["case", stacked, 9, 6.5], 14, ["case", stacked, 10, 8]],
     "circle-stroke-width": 1.5, "circle-stroke-color": "#FFFFFF"}});
+  map.addLayer({id: "stack-count", type: "symbol", source: "scans", filter: ["all", ["!", ["has", "point_count"]], stacked],
+    layout: {"text-field": ["to-string", ["get", "_stack"]], "text-size": 11, "text-font": ["Noto Sans Bold"]},
+    paint: {"text-color": "#FFFFFF"}});
   map.addLayer({id: "pulse", type: "circle", source: "chosen", paint: {
     "circle-radius": 12, "circle-color": "rgba(0,0,0,0)", "circle-stroke-width": 2,
     "circle-stroke-color": "#B84A27", "circle-stroke-opacity": 0.8}});
   map.addLayer({id: "selected", type: "circle", source: "chosen", paint: {
-    "circle-radius": 8, "circle-color": "#B84A27", "circle-stroke-width": 2.5, "circle-stroke-color": "#FFFFFF"}});
+    "circle-radius": 9, "circle-color": colourExpr, "circle-stroke-width": 2.5, "circle-stroke-color": "#FFFFFF"}});
 }
 
 // Calm pulse ring around the chosen scan.
@@ -140,6 +158,8 @@ function matches(f, q) {
 function applyFilter() {
   const q = fold(query).split(/\s+/).filter(Boolean);
   shown = all.filter(f => matches(f, q));
+  countStacks();
+  renderPager();
   if (map.getSource("scans")) map.getSource("scans").setData(collection(shown));
   $("shown").textContent = shown.length === all.length
     ? `Showing all ${all.length.toLocaleString()} scans`
@@ -158,7 +178,9 @@ function renderChips() {
     if (!all.some(f => groupFor(f.properties.type).id === g.id)) continue;
     chips.push(`<button type="button" class="chip" data-g="${g.id}" aria-pressed="${activeGroups.has(g.id)}"><i class="dot" style="--c:${g.colour}"></i>${esc(g.label)} <span class="n">${n}</span></button>`);
   }
+  const focused = box.contains(document.activeElement) && document.activeElement.dataset.g;
   box.innerHTML = chips.join("");
+  if (focused) box.querySelector(`[data-g="${focused}"]`)?.focus();
 }
 $("chips").addEventListener("click", e => {
   const b = e.target.closest(".chip");
@@ -231,6 +253,7 @@ function choose(f, fly) {
   pulseStart = performance.now();
   const p = f.properties, g = groupFor(p.type);
   const [lon, lat] = f.geometry.coordinates;
+  $("i-type").hidden = false;
   $("i-type").innerHTML = `<i class="dot" style="--c:${g.colour}"></i>${esc(TYPE_LABEL[p.type] || TYPE_LABEL.unknown)}`;
   $("i-date").textContent = fmtDate(p.date);
   $("i-title").textContent = p.title;
@@ -250,13 +273,28 @@ function choose(f, fly) {
   $("i-actions").innerHTML = actions.join("");
   if (viewer) $("open-viewer").addEventListener("click", () => openViewer(p));
   $("i-credit").textContent = p.credit || "";
-  $("i-credit").title = p.credit || "";
+  $("inspector").scrollTop = 0;
+  renderPager();
+  // On a phone the panel sits below the map, so bring it into view. Does nothing when it is already visible.
+  $("inspector").scrollIntoView({block: "nearest", behavior: reduceMotion ? "auto" : "smooth"});
   try { history.replaceState(null, "", "#scan=" + encodeURIComponent(p.id)); } catch (e) { /* preview sandbox */ }
   if (fly) map.flyTo({center: [lon, lat], zoom: Math.max(map.getZoom(), 12), duration: reduceMotion ? 0 : 1400, essential: true});
 }
 
+function renderPager() {
+  const stack = selected ? stackOf(selected) : [];
+  $("pager").hidden = stack.length < 2;
+  if (stack.length > 1) $("pager-text").textContent = `${stack.indexOf(selected) + 1} of ${stack.length} at this point`;
+}
+function step(by) {
+  const stack = stackOf(selected);
+  choose(stack[(stack.indexOf(selected) + by + stack.length) % stack.length], false);
+}
+$("pager-prev").addEventListener("click", () => step(-1));
+$("pager-next").addEventListener("click", () => step(1));
+
 function resetInspector() {
-  $("i-type").innerHTML = `<i class="dot" style="--c:#B84A27"></i>Worldwide`;
+  $("i-type").hidden = true;
   $("i-date").textContent = "";
   $("i-title").textContent = "Pick a scan on the map";
   $("i-place").textContent = "Or search for a site, place or host.";
@@ -283,12 +321,11 @@ for (const d of document.querySelectorAll("dialog")) {
 }
 
 // ---------- Layer toggles ----------
-$("t-cluster").addEventListener("change", () => { if (map.isStyleLoaded()) addScanLayers(); });
+$("t-cluster").addEventListener("change", () => { if (map.getSource("scans")) addScanLayers(); });
 $("t-labels").addEventListener("change", e => {
   for (const l of map.getStyle().layers) if (l.type === "symbol" && l.source !== "scans") map.setLayoutProperty(l.id, "visibility", e.target.checked ? "visible" : "none");
 });
 map.on("mousemove", e => { $("coords").textContent = fmtCoord(e.lngLat.lat, e.lngLat.lng); });
-map.on("zoom", () => { $("zoom").textContent = "z " + map.getZoom().toFixed(1); });
 
 // ---------- Load ----------
 const ready = new Promise(res => map.on("load", res));
@@ -304,7 +341,6 @@ fetch("data/scans.geojson").then(r => { if (!r.ok) throw new Error(r.status); re
   applyFilter();
   resetInspector();
   await ready;
-  tintBaseMap(map);
   // Keep the credits folded on small screens so they don't cover the map; the (i) button opens them.
   if (innerWidth < 700) document.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
   addScanLayers();
