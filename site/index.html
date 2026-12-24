@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#FBF3EB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
 <link rel="stylesheet" href="style.css">
 <script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js" defer></script>
@@ -21,6 +21,8 @@
   <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zm0 0v9m8-4.5L12 12 4 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
 <div class="app">
@@ -29,7 +31,6 @@
 
     <div class="topbar">
       <div class="pill brand">
-        <span class="beacon" aria-hidden="true"></span>
         <h1>Heritage Scan Map</h1>
         <span class="slash" aria-hidden="true">/</span>
         <span class="tagline">Worldwide lidar &amp; 3D scans</span>
@@ -57,26 +58,12 @@
       <p class="shown mono" id="shown"></p>
     </div>
 
-    <!-- Column 2: map layers -->
-    <aside class="card layers">
-      <div class="card-head">
-        <span class="eyebrow">Map layers</span>
-        <span class="mono sienna" id="zoom">z 1.6</span>
-      </div>
-      <div class="toggles">
-        <label class="toggle"><span><i class="dot" style="--c:#2B1D16"></i>Group nearby scans</span><input type="checkbox" id="t-cluster" checked></label>
-        <label class="toggle"><span><i class="dot" style="--c:#1E6B63"></i>Place names</span><input type="checkbox" id="t-labels" checked></label>
-        <label class="toggle"><span><i class="dot" style="--c:#C4821D"></i>Pulse on chosen scan</span><input type="checkbox" id="t-pulse" checked></label>
-      </div>
-      <span class="mono coords" id="coords">Move over the map</span>
-    </aside>
-
-    <!-- Column 3: scan inspector -->
+    <!-- Column 2: scan inspector -->
     <article class="card inspector" id="inspector" aria-live="polite">
       <div class="insp-top">
         <div class="insp-name">
           <div class="insp-meta">
-            <span class="badge" id="i-type"><i class="dot" style="--c:#B84A27"></i>Worldwide</span>
+            <span class="badge" id="i-type" hidden></span>
             <span class="mono muted" id="i-date"></span>
           </div>
           <h2 id="i-title">Pick a scan on the map</h2>
@@ -85,9 +72,27 @@
         <dl class="stats" id="i-stats"></dl>
       </div>
       <p class="desc" id="i-desc">Every pin links to the scan where it is published. We credit each publisher and keep to their licence.</p>
-      <footer class="insp-actions" id="i-actions"></footer>
+      <div class="insp-row">
+        <div class="insp-actions" id="i-actions"></div>
+        <div class="pager" id="pager" role="group" aria-label="Scans at this point" hidden>
+          <button type="button" class="icon-btn" id="pager-prev" aria-label="Previous scan at this point"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button>
+          <span class="small" id="pager-text"></span>
+          <button type="button" class="icon-btn" id="pager-next" aria-label="Next scan at this point"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button>
+        </div>
+      </div>
       <p class="credit" id="i-credit"></p>
     </article>
+
+    <!-- Column 3: map layers -->
+    <aside class="card layers" aria-labelledby="layers-title">
+      <h2 id="layers-title">Map layers</h2>
+      <div class="toggles">
+        <label class="toggle">Group nearby scans<input type="checkbox" id="t-cluster" checked></label>
+        <label class="toggle">Place names<input type="checkbox" id="t-labels" checked></label>
+        <label class="toggle">Pulse on chosen scan<input type="checkbox" id="t-pulse" checked></label>
+      </div>
+      <span class="mono coords" id="coords">Move over the map</span>
+    </aside>
   </section>
 </div>
 
